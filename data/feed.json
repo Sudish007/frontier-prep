@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-11-28T07:48:40.300Z",
+  "generatedAt": "2026-11-28T20:01:41.982Z",
   "items": [
+    {
+      "id": "71c7aad5f1d4cec4",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously…",
+      "publishedAt": "2026-11-28T17:45:40.000Z",
+      "firstSeen": "2026-11-28T20:01:41.982Z",
+      "source": "simon-willison",
+      "sourceName": "Simon Willison's weblog",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
     {
       "id": "8850a83cf6f1a9b2",
       "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market",
@@ -41,6 +55,36 @@
       "class": "rss",
       "topics": [
         "engineering"
+      ]
+    },
+    {
+      "id": "61fd21c9759b2a49",
+      "url": "https://www.youtube.com/watch?v=bZCbIoeY1fQ",
+      "title": "µP & Muon: Scaling Optimizers to Infinite Width | Stanford CS312 Lecture 4 with Tatsunori Hashimoto",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN What should an optimizer do as a model gets wider and wider? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori Hashimoto works through scaling limits and feature…",
+      "publishedAt": "2026-11-27T20:00:06.000Z",
+      "firstSeen": "2026-11-28T20:01:41.982Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "class": "atom",
+      "topics": [
+        "fundamentals",
+        "video"
+      ]
+    },
+    {
+      "id": "a69286f09ef5a101",
+      "url": "https://www.youtube.com/watch?v=aDHf1r6ZZRA",
+      "title": "Andrew Ng on Building AI Agents | Stanford CS329Z Fireside Chat with Andrew Ng & Diyi Yang",
+      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z Andrew Ng, founder of DeepLearning.AI, co-founder of Coursera, founding lead of Google Brain, and an Adjunct Professor of Computer Science at Stanford, joins Stanford professor Diyi Yang for a fireside…",
+      "publishedAt": "2026-11-27T16:00:26.000Z",
+      "firstSeen": "2026-11-28T20:01:41.982Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "class": "atom",
+      "topics": [
+        "fundamentals",
+        "video"
       ]
     },
     {
@@ -2383,7 +2427,7 @@
       "id": "21a2ff09d7e798b8",
       "url": "https://www.youtube.com/watch?v=zqzk43bSdDI",
       "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
-      "summary": "Hypothetical no more Announcement by Levent Alpöge: https://alpo.ge/remark.pdf Announcement from Alessandro Maria Masullo on his work on GHR: https://sites.google.com/view/tmotp/home 0:00 - Kevin Buzzard 0:45 - Ken Ono 1:14 - Elliot Glazer 1:28 - Jordan Ellenberg 2:18 - Leo de…",
+      "summary": "Hypothetical no more Announcement by Levent Alpöge: https://alpo.ge/remark.pdf Comments from Alessandro Maria Masullo on his work on GRH: https://sites.google.com/view/tmotp/home 0:00 - Kevin Buzzard 0:45 - Ken Ono 1:14 - Elliot Glazer 1:28 - Jordan Ellenberg 2:18 - Leo de Moura…",
       "publishedAt": "2026-11-22T02:02:12.000Z",
       "firstSeen": "2026-11-22T06:47:56.318Z",
       "source": "yt-3b1b",
@@ -2620,21 +2664,6 @@
       "class": "html-links",
       "topics": [
         "anthropic"
-      ]
-    },
-    {
-      "id": "af93e40e603782af",
-      "url": "https://www.youtube.com/watch?v=GPk0nNuc8S0",
-      "title": "Stanford CS547 HCI Seminar | Autumn 2026 | One Developer, Two Decades, and 30 Million Users Later",
-      "summary": "For more information about Stanford’s graduate programs, visit: https://online.stanford.edu/graduate-education October 16, 2026 This lecture covers: • How Python Tutor, a browser-based tool that visualizes code step by step across Python, Java, C, C++, and JavaScript, helps…",
-      "publishedAt": "2026-11-20T19:46:49.000Z",
-      "firstSeen": "2026-11-20T20:19:33.218Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "class": "atom",
-      "topics": [
-        "fundamentals",
-        "video"
       ]
     },
     {
@@ -3400,21 +3429,6 @@
       "topics": [
         "anthropic",
         "engineering"
-      ]
-    },
-    {
-      "id": "342bba6e897c95a8",
-      "url": "https://www.youtube.com/watch?v=l07K2cdLofM",
-      "title": "AI Costs: Tokens, Energy, Model Choice & API Keys | Stanford CS193T Lecture 7 with Cynthia Bailey",
-      "summary": "Explore AI courses and programs from Stanford Online: https://stanford.io/4BYTekh What does it cost to use AI in tokens, dollars, electricity, and water? In this Stanford CS193T: Thinking with AI lecture recording, Senior Lecturer Cynthia Bailey reads a real Claude Code usage…",
-      "publishedAt": "2026-11-19T00:00:19.000Z",
-      "firstSeen": "2026-11-19T07:25:55.761Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "class": "atom",
-      "topics": [
-        "fundamentals",
-        "video"
       ]
     },
     {
@@ -9932,93 +9946,6 @@
       "title": "Sullivan & Cromwell brings legal expertise into agreement review",
       "summary": "In collaboration with OpenAI, Sullivan & Cromwell developed Agreement Analyzer, an AI tool for identifying issues in a draft agreement.",
       "publishedAt": "2026-10-15T00:00:00.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "bc6f7d6d13e5ee6f",
-      "url": "https://newsletter.pragmaticengineer.com/p/ubers-ai-infra-from-the-inside",
-      "title": "Uber’s AI infra, from the inside",
-      "summary": "Uber Distinguished Engineer Uday Kiran Medisetty shares how Uber builds internal developer tools, integrates AI agents into engineering workflows, and measures their impact on productivity.",
-      "publishedAt": "2026-10-14T17:06:56.000Z",
-      "firstSeen": "2026-10-22T11:11:38.073Z",
-      "source": "pragmatic-engineer",
-      "sourceName": "The Pragmatic Engineer",
-      "class": "rss",
-      "topics": [
-        "career"
-      ]
-    },
-    {
-      "id": "09678c4af3430244",
-      "url": "https://research.google/blog/analyzing-technical-documents-with-deep-review",
-      "title": "Analyzing technical documents with Deep Review",
-      "summary": "General Science",
-      "publishedAt": "2026-10-14T16:14:00.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "google-research",
-      "sourceName": "Google Research blog",
-      "class": "rss",
-      "topics": [
-        "google",
-        "research"
-      ]
-    },
-    {
-      "id": "09a39f2629ebdd36",
-      "url": "https://research.google/blog/putting-earth-ai-to-work-geospatial-agents-for-our-planets-biggest-challenges",
-      "title": "Putting Earth AI to work: Geospatial agents for our planet's biggest challenges",
-      "summary": "Earth AI",
-      "publishedAt": "2026-10-14T16:14:00.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "google-research",
-      "sourceName": "Google Research blog",
-      "class": "rss",
-      "topics": [
-        "google",
-        "research"
-      ]
-    },
-    {
-      "id": "18b611693debbbf2",
-      "url": "https://research.google/blog/research-2026-10-ways-were-amplifying-human-ingenuity",
-      "title": "Research@ 2026: 10 ways we're amplifying human ingenuity",
-      "summary": "General Science",
-      "publishedAt": "2026-10-14T16:14:00.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "google-research",
-      "sourceName": "Google Research blog",
-      "class": "rss",
-      "topics": [
-        "google",
-        "research"
-      ]
-    },
-    {
-      "id": "24cc989c02dbc2a2",
-      "url": "https://openai.com/index/sentinelone",
-      "title": "SentinelOne cuts malware analysis from weeks to hours",
-      "summary": "With OpenAI Daybreak, SentinelOne cuts weeks of malware analysis to hours, creating capacity to investigate more threats.",
-      "publishedAt": "2026-10-14T12:00:00.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "a0e0fec2c2b5f568",
-      "url": "https://openai.com/index/amp-beyond-coding",
-      "title": "Amp puts AI agents to work beyond code with OpenAI models",
-      "summary": "See how Amp pushes the frontier of what agents can do with GPT-6 Astra, Ultrafast, GPT-Live-1, and Sign in with ChatGPT.",
-      "publishedAt": "2026-10-14T12:00:00.000Z",
       "firstSeen": "2026-10-22T11:09:02.285Z",
       "source": "openai-news",
       "sourceName": "OpenAI news",

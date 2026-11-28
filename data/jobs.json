@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T07:48:40.300Z",
+  "generatedAt": "2026-11-28T20:01:41.982Z",
   "items": [
     {
       "id": "amzn-10615771",
@@ -2316,54 +2316,6 @@
       "remote": false,
       "board": "amazon-genai-india",
       "firstSeen": "2026-10-22T11:11:38.073Z"
-    },
-    {
-      "id": "gh-anthropic-5438044008",
-      "company": "Anthropic",
-      "title": "Research Engineer / Research Scientist, RL Frontiers",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5438044008",
-      "postedAt": "2026-09-29T19:03:37.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "gh-anthropic-5438030008",
-      "company": "Anthropic",
-      "title": "Research Engineer / Performance Engineer, RL Distributed Systems",
-      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5438030008",
-      "postedAt": "2026-09-29T19:03:34.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "ashby-openai-3254f6a7-6353-4a77-beec-f37b832c99ae",
-      "company": "OpenAI",
-      "title": "Applied AI Engineer, API Platform, Digital Natives",
-      "location": "New York City; Remote",
-      "url": "https://jobs.ashbyhq.com/openai/3254f6a7-6353-4a77-beec-f37b832c99ae",
-      "postedAt": "2026-09-29T17:22:50.889Z",
-      "india": false,
-      "remote": true,
-      "board": "openai",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "gh-anthropic-5432554008",
-      "company": "Anthropic",
-      "title": "Applied AI Architects, Partner",
-      "location": "Seoul, South Korea",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5432554008",
-      "postedAt": "2026-09-29T08:24:59.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
     }
   ]
 }

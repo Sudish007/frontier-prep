@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-11-28T07:48:40.300Z",
+  "generatedAt": "2026-11-28T20:01:41.982Z",
   "items": [
+    {
+      "id": "61fd21c9759b2a49",
+      "url": "https://www.youtube.com/watch?v=bZCbIoeY1fQ",
+      "title": "µP & Muon: Scaling Optimizers to Infinite Width | Stanford CS312 Lecture 4 with Tatsunori Hashimoto",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN What should an optimizer do as a model gets wider and wider? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori Hashimoto works through scaling limits and feature…",
+      "publishedAt": "2026-11-27T20:00:06.000Z",
+      "firstSeen": "2026-11-28T20:01:41.982Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "kind": "video",
+      "matched": [
+        "course"
+      ]
+    },
     {
       "id": "f8d7c161ff8b779d",
       "url": "https://www.youtube.com/watch?v=wdjnAOrS7f8",
@@ -1308,21 +1322,6 @@
       ]
     },
     {
-      "id": "af93e40e603782af",
-      "url": "https://www.youtube.com/watch?v=GPk0nNuc8S0",
-      "title": "Stanford CS547 HCI Seminar | Autumn 2026 | One Developer, Two Decades, and 30 Million Users Later",
-      "summary": "For more information about Stanford’s graduate programs, visit: https://online.stanford.edu/graduate-education October 16, 2026 This lecture covers: • How Python Tutor, a browser-based tool that visualizes code step by step across Python, Java, C, C++, and JavaScript, helps…",
-      "publishedAt": "2026-11-20T19:46:49.000Z",
-      "firstSeen": "2026-11-20T20:19:33.218Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "kind": "video",
-      "matched": [
-        "course",
-        "tutorial"
-      ]
-    },
-    {
       "id": "01872c42035d7896",
       "url": "https://arxiv.org/abs/2611.27353",
       "title": "WaXup: Weight Averaging of Experts as Data Augmentation for Robust Introspection",
@@ -1502,20 +1501,6 @@
       "kind": "paper",
       "matched": [
         "paper"
-      ]
-    },
-    {
-      "id": "342bba6e897c95a8",
-      "url": "https://www.youtube.com/watch?v=l07K2cdLofM",
-      "title": "AI Costs: Tokens, Energy, Model Choice & API Keys | Stanford CS193T Lecture 7 with Cynthia Bailey",
-      "summary": "Explore AI courses and programs from Stanford Online: https://stanford.io/4BYTekh What does it cost to use AI in tokens, dollars, electricity, and water? In this Stanford CS193T: Thinking with AI lecture recording, Senior Lecturer Cynthia Bailey reads a real Claude Code usage…",
-      "publishedAt": "2026-11-19T00:00:19.000Z",
-      "firstSeen": "2026-11-19T07:25:55.761Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "kind": "video",
-      "matched": [
-        "course"
       ]
     },
     {
