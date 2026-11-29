@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T20:01:41.982Z",
+  "generatedAt": "2026-11-29T07:27:50.318Z",
   "items": [
     {
       "id": "amzn-10615771",
@@ -2280,42 +2280,6 @@
       "remote": false,
       "board": "anthropic",
       "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "ashby-openai-e1d8b590-8a91-42bb-ba2e-64b99c87e4ac",
-      "company": "OpenAI",
-      "title": "Applied AI Engineer, Codex",
-      "location": "Sydney, Australia",
-      "url": "https://jobs.ashbyhq.com/openai/e1d8b590-8a91-42bb-ba2e-64b99c87e4ac",
-      "postedAt": "2026-09-30T02:23:54.420Z",
-      "india": false,
-      "remote": false,
-      "board": "openai",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "amzn-10565135",
-      "company": "Amazon",
-      "title": "Applied Scientist III, Advertising Trust",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10565135/applied-scientist-iii-advertising-trust",
-      "postedAt": "2026-09-30T00:00:00.000Z",
-      "india": true,
-      "remote": false,
-      "board": "amazon-genai-india",
-      "firstSeen": "2026-10-22T11:11:38.073Z"
-    },
-    {
-      "id": "amzn-10565259",
-      "company": "Amazon",
-      "title": "Applied Scientist II, Alexa Ads",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10565259/applied-scientist-ii-alexa-ads",
-      "postedAt": "2026-09-30T00:00:00.000Z",
-      "india": true,
-      "remote": false,
-      "board": "amazon-genai-india",
-      "firstSeen": "2026-10-22T11:11:38.073Z"
     }
   ]
 }

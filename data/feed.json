@@ -1,6 +1,21 @@
 {
-  "generatedAt": "2026-11-28T20:01:41.982Z",
+  "generatedAt": "2026-11-29T07:27:50.318Z",
   "items": [
+    {
+      "id": "646e063ef6f3f810",
+      "url": "https://www.youtube.com/watch?v=hpkd9OYyrXU",
+      "title": "µP, Momentum & Weight Decay Predictions | Stanford CS312 Quiz Review with Tatsunori Hashimoto",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN How much loss do you lose by mistuning learning rate times weight decay, and when does momentum stop mattering? In this Stanford CS312: Deep Learning Alchemy quiz review, Assistant Professor Tatsunori…",
+      "publishedAt": "2026-11-28T20:00:31.000Z",
+      "firstSeen": "2026-11-29T07:27:50.318Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "class": "atom",
+      "topics": [
+        "fundamentals",
+        "video"
+      ]
+    },
     {
       "id": "71c7aad5f1d4cec4",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
@@ -4126,24 +4141,10 @@
       ]
     },
     {
-      "id": "5b158888670aa71b",
-      "url": "https://simonwillison.net/2026/Nov/17/datasette-lite",
-      "title": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
-      "summary": "Datasette Lite is my port of the Datasette Python application to run directly in the browser using WebAssembly and Pyodide . I've released a complete rewrite of Datasette Lite using service workers, and it's now almost indistinguishable from the real server-side application. You…",
-      "publishedAt": "2026-11-17T16:48:33.000Z",
-      "firstSeen": "2026-11-17T20:55:08.712Z",
-      "source": "simon-willison",
-      "sourceName": "Simon Willison's weblog",
-      "class": "atom",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
       "id": "5bfa4c0336cda25e",
       "url": "https://www.youtube.com/watch?v=qbsb9DpdZ6s",
       "title": "This algorithm changed how I think about compression | Compression & Intelligence, part 3",
-      "summary": "Arithmetic codes and what they reflect about compression & intelligence Channel career fair: https://3b1b.com/talent New store items! https://3b1b.com/store Early views for supporters: https://3b1b.com/support On Arithmetic Codes:…",
+      "summary": "Arithmetic codes and what they reflect about compression & intelligence Channel career fair: https://3b1b.com/talent New store items: https://3b1b.com/store Early views for supporters: https://3b1b.com/support On Arithmetic Codes:…",
       "publishedAt": "2026-11-17T16:43:16.000Z",
       "firstSeen": "2026-11-17T20:55:08.712Z",
       "source": "yt-3b1b",
@@ -9910,48 +9911,6 @@
       "class": "rss",
       "topics": [
         "engineering"
-      ]
-    },
-    {
-      "id": "3733c75a28bf26df",
-      "url": "https://huggingface.co/blog/flux-3",
-      "title": "Welcome FLUX.3 Image Klein in Diffusers",
-      "summary": "",
-      "publishedAt": "2026-10-15T00:00:00.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "9d251ac6836a600d",
-      "url": "https://huggingface.co/blog/meta-muse-spark-open",
-      "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
-      "summary": "",
-      "publishedAt": "2026-10-15T00:00:00.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "dd00c04c9b95848e",
-      "url": "https://openai.com/index/sullivan-cromwell",
-      "title": "Sullivan & Cromwell brings legal expertise into agreement review",
-      "summary": "In collaboration with OpenAI, Sullivan & Cromwell developed Agreement Analyzer, an AI tool for identifying issues in a draft agreement.",
-      "publishedAt": "2026-10-15T00:00:00.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
       ]
     }
   ]
