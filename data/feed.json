@@ -1,6 +1,21 @@
 {
-  "generatedAt": "2026-11-29T07:27:50.318Z",
+  "generatedAt": "2026-11-29T20:30:36.929Z",
   "items": [
+    {
+      "id": "4822f492890c89f8",
+      "url": "https://www.youtube.com/watch?v=yYdwC786e1A",
+      "title": "Loss Landscapes: Basins, River Valleys & Saddle Points | Stanford CS312 Lecture 5 with Suhas Kotha",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN Why can you average fine-tuned models but not two models pre-trained from scratch? In this Stanford CS312: Deep Learning Alchemy lecture, PhD student Suhas Kotha presents three mental models of the…",
+      "publishedAt": "2026-11-29T20:00:02.000Z",
+      "firstSeen": "2026-11-29T20:30:36.929Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "class": "atom",
+      "topics": [
+        "fundamentals",
+        "video"
+      ]
+    },
     {
       "id": "646e063ef6f3f810",
       "url": "https://www.youtube.com/watch?v=hpkd9OYyrXU",
@@ -2263,21 +2278,6 @@
       "topics": [
         "google",
         "research"
-      ]
-    },
-    {
-      "id": "e86f60394ab27463",
-      "url": "https://www.youtube.com/watch?v=e1VYwgm9-_s",
-      "title": "Stanford CS547 HCI Seminar | Autumn 2026 | What can CSCW Teach us About How to Work with Agents?",
-      "summary": "For more information about Stanford’s graduate programs, visit: https://online.stanford.edu/graduate-education October 23, 2026 This lecture covers: • How CSCW theories about shared artifacts, mutual awareness, and formalizing social requirements can inform the design of systems…",
-      "publishedAt": "2026-11-23T17:00:31.000Z",
-      "firstSeen": "2026-11-23T23:53:31.205Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "class": "atom",
-      "topics": [
-        "fundamentals",
-        "video"
       ]
     },
     {
@@ -9841,76 +9841,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "a72d1e4da6b0e106",
-      "url": "https://openai.com/index/introducing-the-rosalind-academic-plan",
-      "title": "Bringing GPT-Rosalind to academic research labs",
-      "summary": "Introducing the Rosalind Academic Plan, offering eligible academic labs sponsored access to GPT-Rosalind and tools to advance life sciences research.",
-      "publishedAt": "2026-10-15T19:00:00.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "0e4f8374803f0b7c",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-openai-software-engineer",
-      "title": "The Pulse: OpenAI software engineer accused of spying",
-      "summary": "Also: insider details on how and why Anthropic moved off Git, a new trend of AI-assisted coding rounds inside of Big Tech, and more",
-      "publishedAt": "2026-10-15T16:55:18.000Z",
-      "firstSeen": "2026-10-22T11:11:38.073Z",
-      "source": "pragmatic-engineer",
-      "sourceName": "The Pragmatic Engineer",
-      "class": "rss",
-      "topics": [
-        "career"
-      ]
-    },
-    {
-      "id": "1d4cff712a9a1281",
-      "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery",
-      "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
-      "summary": "Accelerating the search for novel antimicrobial peptides using Google Antigravity for Science.",
-      "publishedAt": "2026-10-15T16:08:03.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "deepmind-blog",
-      "sourceName": "Google DeepMind blog",
-      "class": "rss",
-      "topics": [
-        "google"
-      ]
-    },
-    {
-      "id": "fa14b8f7db4605df",
-      "url": "https://openai.com/index/teaching-students-to-think-and-learn-through-questions",
-      "title": "Teaching students to think and learn through questions",
-      "summary": "Celebrate Teachers’ Day with AI for Educators in Brazilian Portuguese and see how Study Mode can help teachers support active, step-by-step learning.",
-      "publishedAt": "2026-10-15T13:00:00.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "e3c36d4422c6129b",
-      "url": "https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes",
-      "title": "Apertus 1.5 Release Notes",
-      "summary": "",
-      "publishedAt": "2026-10-15T09:08:45.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
       ]
     }
   ]

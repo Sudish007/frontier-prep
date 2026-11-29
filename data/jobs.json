@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:27:50.318Z",
+  "generatedAt": "2026-11-29T20:30:36.929Z",
   "items": [
     {
       "id": "amzn-10615771",
@@ -2268,18 +2268,6 @@
       "remote": false,
       "board": "amazon-genai-india",
       "firstSeen": "2026-10-22T11:11:38.073Z"
-    },
-    {
-      "id": "gh-anthropic-5439499008",
-      "company": "Anthropic",
-      "title": "Applied AI Architects, Partner ",
-      "location": "Tokyo, Japan",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5439499008",
-      "postedAt": "2026-09-30T09:37:09.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
     }
   ]
 }
