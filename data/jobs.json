@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:30:36.929Z",
+  "generatedAt": "2026-11-30T08:22:07.054Z",
   "items": [
     {
       "id": "amzn-10615771",
@@ -2244,30 +2244,6 @@
       "remote": true,
       "board": "openai",
       "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "amzn-10567078",
-      "company": "Amazon",
-      "title": "Applied Scientist II, Buyer Risk Prevention (BRP)",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10567078/applied-scientist-ii-buyer-risk-prevention-brp",
-      "postedAt": "2026-10-01T00:00:00.000Z",
-      "india": true,
-      "remote": false,
-      "board": "amazon-genai-india",
-      "firstSeen": "2026-10-22T11:11:38.073Z"
-    },
-    {
-      "id": "amzn-10567079",
-      "company": "Amazon",
-      "title": "Applied Scientist II, Buyer Risk Prevention (BRP)",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10567079/applied-scientist-ii-buyer-risk-prevention-brp",
-      "postedAt": "2026-10-01T00:00:00.000Z",
-      "india": true,
-      "remote": false,
-      "board": "amazon-genai-india",
-      "firstSeen": "2026-10-22T11:11:38.073Z"
     }
   ]
 }
