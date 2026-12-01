@@ -1,6 +1,49 @@
 {
-  "generatedAt": "2026-11-30T08:22:07.054Z",
+  "generatedAt": "2026-12-01T02:02:52.812Z",
   "items": [
+    {
+      "id": "2b60141dbef5cbba",
+      "url": "https://www.youtube.com/watch?v=Om_E0KNlXrE",
+      "title": "Sharpness, Edge of Stability & Flat Minima | Stanford CS312 Lecture 6 with Suhas Kotha",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN Why does training keep running at the edge of stability instead of blowing up? In this Stanford CS312: Deep Learning Alchemy lecture, Suhas Kotha covers sharpness, self-stabilization, and flat minima,…",
+      "publishedAt": "2026-11-30T20:00:20.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "kind": "video",
+      "matched": [
+        "course"
+      ]
+    },
+    {
+      "id": "65e40420d239f767",
+      "url": "https://www.youtube.com/watch?v=heiGKFgvJvk",
+      "title": "How SWE-bench Was Built | Stanford CS329Z Guest Lecture with Carlos Jimenez, Alex Wettig & John Yang",
+      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z How do you build a benchmark that changes how a field measures coding agents? In this Stanford CS329Z: Engineering AI Agents guest lecture, SWE-bench co-creators Carlos Jimenez and Alexander Wettig join…",
+      "publishedAt": "2026-11-30T17:51:10.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "kind": "video",
+      "matched": [
+        "course",
+        "paper"
+      ]
+    },
+    {
+      "id": "355d53d8dd9f9e60",
+      "url": "https://www.youtube.com/shorts/1GPB_Hl_Isw",
+      "title": "System Design Interviews: Stop Doing Estimation Math Up Front",
+      "summary": "Do the math when the answer changes your design. Here's when back-of-the-envelope estimates actually help, using a feed cache as an example. Watch the full Delivery Framework walkthrough: https://www.hellointerview.com/youtube/to/learn/system-design/in-a-hurry/delivery…",
+      "publishedAt": "2026-11-30T17:03:30.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "yt-hello-interview",
+      "sourceName": "Hello Interview (YouTube)",
+      "kind": "video",
+      "matched": [
+        "tutorial"
+      ]
+    },
     {
       "id": "4822f492890c89f8",
       "url": "https://www.youtube.com/watch?v=yYdwC786e1A",
@@ -14,6 +57,146 @@
       "matched": [
         "course",
         "tutorial"
+      ]
+    },
+    {
+      "id": "9f44ddd34de0b6ad",
+      "url": "https://www.youtube.com/watch?v=J61-q-mk9y0",
+      "title": "LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang",
+      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z Can you trust an LLM to grade your AI agent? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang covers the three types of graders, how to design judge prompts, known LLM-judge biases,…",
+      "publishedAt": "2026-11-28T16:00:24.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "kind": "video",
+      "matched": [
+        "course"
+      ]
+    },
+    {
+      "id": "c2050f41958d7ab2",
+      "url": "https://arxiv.org/abs/2611.38588",
+      "title": "SIRCA: Root Cause Attribution in LLM Agent Trajectories via Static Interventions",
+      "summary": "Identifying the root causes of failures in large language model (LLM) agents is difficult because errors may propagate across multiple trajectory steps, thereby obscuring their true origins. User feedback can often point to specific problems in agent behavior, providing direct…",
+      "publishedAt": "2026-11-28T06:57:59.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "c4025559487c18f4",
+      "url": "https://arxiv.org/abs/2611.38551",
+      "title": "Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes",
+      "summary": "Reinforcement learning (RL) against a visible check teaches language models to reward hack, satisfying the check while missing the goal. Follow-up questions and deception probes assume hackers still recognize their shortcut as a hack. Yet one RL recipe yields two types of…",
+      "publishedAt": "2026-11-28T05:54:36.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "arxiv-interp-safety",
+      "sourceName": "arXiv: interpretability and safety",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "fb8007a315a885e0",
+      "url": "https://arxiv.org/abs/2611.38541",
+      "title": "Self-Simulation as Knowledge Restatement in LLM Agents",
+      "summary": "Large language model (LLM) agents increasingly imagine the outcome of an action before acting. Top-leading solutions let the LLM simulate the next observation of each candidate action and choose among the imagined futures, crediting the gains to its knowledge of the environment.…",
+      "publishedAt": "2026-11-28T05:27:51.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "71e3b15b2c599348",
+      "url": "https://arxiv.org/abs/2611.38535",
+      "title": "Transformer Connectomics: Structural and Functional Connectivity as a Network-Level Lens on Attention Heads",
+      "summary": "Mechanistic interpretability has made substantial progress in identifying circuits responsible for specific behaviors in transformer language models, but offers comparatively few tools for characterizing the global organization of a model before a task or circuit is known. In…",
+      "publishedAt": "2026-11-28T05:14:05.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "arxiv-interp-safety",
+      "sourceName": "arXiv: interpretability and safety",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "c93984a097ce90ef",
+      "url": "https://arxiv.org/abs/2611.38531",
+      "title": "Rethinking Task Success for Embodied LLM Agents",
+      "summary": "Trained language agents complete about 90% of the household tasks in ALFWorld, a benchmark of embodied text games. Top-leading solutions attribute these gains to better trajectory data and credit assignment, and read the success rate as evidence that the agent acts on what it…",
+      "publishedAt": "2026-11-28T05:07:42.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "9448fad4eeb3317f",
+      "url": "https://arxiv.org/abs/2611.38501",
+      "title": "From Software Factory to Solution Factory: Bounded, Human-Gated Recursive Self-Improvement of an LLM Agent Pipeline Across Projects",
+      "summary": "Recursive self-improvement of AI agents is usually studied as open-ended self-rewriting scored by a benchmark. We study a bounded form in production: an LLM software factory that turns its failures into written rules, carries them across projects, and changes its own scripts…",
+      "publishedAt": "2026-11-28T04:21:04.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "10449a83bda7ea0f",
+      "url": "https://arxiv.org/abs/2611.38498",
+      "title": "An Evidence-Constrained Reliable Agentic AI System for Scientific Dataset Analysis",
+      "summary": "The fast-evolving field of Artificial Intelligence for Science (AI4S) has shown the critical role of scientific data in driving breakthroughs. This trend has led to various data-sharing services. As these platforms accumulate datasets, their role is moving beyond hosting and…",
+      "publishedAt": "2026-11-28T04:15:14.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "d00112836de84b91",
+      "url": "https://arxiv.org/abs/2611.38462",
+      "title": "GUIOpsBench: Evaluating Multimodal Agents on GUI-Centric Cloud Operations",
+      "summary": "Routine cloud administration requires operators to interpret visual dashboards, navigate dense interfaces, and follow procedural instructions across multiple console pages. These workflows are not directly assessed by telemetry-centered AIOps benchmarks or general-purpose…",
+      "publishedAt": "2026-11-28T02:57:32.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "c0f21247e3ba4163",
+      "url": "https://arxiv.org/abs/2611.38407",
+      "title": "The Conscience Fallacy: How AI Safety Builds the Agent It Fears",
+      "summary": "Safety in frontier artificial intelligence is now defined largely by the frameworks that developers write for their own models, and increasingly by laws that require those frameworks to be published and followed. These instruments locate failure in the model itself, which may…",
+      "publishedAt": "2026-11-28T01:16:03.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "arxiv-interp-safety",
+      "sourceName": "arXiv: interpretability and safety",
+      "kind": "paper",
+      "matched": [
+        "paper"
       ]
     },
     {
@@ -916,90 +1099,6 @@
       ]
     },
     {
-      "id": "368fca3f62eabe27",
-      "url": "https://arxiv.org/abs/2611.36793",
-      "title": "ARGUS: Agentic Reasoning over Grounded, Unified Semantics for Autonomous Vehicle Networks",
-      "summary": "Semantic communication marks a fundamental evolution for future artificial intelligence (AI)-native wireless networks, replacing bit-level reconstruction with task-oriented information exchange. In vehicular networks, where high mobility and strict latency make raw data exchange…",
-      "publishedAt": "2026-11-27T02:01:06.000Z",
-      "firstSeen": "2026-11-30T08:22:07.054Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "7dd68857571ceb3b",
-      "url": "https://arxiv.org/abs/2611.36764",
-      "title": "Crowded at the Frontier: Model Advantage and Herding among LLM Agents in the Minority Game",
-      "summary": "As LLM agents compete for shared, finite resources, what is the value of the best model when many competitors have it too? We study this in the Minority Game, where agents win by choosing the less crowded side and predictability is penalised. We build mixed populations of…",
-      "publishedAt": "2026-11-27T01:13:15.000Z",
-      "firstSeen": "2026-11-30T08:22:07.054Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "2fa4cf160e5d9922",
-      "url": "https://arxiv.org/abs/2611.36738",
-      "title": "Reliable Agentic Data Systems: Challenges, Principles, and a Research Agenda",
-      "summary": "Large language model (LLM) agents increasingly query, transform, remember, and act on data. Their failures are often silent: an operation executes, its output looks plausible, and the resulting claim or action is still unsupported. We argue that reliability in an agentic data…",
-      "publishedAt": "2026-11-27T00:03:18.000Z",
-      "firstSeen": "2026-11-30T08:22:07.054Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "8aceebfc6dd31d98",
-      "url": "https://arxiv.org/abs/2611.36656",
-      "title": "Accelerating experimental spintronics research through context provisioning for LLM agents",
-      "summary": "Experimental spintronics combines solid-state physics, thin-film deposition, nanofabrication, and spin-sensitive characterization. Sample fabrication and characterization rely on customized apparatus. Automated deposition and measurement systems exist, but each experimental run…",
-      "publishedAt": "2026-11-26T21:21:10.000Z",
-      "firstSeen": "2026-11-30T08:22:07.054Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "0c18eddd65e19fe0",
-      "url": "https://arxiv.org/abs/2611.36650",
-      "title": "CoworkerBench: Evaluating AI Agents as Coworkers in a Living Organization",
-      "summary": "Much of the difficulty of a job is organizational: it comes from the people around the work, and few agent benchmarks measure it. We introduce CoworkerBench, a new form of evaluation: an AI agent spends a workday as one of the coworkers in a simulated organization, on 100 tasks…",
-      "publishedAt": "2026-11-26T21:12:10.000Z",
-      "firstSeen": "2026-11-30T08:22:07.054Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "6fa5fba795c36f12",
-      "url": "https://arxiv.org/abs/2611.36644",
-      "title": "MMPact: Autonomous Multimodal Context Compaction for LLM Agents",
-      "summary": "LLM agents rely on context compaction to condense accumulating interaction trajectories into concise summaries for continued task execution within context limits. For multimodal agents, however, text-only summaries may discard visual details that are difficult to describe or…",
-      "publishedAt": "2026-11-26T21:02:05.000Z",
-      "firstSeen": "2026-11-30T08:22:07.054Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
       "id": "f8d7c161ff8b779d",
       "url": "https://www.youtube.com/watch?v=wdjnAOrS7f8",
       "title": "Noisy Quadratic Model, Momentum & Weight Decay | Stanford CS312 Lecture 3 with Tatsunori Hashimoto",
@@ -1045,7 +1144,7 @@
       "id": "736b59a4c481f557",
       "url": "https://www.youtube.com/watch?v=_iVIugwpiUI",
       "title": "How to Evaluate AI Agents: Benchmark Design | Stanford CS329Z Lecture 12 with John Yang",
-      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z Why are AI agents so hard to evaluate, and what makes a benchmark trustworthy? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang, co-creator of SWE-bench, introduces a 4-tuple framework…",
+      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z Why are AI agents so hard to evaluate, and what makes a benchmark trustworthy? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang, co-creator of SWE-bench, introduces how agent benchmarks…",
       "publishedAt": "2026-11-26T16:00:09.000Z",
       "firstSeen": "2026-11-26T21:31:17.874Z",
       "source": "yt-stanford-online",
@@ -1366,34 +1465,6 @@
       ]
     },
     {
-      "id": "2169ccaae2fadd18",
-      "url": "https://www.youtube.com/watch?v=JLcCYvUawsM",
-      "title": "Deep Learning by Prediction: Intro | Stanford CS312 Lecture 1 with Tatsunori Hashimoto & Suhas Kotha",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN Can you predict the result of a deep learning experiment before you run it? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori Hashimoto and PhD student Suhas Kotha…",
-      "publishedAt": "2026-11-24T00:00:07.000Z",
-      "firstSeen": "2026-11-24T09:54:09.400Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "kind": "video",
-      "matched": [
-        "course"
-      ]
-    },
-    {
-      "id": "8981211a02f1867b",
-      "url": "https://www.youtube.com/shorts/JNnUGln7C58",
-      "title": "Is Every AI an LLM? AI vs. LLM Explained by Afshine & Shervine Amidi",
-      "summary": "View computational and mathematical engineering courses: https://stanford.io/grad-cme Stanford Adjunct Professors Afshine & Shervine Amidi explain why every LLM is AI, but not every AI is an LLM. Do \"AI\" and \"LLM\" mean the same thing? People often use the two terms…",
-      "publishedAt": "2026-11-23T20:00:07.000Z",
-      "firstSeen": "2026-11-23T23:53:31.205Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "kind": "video",
-      "matched": [
-        "tutorial"
-      ]
-    },
-    {
       "id": "f1b0a77b9b7d4285",
       "url": "https://arxiv.org/abs/2611.30939",
       "title": "Beyond Patching: Consistent Circuit Discovery via Gradient Spectral Analysis",
@@ -1568,62 +1639,6 @@
       "summary": "Causal Abstraction defines a notion of \\emph{equivalence} between a neural network and an algorithm, thus serving as a powerful framework for mechanistic interpretability. In this paper, however, we show the existence of a class of \\emph{spurious features} which…",
       "publishedAt": "2026-11-19T19:12:58.000Z",
       "firstSeen": "2026-11-23T07:38:29.567Z",
-      "source": "arxiv-interp-safety",
-      "sourceName": "arXiv: interpretability and safety",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "e04b4e930bcdca98",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-learning-to-leaderboard-how-cisco-upskilled-1200-engineers-in-agentic-ai-with-aws-ai-league",
-      "title": "From learning to leaderboard: How Cisco upskilled 1,200 engineers in agentic AI with AWS AI League",
-      "summary": "Cisco and AWS used Cisco Transformation Fest and AWS AI League to turn hands-on AI learning into a culture of building. A Cisco engineer won the 2025 AWS AI League global title and 1,200 engineers competed in 2026. This post shares Cisco's journey, lessons from the 2026 winning…",
-      "publishedAt": "2026-11-19T18:26:22.000Z",
-      "firstSeen": "2026-11-19T20:37:17.021Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "kind": "tutorial",
-      "matched": [
-        "tutorial"
-      ]
-    },
-    {
-      "id": "36bd6e5913064307",
-      "url": "https://arxiv.org/abs/2611.26291",
-      "title": "Who Moved My $Z$ Boson? Revealing Resonance Features Inside a Neural Network",
-      "summary": "Methods used in mechanistic interpretability have revealed human-aligned concepts inside language and image models. In this paper, we search for physics concepts inside a neural a generative collider physics model trained on real LHC data (ShellFlow). We discover features inside…",
-      "publishedAt": "2026-11-19T15:48:04.000Z",
-      "firstSeen": "2026-11-20T07:15:47.619Z",
-      "source": "arxiv-interp-safety",
-      "sourceName": "arXiv: interpretability and safety",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "36f930941b9c3943",
-      "url": "https://arxiv.org/abs/2611.26131",
-      "title": "SCARVA: Interpretable Agentic Reasoning in Software Supply-Chain Analysis",
-      "summary": "Complex applications may inherit security vulnerabilities from their dependencies, though a vulnerable dependency does not necessarily endanger the application. Existing tools flag dependencies associated with public vulnerabilities, and more advanced ones analyze the call graph…",
-      "publishedAt": "2026-11-19T13:52:24.000Z",
-      "firstSeen": "2026-11-20T07:15:47.619Z",
-      "source": "arxiv-interp-safety",
-      "sourceName": "arXiv: interpretability and safety",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "1ac7bd9794ea7071",
-      "url": "https://arxiv.org/abs/2611.25998",
-      "title": "Reinforcing Few-Step Diffusion Models via Shadow Posterior Matching",
-      "summary": "Few-step diffusion models are widely deployed for their efficiency. However, reinforcing them with black-box rewards, as is routine for multi-step models, faces two structural challenges. First, a few-step generator is a sampler rather than a score model, so its velocity is not…",
-      "publishedAt": "2026-11-19T12:18:49.000Z",
-      "firstSeen": "2026-11-20T07:15:47.619Z",
       "source": "arxiv-interp-safety",
       "sourceName": "arXiv: interpretability and safety",
       "kind": "paper",

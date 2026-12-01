@@ -1,6 +1,410 @@
 {
-  "generatedAt": "2026-11-30T08:22:07.054Z",
+  "generatedAt": "2026-12-01T02:02:52.812Z",
   "items": [
+    {
+      "id": "c13aec133dbe66c3",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "title": "v2.1.333",
+      "summary": "What's changed Added REVIEW.md support to /code-review : local reviews now follow the root REVIEW.md on your repository's default branch Added the ability for Claude to stop one running agent of a workflow while the others continue Gateway: Added error.details.error_code:…",
+      "publishedAt": "2026-11-30T22:30:49.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "rel-claude-code",
+      "sourceName": "claude-code releases",
+      "class": "atom",
+      "topics": [
+        "anthropic",
+        "engineering"
+      ]
+    },
+    {
+      "id": "e093bb0035b60f22",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "summary": "",
+      "publishedAt": "2026-11-30T22:15:02.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "hf-blog",
+      "sourceName": "Hugging Face blog",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "022ac7a78f7e051c",
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead",
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "summary": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+      "publishedAt": "2026-11-30T22:02:40.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "4832aa98849e7246",
+      "url": "https://www.youtube.com/shorts/jDa0PE8k-5o",
+      "title": "The three fruits puzzle",
+      "summary": "Part of a series of monthly puzzlers: https://momath.org/mindbenders/",
+      "publishedAt": "2026-11-30T21:30:49.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "yt-3b1b",
+      "sourceName": "3Blue1Brown (YouTube)",
+      "class": "atom",
+      "topics": [
+        "fundamentals",
+        "video"
+      ]
+    },
+    {
+      "id": "fc1f21cfce21a028",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.61.0",
+      "title": "v3.61.0",
+      "summary": "3.61.0 (2026-11-30) Features api: deprecate Evals and saved prompt references ( #4351 ) ( d46cf5b ) Bug Fixes honor module base URL changes for WebSocket connections ( #4319 ) ( 3146a6d ) recheck browser cancellation after approval callbacks ( #4322 ) ( 0633d4f ) Performance…",
+      "publishedAt": "2026-11-30T21:21:41.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "rel-openai-py",
+      "sourceName": "openai-python releases",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "engineering"
+      ]
+    },
+    {
+      "id": "2c78892f06f0dfaa",
+      "url": "https://www.amazon.science/blog/toward-sample-efficient-agentic-post-training",
+      "title": "Toward sample-efficient agentic post-training",
+      "summary": "Five lessons on helping agents learn more from every training run.",
+      "publishedAt": "2026-11-30T20:27:35.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "amazon-science",
+      "sourceName": "Amazon Science",
+      "class": "rss",
+      "topics": [
+        "amazon",
+        "research"
+      ]
+    },
+    {
+      "id": "2b60141dbef5cbba",
+      "url": "https://www.youtube.com/watch?v=Om_E0KNlXrE",
+      "title": "Sharpness, Edge of Stability & Flat Minima | Stanford CS312 Lecture 6 with Suhas Kotha",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN Why does training keep running at the edge of stability instead of blowing up? In this Stanford CS312: Deep Learning Alchemy lecture, Suhas Kotha covers sharpness, self-stabilization, and flat minima,…",
+      "publishedAt": "2026-11-30T20:00:20.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "class": "atom",
+      "topics": [
+        "fundamentals",
+        "video"
+      ]
+    },
+    {
+      "id": "806a7ddd101f6987",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress",
+      "title": "Week Progress",
+      "summary": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to…",
+      "publishedAt": "2026-11-30T19:57:27.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "simon-willison",
+      "sourceName": "Simon Willison's weblog",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "83090a315c090177",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
+      "title": "v2.15.0",
+      "summary": "Features api: add api_key_requester_unconfirmed error code to the Admin API api: add error codes for cost report size limits api: add the user_profile_cleared error code to workspace updates Bug Fixes client: tighten argument checks in structured output helpers credentials:…",
+      "publishedAt": "2026-11-30T19:30:21.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "rel-anthropic-sdk-py",
+      "sourceName": "anthropic-sdk-python releases",
+      "class": "atom",
+      "topics": [
+        "anthropic",
+        "engineering"
+      ]
+    },
+    {
+      "id": "1acced75487b5ba9",
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal",
+      "title": "Bringing climate risk into focus with GenFocal",
+      "summary": "Climate & Sustainability",
+      "publishedAt": "2026-11-30T19:25:53.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "google-research",
+      "sourceName": "Google Research blog",
+      "class": "rss",
+      "topics": [
+        "google",
+        "research"
+      ]
+    },
+    {
+      "id": "6db54d025fb00082",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1",
+      "title": "v0.26.1",
+      "summary": "0.26.1 (2026-11-30) Bug Fixes deps: update httpx2 requirement from >=2.16.0 to >=2.16.2 in /examples/realtime/twilio ( #6196 ) ( cd68216 ) deps: update httpx2 requirement from >=2.16.0 to >=2.16.2 in /examples/realtime/twilio_sip ( #6198 ) ( 0d10b5d ) deps: update httpx2…",
+      "publishedAt": "2026-11-30T18:58:53.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "rel-openai-agents",
+      "sourceName": "openai-agents-python releases",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "engineering"
+      ]
+    },
+    {
+      "id": "ab032c4e503745fa",
+      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
+      "publishedAt": "2026-11-30T18:55:54.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "177193510e3da430",
+      "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
+      "publishedAt": "2026-11-30T18:51:36.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "b85428b4fff737c0",
+      "url": "https://www.youtube.com/watch?v=S01Brt-Svdw",
+      "title": "4 years of ChatGPT",
+      "summary": "",
+      "publishedAt": "2026-11-30T18:46:13.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "65e40420d239f767",
+      "url": "https://www.youtube.com/watch?v=heiGKFgvJvk",
+      "title": "How SWE-bench Was Built | Stanford CS329Z Guest Lecture with Carlos Jimenez, Alex Wettig & John Yang",
+      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z How do you build a benchmark that changes how a field measures coding agents? In this Stanford CS329Z: Engineering AI Agents guest lecture, SWE-bench co-creators Carlos Jimenez and Alexander Wettig join…",
+      "publishedAt": "2026-11-30T17:51:10.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "class": "atom",
+      "topics": [
+        "fundamentals",
+        "video"
+      ]
+    },
+    {
+      "id": "355d53d8dd9f9e60",
+      "url": "https://www.youtube.com/shorts/1GPB_Hl_Isw",
+      "title": "System Design Interviews: Stop Doing Estimation Math Up Front",
+      "summary": "Do the math when the answer changes your design. Here's when back-of-the-envelope estimates actually help, using a feed cache as an example. Watch the full Delivery Framework walkthrough: https://www.hellointerview.com/youtube/to/learn/system-design/in-a-hurry/delivery…",
+      "publishedAt": "2026-11-30T17:03:30.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "yt-hello-interview",
+      "sourceName": "Hello Interview (YouTube)",
+      "class": "atom",
+      "topics": [
+        "interview",
+        "video"
+      ]
+    },
+    {
+      "id": "b9352a732319cd1c",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The…",
+      "publishedAt": "2026-11-30T17:00:54.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "msr-blog",
+      "sourceName": "Microsoft Research blog",
+      "class": "rss",
+      "topics": [
+        "microsoft",
+        "research"
+      ]
+    },
+    {
+      "id": "bfe2889e22dfdeff",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "title": "How agents are reshaping software engineering",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "google-ai-blog",
+      "sourceName": "Google: The Keyword, AI",
+      "class": "rss",
+      "topics": [
+        "google"
+      ]
+    },
+    {
+      "id": "4dbb5820bd85079e",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "summary": "",
+      "publishedAt": "2026-11-30T16:17:39.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "hf-blog",
+      "sourceName": "Hugging Face blog",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "7d9b2122caf56112",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "summary": "",
+      "publishedAt": "2026-11-30T15:10:01.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "hf-blog",
+      "sourceName": "Hugging Face blog",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "d5107bd9e7266d24",
+      "url": "https://latent.space/p/canva",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "edc6d3799d6043c0",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "google-ai-blog",
+      "sourceName": "Google: The Keyword, AI",
+      "class": "rss",
+      "topics": [
+        "google"
+      ]
+    },
+    {
+      "id": "fc5f805c35b9ff79",
+      "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+      "title": "My recent talks on the state of post-training & open models",
+      "summary": "Some things I’ve spent a lot of time on in the last few months.",
+      "publishedAt": "2026-11-30T14:15:28.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "interconnects",
+      "sourceName": "Interconnects (Nathan Lambert)",
+      "class": "rss",
+      "topics": [
+        "research"
+      ]
+    },
+    {
+      "id": "39c5aa0c0843bc0f",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "summary": "",
+      "publishedAt": "2026-11-30T13:56:10.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "hf-blog",
+      "sourceName": "Hugging Face blog",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "3032eb2f1af83c2c",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "title": "Edge AI in wonderland",
+      "summary": "",
+      "publishedAt": "2026-11-30T11:16:32.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "hf-blog",
+      "sourceName": "Hugging Face blog",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "56ed04547c658dca",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
+    {
+      "id": "42e75c4eeacc3a39",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "title": "People must remain in control of the future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
+    {
+      "id": "e1c113cf7eac76ad",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
     {
       "id": "bac68c4c09ffe7d6",
       "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
@@ -33,7 +437,7 @@
     {
       "id": "646e063ef6f3f810",
       "url": "https://www.youtube.com/watch?v=hpkd9OYyrXU",
-      "title": "µP, Momentum & Weight Decay Predictions | Stanford CS312 Quiz Review with Tatsunori Hashimoto",
+      "title": "Optimization Hyperparameter Invariants Predictions | Stanford CS312 Quiz Review Tatsunori Hashimoto",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN How much loss do you lose by mistuning learning rate times weight decay, and when does momentum stop mattering? In this Stanford CS312: Deep Learning Alchemy quiz review, Assistant Professor Tatsunori…",
       "publishedAt": "2026-11-28T20:00:31.000Z",
       "firstSeen": "2026-11-29T07:27:50.318Z",
@@ -60,6 +464,126 @@
       ]
     },
     {
+      "id": "9f44ddd34de0b6ad",
+      "url": "https://www.youtube.com/watch?v=J61-q-mk9y0",
+      "title": "LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang",
+      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z Can you trust an LLM to grade your AI agent? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang covers the three types of graders, how to design judge prompts, known LLM-judge biases,…",
+      "publishedAt": "2026-11-28T16:00:24.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "class": "atom",
+      "topics": [
+        "fundamentals",
+        "video"
+      ]
+    },
+    {
+      "id": "c2050f41958d7ab2",
+      "url": "https://arxiv.org/abs/2611.38588",
+      "title": "SIRCA: Root Cause Attribution in LLM Agent Trajectories via Static Interventions",
+      "summary": "Identifying the root causes of failures in large language model (LLM) agents is difficult because errors may propagate across multiple trajectory steps, thereby obscuring their true origins. User feedback can often point to specific problems in agent behavior, providing direct…",
+      "publishedAt": "2026-11-28T06:57:59.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "class": "atom",
+      "topics": [
+        "papers",
+        "engineering"
+      ]
+    },
+    {
+      "id": "c4025559487c18f4",
+      "url": "https://arxiv.org/abs/2611.38551",
+      "title": "Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes",
+      "summary": "Reinforcement learning (RL) against a visible check teaches language models to reward hack, satisfying the check while missing the goal. Follow-up questions and deception probes assume hackers still recognize their shortcut as a hack. Yet one RL recipe yields two types of…",
+      "publishedAt": "2026-11-28T05:54:36.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "arxiv-interp-safety",
+      "sourceName": "arXiv: interpretability and safety",
+      "class": "atom",
+      "topics": [
+        "papers",
+        "alignment"
+      ]
+    },
+    {
+      "id": "fb8007a315a885e0",
+      "url": "https://arxiv.org/abs/2611.38541",
+      "title": "Self-Simulation as Knowledge Restatement in LLM Agents",
+      "summary": "Large language model (LLM) agents increasingly imagine the outcome of an action before acting. Top-leading solutions let the LLM simulate the next observation of each candidate action and choose among the imagined futures, crediting the gains to its knowledge of the environment.…",
+      "publishedAt": "2026-11-28T05:27:51.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "class": "atom",
+      "topics": [
+        "papers",
+        "engineering"
+      ]
+    },
+    {
+      "id": "71e3b15b2c599348",
+      "url": "https://arxiv.org/abs/2611.38535",
+      "title": "Transformer Connectomics: Structural and Functional Connectivity as a Network-Level Lens on Attention Heads",
+      "summary": "Mechanistic interpretability has made substantial progress in identifying circuits responsible for specific behaviors in transformer language models, but offers comparatively few tools for characterizing the global organization of a model before a task or circuit is known. In…",
+      "publishedAt": "2026-11-28T05:14:05.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "arxiv-interp-safety",
+      "sourceName": "arXiv: interpretability and safety",
+      "class": "atom",
+      "topics": [
+        "papers",
+        "alignment"
+      ]
+    },
+    {
+      "id": "c93984a097ce90ef",
+      "url": "https://arxiv.org/abs/2611.38531",
+      "title": "Rethinking Task Success for Embodied LLM Agents",
+      "summary": "Trained language agents complete about 90% of the household tasks in ALFWorld, a benchmark of embodied text games. Top-leading solutions attribute these gains to better trajectory data and credit assignment, and read the success rate as evidence that the agent acts on what it…",
+      "publishedAt": "2026-11-28T05:07:42.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "class": "atom",
+      "topics": [
+        "papers",
+        "engineering"
+      ]
+    },
+    {
+      "id": "9448fad4eeb3317f",
+      "url": "https://arxiv.org/abs/2611.38501",
+      "title": "From Software Factory to Solution Factory: Bounded, Human-Gated Recursive Self-Improvement of an LLM Agent Pipeline Across Projects",
+      "summary": "Recursive self-improvement of AI agents is usually studied as open-ended self-rewriting scored by a benchmark. We study a bounded form in production: an LLM software factory that turns its failures into written rules, carries them across projects, and changes its own scripts…",
+      "publishedAt": "2026-11-28T04:21:04.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "class": "atom",
+      "topics": [
+        "papers",
+        "engineering"
+      ]
+    },
+    {
+      "id": "10449a83bda7ea0f",
+      "url": "https://arxiv.org/abs/2611.38498",
+      "title": "An Evidence-Constrained Reliable Agentic AI System for Scientific Dataset Analysis",
+      "summary": "The fast-evolving field of Artificial Intelligence for Science (AI4S) has shown the critical role of scientific data in driving breakthroughs. This trend has led to various data-sharing services. As these platforms accumulate datasets, their role is moving beyond hosting and…",
+      "publishedAt": "2026-11-28T04:15:14.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "class": "atom",
+      "topics": [
+        "papers",
+        "engineering"
+      ]
+    },
+    {
       "id": "8850a83cf6f1a9b2",
       "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market",
       "title": "[AINews] Inside the exploding Coding Data Market",
@@ -71,6 +595,36 @@
       "class": "rss",
       "topics": [
         "engineering"
+      ]
+    },
+    {
+      "id": "d00112836de84b91",
+      "url": "https://arxiv.org/abs/2611.38462",
+      "title": "GUIOpsBench: Evaluating Multimodal Agents on GUI-Centric Cloud Operations",
+      "summary": "Routine cloud administration requires operators to interpret visual dashboards, navigate dense interfaces, and follow procedural instructions across multiple console pages. These workflows are not directly assessed by telemetry-centered AIOps benchmarks or general-purpose…",
+      "publishedAt": "2026-11-28T02:57:32.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "class": "atom",
+      "topics": [
+        "papers",
+        "engineering"
+      ]
+    },
+    {
+      "id": "c0f21247e3ba4163",
+      "url": "https://arxiv.org/abs/2611.38407",
+      "title": "The Conscience Fallacy: How AI Safety Builds the Agent It Fears",
+      "summary": "Safety in frontier artificial intelligence is now defined largely by the frameworks that developers write for their own models, and increasingly by laws that require those frameworks to be published and followed. These instruments locate failure in the model itself, which may…",
+      "publishedAt": "2026-11-28T01:16:03.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "arxiv-interp-safety",
+      "sourceName": "arXiv: interpretability and safety",
+      "class": "atom",
+      "topics": [
+        "papers",
+        "alignment"
       ]
     },
     {
@@ -1037,36 +1591,6 @@
       ]
     },
     {
-      "id": "368fca3f62eabe27",
-      "url": "https://arxiv.org/abs/2611.36793",
-      "title": "ARGUS: Agentic Reasoning over Grounded, Unified Semantics for Autonomous Vehicle Networks",
-      "summary": "Semantic communication marks a fundamental evolution for future artificial intelligence (AI)-native wireless networks, replacing bit-level reconstruction with task-oriented information exchange. In vehicular networks, where high mobility and strict latency make raw data exchange…",
-      "publishedAt": "2026-11-27T02:01:06.000Z",
-      "firstSeen": "2026-11-30T08:22:07.054Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "class": "atom",
-      "topics": [
-        "papers",
-        "engineering"
-      ]
-    },
-    {
-      "id": "7dd68857571ceb3b",
-      "url": "https://arxiv.org/abs/2611.36764",
-      "title": "Crowded at the Frontier: Model Advantage and Herding among LLM Agents in the Minority Game",
-      "summary": "As LLM agents compete for shared, finite resources, what is the value of the best model when many competitors have it too? We study this in the Minority Game, where agents win by choosing the less crowded side and predictability is penalised. We build mixed populations of…",
-      "publishedAt": "2026-11-27T01:13:15.000Z",
-      "firstSeen": "2026-11-30T08:22:07.054Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "class": "atom",
-      "topics": [
-        "papers",
-        "engineering"
-      ]
-    },
-    {
       "id": "a628d534a141df3f",
       "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp",
       "title": "datasette-mcp 0.4",
@@ -1077,21 +1601,6 @@
       "sourceName": "Simon Willison's weblog",
       "class": "atom",
       "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "2fa4cf160e5d9922",
-      "url": "https://arxiv.org/abs/2611.36738",
-      "title": "Reliable Agentic Data Systems: Challenges, Principles, and a Research Agenda",
-      "summary": "Large language model (LLM) agents increasingly query, transform, remember, and act on data. Their failures are often silent: an operation executes, its output looks plausible, and the resulting claim or action is still unsupported. We argue that reliability in an agentic data…",
-      "publishedAt": "2026-11-27T00:03:18.000Z",
-      "firstSeen": "2026-11-30T08:22:07.054Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "class": "atom",
-      "topics": [
-        "papers",
         "engineering"
       ]
     },
@@ -1120,51 +1629,6 @@
       "sourceName": "Latent Space",
       "class": "rss",
       "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "8aceebfc6dd31d98",
-      "url": "https://arxiv.org/abs/2611.36656",
-      "title": "Accelerating experimental spintronics research through context provisioning for LLM agents",
-      "summary": "Experimental spintronics combines solid-state physics, thin-film deposition, nanofabrication, and spin-sensitive characterization. Sample fabrication and characterization rely on customized apparatus. Automated deposition and measurement systems exist, but each experimental run…",
-      "publishedAt": "2026-11-26T21:21:10.000Z",
-      "firstSeen": "2026-11-30T08:22:07.054Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "class": "atom",
-      "topics": [
-        "papers",
-        "engineering"
-      ]
-    },
-    {
-      "id": "0c18eddd65e19fe0",
-      "url": "https://arxiv.org/abs/2611.36650",
-      "title": "CoworkerBench: Evaluating AI Agents as Coworkers in a Living Organization",
-      "summary": "Much of the difficulty of a job is organizational: it comes from the people around the work, and few agent benchmarks measure it. We introduce CoworkerBench, a new form of evaluation: an AI agent spends a workday as one of the coworkers in a simulated organization, on 100 tasks…",
-      "publishedAt": "2026-11-26T21:12:10.000Z",
-      "firstSeen": "2026-11-30T08:22:07.054Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "class": "atom",
-      "topics": [
-        "papers",
-        "engineering"
-      ]
-    },
-    {
-      "id": "6fa5fba795c36f12",
-      "url": "https://arxiv.org/abs/2611.36644",
-      "title": "MMPact: Autonomous Multimodal Context Compaction for LLM Agents",
-      "summary": "LLM agents rely on context compaction to condense accumulating interaction trajectories into concise summaries for continued task execution within context limits. For multimodal agents, however, text-only summaries may discard visual details that are difficult to describe or…",
-      "publishedAt": "2026-11-26T21:02:05.000Z",
-      "firstSeen": "2026-11-30T08:22:07.054Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "class": "atom",
-      "topics": [
-        "papers",
         "engineering"
       ]
     },
@@ -1232,7 +1696,7 @@
       "id": "736b59a4c481f557",
       "url": "https://www.youtube.com/watch?v=_iVIugwpiUI",
       "title": "How to Evaluate AI Agents: Benchmark Design | Stanford CS329Z Lecture 12 with John Yang",
-      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z Why are AI agents so hard to evaluate, and what makes a benchmark trustworthy? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang, co-creator of SWE-bench, introduces a 4-tuple framework…",
+      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z Why are AI agents so hard to evaluate, and what makes a benchmark trustworthy? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang, co-creator of SWE-bench, introduces how agent benchmarks…",
       "publishedAt": "2026-11-26T16:00:09.000Z",
       "firstSeen": "2026-11-26T21:31:17.874Z",
       "source": "yt-stanford-online",
@@ -1298,20 +1762,6 @@
       "class": "atom",
       "topics": [
         "openai",
-        "engineering"
-      ]
-    },
-    {
-      "id": "d3aa48daa62df585",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "summary": "",
-      "publishedAt": "2026-11-26T05:05:36.000Z",
-      "firstSeen": "2026-11-26T08:16:57.384Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
         "engineering"
       ]
     },
@@ -1435,7 +1885,7 @@
     {
       "id": "ebea1bfc6446ce50",
       "url": "https://www.youtube.com/watch?v=GaUI0MqNx-Q",
-      "title": "Predicting Seed Variance, Warmup & LR Decay | Stanford CS312 Quiz Review with Suhas Kotha",
+      "title": "Basic Hyperparameter Tuning and Scaling Predictions | Stanford CS312 Quiz Review with Suhas Kotha",
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN How much does validation loss move between random seeds, and how long should learning rate warmup and decay last? In this Stanford CS312: Deep Learning Alchemy quiz review, PhD student Suhas Kotha…",
       "publishedAt": "2026-11-25T20:00:08.000Z",
       "firstSeen": "2026-11-25T21:41:30.335Z",
@@ -1445,20 +1895,6 @@
       "topics": [
         "fundamentals",
         "video"
-      ]
-    },
-    {
-      "id": "37b5c9ba93266751",
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "title": "Where scientists draw the line on AI agents",
-      "summary": "",
-      "publishedAt": "2026-11-25T18:52:55.000Z",
-      "firstSeen": "2026-11-25T21:41:30.335Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
       ]
     },
     {
@@ -2181,21 +2617,6 @@
       ]
     },
     {
-      "id": "2169ccaae2fadd18",
-      "url": "https://www.youtube.com/watch?v=JLcCYvUawsM",
-      "title": "Deep Learning by Prediction: Intro | Stanford CS312 Lecture 1 with Tatsunori Hashimoto & Suhas Kotha",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN Can you predict the result of a deep learning experiment before you run it? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori Hashimoto and PhD student Suhas Kotha…",
-      "publishedAt": "2026-11-24T00:00:07.000Z",
-      "firstSeen": "2026-11-24T09:54:09.400Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "class": "atom",
-      "topics": [
-        "fundamentals",
-        "video"
-      ]
-    },
-    {
       "id": "7a6462e387eb267a",
       "url": "https://openai.com/business/customer-stories/ifood",
       "title": "How iFood scales coding agents across 15,000 repositories",
@@ -2340,6 +2761,20 @@
       ]
     },
     {
+      "id": "f657931f25a0ba71",
+      "url": "https://simonwillison.net/2026/Nov/23/llm-glm",
+      "title": "llm-glm 0.1",
+      "summary": "Release: llm-glm 0.1 See my coverage of GLM 5.4 . Tags: llm , generative-ai , glm , ai , ai-in-china , llms",
+      "publishedAt": "2026-11-23T20:19:15.000Z",
+      "firstSeen": "2026-12-01T02:02:52.812Z",
+      "source": "simon-willison",
+      "sourceName": "Simon Willison's weblog",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
       "id": "33a235a91126265f",
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2",
       "title": "Agents SDK v1.0.0-alpha.2",
@@ -2366,36 +2801,6 @@
       "class": "atom",
       "topics": [
         "openai",
-        "video"
-      ]
-    },
-    {
-      "id": "bfa457749df18b36",
-      "url": "https://www.youtube.com/watch?v=MpsO8Ds8uyo",
-      "title": "Investigating Linux Vulnerabilities with GPT-6 Cyber",
-      "summary": "AI can help security teams move faster from finding vulnerabilities to getting fixes into the software people rely on. In one run, GPT-6 Cyber helped validate 948 Linux kernel vulnerabilities and generate candidate patches for human review. Cyber researcher Kyle Zeng sits down…",
-      "publishedAt": "2026-11-23T20:02:15.000Z",
-      "firstSeen": "2026-11-23T23:53:31.205Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
-      "id": "8981211a02f1867b",
-      "url": "https://www.youtube.com/shorts/JNnUGln7C58",
-      "title": "Is Every AI an LLM? AI vs. LLM Explained by Afshine & Shervine Amidi",
-      "summary": "View computational and mathematical engineering courses: https://stanford.io/grad-cme Stanford Adjunct Professors Afshine & Shervine Amidi explain why every LLM is AI, but not every AI is an LLM. Do \"AI\" and \"LLM\" mean the same thing? People often use the two terms…",
-      "publishedAt": "2026-11-23T20:00:07.000Z",
-      "firstSeen": "2026-11-23T23:53:31.205Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "class": "atom",
-      "topics": [
-        "fundamentals",
         "video"
       ]
     },
@@ -3408,20 +3813,6 @@
       ]
     },
     {
-      "id": "e04b4e930bcdca98",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-learning-to-leaderboard-how-cisco-upskilled-1200-engineers-in-agentic-ai-with-aws-ai-league",
-      "title": "From learning to leaderboard: How Cisco upskilled 1,200 engineers in agentic AI with AWS AI League",
-      "summary": "Cisco and AWS used Cisco Transformation Fest and AWS AI League to turn hands-on AI learning into a culture of building. A Cisco engineer won the 2025 AWS AI League global title and 1,200 engineers competed in 2026. This post shares Cisco's journey, lessons from the 2026 winning…",
-      "publishedAt": "2026-11-19T18:26:22.000Z",
-      "firstSeen": "2026-11-19T20:37:17.021Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
       "id": "b00f82b6db94c2e5",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
       "title": "Introducing Tool Retrieval in the Gemini API",
@@ -3479,21 +3870,6 @@
       ]
     },
     {
-      "id": "36bd6e5913064307",
-      "url": "https://arxiv.org/abs/2611.26291",
-      "title": "Who Moved My $Z$ Boson? Revealing Resonance Features Inside a Neural Network",
-      "summary": "Methods used in mechanistic interpretability have revealed human-aligned concepts inside language and image models. In this paper, we search for physics concepts inside a neural a generative collider physics model trained on real LHC data (ShellFlow). We discover features inside…",
-      "publishedAt": "2026-11-19T15:48:04.000Z",
-      "firstSeen": "2026-11-20T07:15:47.619Z",
-      "source": "arxiv-interp-safety",
-      "sourceName": "arXiv: interpretability and safety",
-      "class": "atom",
-      "topics": [
-        "papers",
-        "alignment"
-      ]
-    },
-    {
       "id": "f9730375d00ba37a",
       "url": "https://www.youtube.com/watch?v=JDsFHmq9hlA",
       "title": "What we make of this moment, will make this moment.",
@@ -3506,36 +3882,6 @@
       "topics": [
         "anthropic",
         "video"
-      ]
-    },
-    {
-      "id": "36f930941b9c3943",
-      "url": "https://arxiv.org/abs/2611.26131",
-      "title": "SCARVA: Interpretable Agentic Reasoning in Software Supply-Chain Analysis",
-      "summary": "Complex applications may inherit security vulnerabilities from their dependencies, though a vulnerable dependency does not necessarily endanger the application. Existing tools flag dependencies associated with public vulnerabilities, and more advanced ones analyze the call graph…",
-      "publishedAt": "2026-11-19T13:52:24.000Z",
-      "firstSeen": "2026-11-20T07:15:47.619Z",
-      "source": "arxiv-interp-safety",
-      "sourceName": "arXiv: interpretability and safety",
-      "class": "atom",
-      "topics": [
-        "papers",
-        "alignment"
-      ]
-    },
-    {
-      "id": "1ac7bd9794ea7071",
-      "url": "https://arxiv.org/abs/2611.25998",
-      "title": "Reinforcing Few-Step Diffusion Models via Shadow Posterior Matching",
-      "summary": "Few-step diffusion models are widely deployed for their efficiency. However, reinforcing them with black-box rewards, as is routine for multi-step models, faces two structural challenges. First, a few-step generator is a sampler rather than a score model, so its velocity is not…",
-      "publishedAt": "2026-11-19T12:18:49.000Z",
-      "firstSeen": "2026-11-20T07:15:47.619Z",
-      "source": "arxiv-interp-safety",
-      "sourceName": "arXiv: interpretability and safety",
-      "class": "atom",
-      "topics": [
-        "papers",
-        "alignment"
       ]
     },
     {
@@ -3838,20 +4184,6 @@
       "class": "rss",
       "topics": [
         "career"
-      ]
-    },
-    {
-      "id": "630b41be4a2bc539",
-      "url": "https://simonwillison.net/2026/Nov/18/datasette-arrows",
-      "title": "datasette-arrows 0.1a0",
-      "summary": "Release: datasette-arrows 0.1a0 Datasette 1.0a43 added the ability for plugins to implement streaming export formats. Datasette core supports streaming CSV and TSV - you can export millions of lines of data from a table without needing to load it all into memory, because those…",
-      "publishedAt": "2026-11-18T17:09:59.000Z",
-      "firstSeen": "2026-11-19T07:25:55.761Z",
-      "source": "simon-willison",
-      "sourceName": "Simon Willison's weblog",
-      "class": "atom",
-      "topics": [
-        "engineering"
       ]
     },
     {
@@ -4174,7 +4506,7 @@
     {
       "id": "5bfa4c0336cda25e",
       "url": "https://www.youtube.com/watch?v=qbsb9DpdZ6s",
-      "title": "This algorithm changed how I think about compression | Compression & Intelligence, part 3",
+      "title": "This algorithm changed how I think about compression | Compression is Intelligence, part 3",
       "summary": "Arithmetic codes and what they reflect about compression & intelligence Channel career fair: https://3b1b.com/talent New store items: https://3b1b.com/store Early views for supporters: https://3b1b.com/support On Arithmetic Codes:…",
       "publishedAt": "2026-11-17T16:43:16.000Z",
       "firstSeen": "2026-11-17T20:55:08.712Z",
@@ -4297,21 +4629,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "4dbce72677769699",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.52.0",
-      "title": "v3.52.0",
-      "summary": "3.52.0 (2026-11-16) Features api: add schedule pause reasons ( #4278 ) ( a996ce2 ) api: deliver beta Agents session errors as stream events ( #4281 ) ( 690fba9 )",
-      "publishedAt": "2026-11-16T22:40:22.000Z",
-      "firstSeen": "2026-11-17T07:55:10.584Z",
-      "source": "rel-openai-py",
-      "sourceName": "openai-python releases",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "engineering"
       ]
     },
     {
@@ -4673,20 +4990,6 @@
       ]
     },
     {
-      "id": "be54405e42bc8186",
-      "url": "https://latent.space/p/ainews-the-no-ai-slop-manifesto",
-      "title": "[AINews] The No AI Slop Manifesto",
-      "summary": "November 13, 2026 — AIE speakers unite to lay out how to fight slop.",
-      "publishedAt": "2026-11-14T08:31:02.000Z",
-      "firstSeen": "2026-11-14T18:01:24.942Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
       "id": "3ad739e51bb4bdbb",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc3",
       "title": "v0.34.0rc3",
@@ -4761,20 +5064,6 @@
       ]
     },
     {
-      "id": "12f357dd3921044b",
-      "url": "https://latent.space/p/ainews-jensen-huang-resigns-after-33-years-leading-nvidia",
-      "title": "[AINews] Jensen Huang resigns after 33 years leading NVIDIA",
-      "summary": "November 12, 2026 — Colette Kress takes over as interim CEO. What happens to open source/American AI leadership?",
-      "publishedAt": "2026-11-13T09:04:13.000Z",
-      "firstSeen": "2026-11-13T19:41:52.495Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
       "id": "d1318183fe172893",
       "url": "https://openai.com/business/customer-stories/shield",
       "title": "Shield helps technicians hand off legacy portal work with OpenAI",
@@ -4786,20 +5075,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "0f77776f7c503aee",
-      "url": "https://latent.space/p/artcraft",
-      "title": "AI Ambition: ArtCraft Cloned Photoshop and Now Wants to \"Rebuild Everything\"",
-      "summary": "ArtCraft used AI to rewrite Photoshop as open source software. For CEO Brandon Thomas, the vision is even bigger: to take back the internet!",
-      "publishedAt": "2026-11-13T04:17:25.000Z",
-      "firstSeen": "2026-11-13T06:45:07.877Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "class": "rss",
-      "topics": [
-        "engineering"
       ]
     },
     {
@@ -5491,21 +5766,6 @@
       ]
     },
     {
-      "id": "f7d3d2f1a8939849",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.322",
-      "title": "v2.1.322",
-      "summary": "What's changed Added fast mode on Vertex in the global, us and eu regions, falling back to standard speed if Vertex refuses it",
-      "publishedAt": "2026-11-10T02:29:43.000Z",
-      "firstSeen": "2026-11-10T07:18:03.039Z",
-      "source": "rel-claude-code",
-      "sourceName": "claude-code releases",
-      "class": "atom",
-      "topics": [
-        "anthropic",
-        "engineering"
-      ]
-    },
-    {
       "id": "1ff74ee2cb106637",
       "url": "https://openai.com/index/cogent-security",
       "title": "Cogent and OpenAI build cyber defense factories for enterprises",
@@ -6093,21 +6353,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "d7952f857910b558",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.5.0",
-      "title": "v2.5.0",
-      "summary": "Features api: add error details types and new error type values api: add ids filter to list workspaces client: add error classes for HTTP statuses and API error codes, and error_code, details and api_message on APIStatusError Bug Fixes api: capitalize CMEK in error details type…",
-      "publishedAt": "2026-11-04T20:27:20.000Z",
-      "firstSeen": "2026-11-05T06:45:55.733Z",
-      "source": "rel-anthropic-sdk-py",
-      "sourceName": "anthropic-sdk-python releases",
-      "class": "atom",
-      "topics": [
-        "anthropic",
-        "engineering"
       ]
     },
     {
@@ -9435,21 +9680,6 @@
       ]
     },
     {
-      "id": "5deb86848ff9874f",
-      "url": "https://www.microsoft.com/en-us/research/blog/solving-a-31-year-old-grand-challenge-in-mathematics-the-kls-conjecture",
-      "title": "Solving a 31-year-old grand challenge in mathematics – the KLS conjecture",
-      "summary": "For decades, a fundamental question about the difficulty of computing in high-dimensional spaces has resisted proof. New research resolves this question, removing a major theoretical obstacle to understanding the efficiency of randomized algorithms used across science and…",
-      "publishedAt": "2026-10-21T16:00:00.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "msr-blog",
-      "sourceName": "Microsoft Research blog",
-      "class": "rss",
-      "topics": [
-        "microsoft",
-        "research"
-      ]
-    },
-    {
       "id": "74fcf21eca7add4a",
       "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
       "title": "ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform",
@@ -9758,50 +9988,6 @@
       "class": "rss",
       "topics": [
         "research"
-      ]
-    },
-    {
-      "id": "65442e708214c10b",
-      "url": "https://openai.com/index/itau-generative-ai",
-      "title": "How Itaú is building generative AI for its entire customer base",
-      "summary": "With ia.i, a conversational interface, and the IARA governance platform, Itaú is applying its AI First strategy to customers and employees—in one of Brazil’s most regulated sectors.",
-      "publishedAt": "2026-10-16T19:00:00.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "081a8c34a65824f1",
-      "url": "https://research.google/blog/grounding-ai-agents-in-biological-reality-building-blocks-for-autonomous-wet-labs",
-      "title": "Grounding AI agents in biological reality: Building blocks for autonomous wet labs",
-      "summary": "General Science",
-      "publishedAt": "2026-10-16T18:11:00.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "google-research",
-      "sourceName": "Google Research blog",
-      "class": "rss",
-      "topics": [
-        "google",
-        "research"
-      ]
-    },
-    {
-      "id": "f39dc488c7796e78",
-      "url": "https://www.youtube.com/watch?v=LKrwhjOI8Nc",
-      "title": "There's never been a better time to go into math",
-      "summary": "Sharing a few thoughts on the future of math These videos are funded directly by viewers: https://3b1b.co/support An equally valuable form of support is to simply share the videos. Home page: https://www.3blue1brown.com If you want a finger on the pulse of how mathematicians are…",
-      "publishedAt": "2026-10-16T16:15:20.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "yt-3b1b",
-      "sourceName": "3Blue1Brown (YouTube)",
-      "class": "atom",
-      "topics": [
-        "fundamentals",
-        "video"
       ]
     }
   ]
