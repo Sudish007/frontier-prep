@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-01T02:02:52.812Z",
+  "generatedAt": "2026-12-02T02:28:40.604Z",
   "items": [
+    {
+      "id": "d9ab4ea64b6041de",
+      "url": "https://www.youtube.com/watch?v=svGRZtwuUs4",
+      "title": "AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang",
+      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z What can go wrong when AI agents get access to your tools and data? In this Stanford CS329Z: Engineering AI Agents lecture, Stanford professor Diyi Yang covers the privacy risks of tool access, prompt…",
+      "publishedAt": "2026-12-01T16:00:33.000Z",
+      "firstSeen": "2026-12-02T02:28:40.604Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "kind": "video",
+      "matched": [
+        "course"
+      ]
+    },
     {
       "id": "2b60141dbef5cbba",
       "url": "https://www.youtube.com/watch?v=Om_E0KNlXrE",
@@ -1352,20 +1366,6 @@
       ]
     },
     {
-      "id": "c330206f5aeb28c7",
-      "url": "https://www.youtube.com/watch?v=bGiFYYrmnAg",
-      "title": "School Day | Make A Day Do Anything with ChatGPT",
-      "summary": "When an unexpected change of plans throws Marla and Ava’s day off course, the pair embark on a spontaneous adventure with a little help from ChatGPT. ChatGPT can move things around, plan trips and create room in your day to spend doing things you love, with people you love. With…",
-      "publishedAt": "2026-11-24T17:09:11.000Z",
-      "firstSeen": "2026-11-24T22:26:20.961Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "kind": "video",
-      "matched": [
-        "course"
-      ]
-    },
-    {
       "id": "55ec82fbe03c214c",
       "url": "https://www.youtube.com/shorts/1zyra7yh0ZE",
       "title": "Stop Running Out of Time in System Design Interviews",
@@ -1378,20 +1378,6 @@
       "matched": [
         "interview",
         "tutorial"
-      ]
-    },
-    {
-      "id": "da8ad4e766b1eff9",
-      "url": "https://www.youtube.com/watch?v=tc5AVfyWkVs",
-      "title": "Hyperparameter Tuning, Scaling Laws & Debugging | Stanford CS312 Lecture 2 with Tatsunori Hashimoto",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN Why do so many claimed wins in deep learning disappear once you tune the baseline? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori Hashimoto covers four basic…",
-      "publishedAt": "2026-11-24T17:00:06.000Z",
-      "firstSeen": "2026-11-24T22:26:20.961Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "kind": "video",
-      "matched": [
-        "course"
       ]
     },
     {
