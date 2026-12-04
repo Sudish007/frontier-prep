@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-03T07:20:07.080Z",
+  "generatedAt": "2026-12-04T07:55:56.464Z",
   "items": [
+    {
+      "id": "gh-anthropic-5497409008",
+      "company": "Anthropic",
+      "title": "Forward Deployed  Engineer",
+      "location": "Tokyo, Japan",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497409008",
+      "postedAt": "2026-12-04T07:33:24.000Z",
+      "india": false,
+      "remote": false,
+      "board": "anthropic",
+      "firstSeen": "2026-12-04T07:55:56.464Z"
+    },
+    {
+      "id": "ashby-openai-d624c7f1-5ad7-4e3b-941e-f9a4f81fb695",
+      "company": "OpenAI",
+      "title": "Quantitative Intelligence Analyst, Child Safety",
+      "location": "San Francisco; New York City; Seattle; Washington, DC; Remote",
+      "url": "https://jobs.ashbyhq.com/openai/d624c7f1-5ad7-4e3b-941e-f9a4f81fb695",
+      "postedAt": "2026-12-03T18:15:44.737Z",
+      "india": false,
+      "remote": true,
+      "board": "openai",
+      "firstSeen": "2026-12-04T07:55:56.464Z"
+    },
+    {
+      "id": "ashby-openai-e3f811af-474c-45dd-8563-ba9877e78046",
+      "company": "OpenAI",
+      "title": "Device Safety & Risk Operations Fraud Specialist - Toronto",
+      "location": "Ontario - Remote; Remote",
+      "url": "https://jobs.ashbyhq.com/openai/e3f811af-474c-45dd-8563-ba9877e78046",
+      "postedAt": "2026-12-03T16:51:36.161Z",
+      "india": false,
+      "remote": true,
+      "board": "openai",
+      "firstSeen": "2026-12-04T07:55:56.464Z"
+    },
     {
       "id": "ashby-openai-445b8437-ce19-4344-8cd8-fafab39dda80",
       "company": "OpenAI",
@@ -62,16 +98,16 @@
       "firstSeen": "2026-12-03T07:20:07.080Z"
     },
     {
-      "id": "amzn-10619815",
+      "id": "amzn-10619847",
       "company": "Amazon",
-      "title": "Applied Scientist, Cross Border Science and Analytics",
+      "title": "Senior Applied Scientist, Alexa Ads",
       "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10619815/applied-scientist-cross-border-science-and-analytics",
+      "url": "https://www.amazon.jobs/en/jobs/10619847/senior-applied-scientist-alexa-ads",
       "postedAt": "2026-12-03T00:00:00.000Z",
       "india": true,
       "remote": false,
       "board": "amazon-genai-india",
-      "firstSeen": "2026-12-03T07:20:07.080Z"
+      "firstSeen": "2026-12-04T07:55:56.464Z"
     },
     {
       "id": "ashby-openai-7472e486-0aa6-4f9d-86da-2105a42b2dce",
@@ -251,18 +287,6 @@
       "india": false,
       "remote": true,
       "board": "openai",
-      "firstSeen": "2026-11-25T08:33:30.671Z"
-    },
-    {
-      "id": "amzn-10606600",
-      "company": "Amazon",
-      "title": "Applied Scientist I, Worldwide Returns & Recommerce - Science ",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10606600/applied-scientist-i-worldwide-returns-recommerce-science",
-      "postedAt": "2026-11-25T00:00:00.000Z",
-      "india": true,
-      "remote": false,
-      "board": "amazon-ml-india",
       "firstSeen": "2026-11-25T08:33:30.671Z"
     },
     {
@@ -2192,18 +2216,6 @@
       "location": "San Francisco, CA | New York City, NY",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446029008",
       "postedAt": "2026-10-07T22:13:55.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "gh-anthropic-5446657008",
-      "company": "Anthropic",
-      "title": "Applied AI Architect,  Beneficial Deployments (Life Sciences Community & Enablement)",
-      "location": "San Francisco, CA | New York City, NY",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446657008",
-      "postedAt": "2026-10-07T20:42:31.000Z",
       "india": false,
       "remote": false,
       "board": "anthropic",
