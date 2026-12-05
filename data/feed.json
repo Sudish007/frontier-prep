@@ -1,6 +1,49 @@
 {
-  "generatedAt": "2026-12-05T07:45:33.150Z",
+  "generatedAt": "2026-12-05T20:29:13.729Z",
   "items": [
+    {
+      "id": "e60e38ec0b08d98a",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-05T20:29:13.729Z",
+      "source": "anthropic-news",
+      "sourceName": "Anthropic news",
+      "class": "html-links",
+      "topics": [
+        "anthropic"
+      ]
+    },
+    {
+      "id": "eb7c618b0c50098f",
+      "url": "https://www.youtube.com/watch?v=QLb1KU19C0Y",
+      "title": "Signal Propagation & Residual Connections | Stanford CS312 Lecture 7 with Tatsunori Hashimoto",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN How do signals survive a trip through hundreds of layers? In this Stanford CS312: Deep Learning Alchemy lecture, Tatsunori Hashimoto covers stability across depth: signal propagation, residual…",
+      "publishedAt": "2026-12-05T18:00:36.000Z",
+      "firstSeen": "2026-12-05T20:29:13.729Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "class": "atom",
+      "topics": [
+        "fundamentals",
+        "video"
+      ]
+    },
+    {
+      "id": "819f28e69b8a52d5",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "firstSeen": "2026-12-05T20:29:13.729Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
     {
       "id": "0d0a069b73777a23",
       "url": "https://alignment.anthropic.com/2026/hhh-robots",
@@ -2021,7 +2064,7 @@
       "id": "97eeb16efc6f3bb5",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
       "title": "Joint statement on transition to post-quantum cryptography",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "publishedAt": "2026-12-02T08:00:00.000Z",
       "firstSeen": "2026-12-03T07:20:07.080Z",
       "source": "openai-news",
@@ -3256,21 +3299,6 @@
       ]
     },
     {
-      "id": "f8d7c161ff8b779d",
-      "url": "https://www.youtube.com/watch?v=wdjnAOrS7f8",
-      "title": "Noisy Quadratic Model, Momentum & Weight Decay | Stanford CS312 Lecture 3 with Tatsunori Hashimoto",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN Why does mini-batch SGD, a weak algorithm by convex optimization standards, work so well for deep learning? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori…",
-      "publishedAt": "2026-11-26T20:00:30.000Z",
-      "firstSeen": "2026-11-26T21:31:17.874Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "class": "atom",
-      "topics": [
-        "fundamentals",
-        "video"
-      ]
-    },
-    {
       "id": "a5f4d9f7024b3262",
       "url": "https://arxiv.org/abs/2611.36483",
       "title": "iLens: Decoding and Editing Large Language and Vision-Language Model Representations through Isolated Computation",
@@ -3632,20 +3660,6 @@
       "topics": [
         "interview",
         "video"
-      ]
-    },
-    {
-      "id": "f796e127a00ba54d",
-      "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery",
-      "title": "GPT 6.2 Astra Solves a Historical Mystery",
-      "summary": "GPT 6.2 Astra Solves a Historical Mystery Here's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries: With only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of an anonymous 1808…",
-      "publishedAt": "2026-11-24T16:53:59.000Z",
-      "firstSeen": "2026-11-24T22:26:20.961Z",
-      "source": "simon-willison",
-      "sourceName": "Simon Willison's weblog",
-      "class": "atom",
-      "topics": [
-        "engineering"
       ]
     },
     {
@@ -9943,105 +9957,6 @@
       "title": "Broad access through consistent standards",
       "summary": "How OpenAI works with distribution partners to uphold consistent safeguards, support responsible access, and clarify expectations in our Usage Policies.",
       "publishedAt": "2026-10-21T21:00:00.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "354f89a6c7dbf10c",
-      "url": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
-      "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
-      "summary": "",
-      "publishedAt": "2026-10-21T17:35:36.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "4ab93569e260b2b0",
-      "url": "https://openai.com/index/att-legal",
-      "title": "How AT&T is rethinking in-house legal work with OpenAI",
-      "summary": "AT&T is working with OpenAI to make legal knowledge easier to access. Learn how its LegalEdge team is rethinking intake and scaling legal judgment.",
-      "publishedAt": "2026-10-21T17:00:00.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "28a12ec0950ea74a",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-revised-rules-of-engineering",
-      "title": "The revised rules of engineering management with Will Larson",
-      "summary": "Will Larson, CTO of Imprint, explores how AI and shifting industry expectations are changing engineering management, career ladders, and the path from engineer to CTO.",
-      "publishedAt": "2026-10-21T16:58:21.000Z",
-      "firstSeen": "2026-10-22T11:11:38.073Z",
-      "source": "pragmatic-engineer",
-      "sourceName": "The Pragmatic Engineer",
-      "class": "rss",
-      "topics": [
-        "career"
-      ]
-    },
-    {
-      "id": "8477c3daca9c4e08",
-      "url": "https://research.google/blog/empowering-frontline-maternal-care-with-ai-assisted-ultrasound",
-      "title": "Empowering frontline maternal care with AI-assisted ultrasound",
-      "summary": "Health & Bioscience",
-      "publishedAt": "2026-10-21T16:23:53.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "google-research",
-      "sourceName": "Google Research blog",
-      "class": "rss",
-      "topics": [
-        "google",
-        "research"
-      ]
-    },
-    {
-      "id": "f9b499debdda31c0",
-      "url": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
-      "title": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
-      "summary": "",
-      "publishedAt": "2026-10-21T16:04:43.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "74fcf21eca7add4a",
-      "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
-      "title": "ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform",
-      "summary": "From local businesses to global brands, more advertisers can now reach people as they explore, compare and decide what to buy in ChatGPT.",
-      "publishedAt": "2026-10-21T13:00:00.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "61f4d0141ff303c0",
-      "url": "https://openai.com/index/openai-models-google-cloud",
-      "title": "OpenAI models are coming to Google Cloud",
-      "summary": "OpenAI and Google Cloud are bringing frontier models and Codex workflows to Gemini’s Model Garden, available through Google Cloud Marketplace.",
-      "publishedAt": "2026-10-21T12:00:00.000Z",
       "firstSeen": "2026-10-22T11:09:02.285Z",
       "source": "openai-news",
       "sourceName": "OpenAI news",

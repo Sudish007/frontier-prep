@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-05T07:45:33.150Z",
+  "generatedAt": "2026-12-05T20:29:13.729Z",
   "items": [
+    {
+      "id": "eb7c618b0c50098f",
+      "url": "https://www.youtube.com/watch?v=QLb1KU19C0Y",
+      "title": "Signal Propagation & Residual Connections | Stanford CS312 Lecture 7 with Tatsunori Hashimoto",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN How do signals survive a trip through hundreds of layers? In this Stanford CS312: Deep Learning Alchemy lecture, Tatsunori Hashimoto covers stability across depth: signal propagation, residual…",
+      "publishedAt": "2026-12-05T18:00:36.000Z",
+      "firstSeen": "2026-12-05T20:29:13.729Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "kind": "video",
+      "matched": [
+        "course"
+      ]
+    },
     {
       "id": "c36842829f2ce86a",
       "url": "https://www.youtube.com/watch?v=qGPH0rxoBwE",
@@ -1432,20 +1446,6 @@
       "kind": "paper",
       "matched": [
         "paper"
-      ]
-    },
-    {
-      "id": "f8d7c161ff8b779d",
-      "url": "https://www.youtube.com/watch?v=wdjnAOrS7f8",
-      "title": "Noisy Quadratic Model, Momentum & Weight Decay | Stanford CS312 Lecture 3 with Tatsunori Hashimoto",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN Why does mini-batch SGD, a weak algorithm by convex optimization standards, work so well for deep learning? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori…",
-      "publishedAt": "2026-11-26T20:00:30.000Z",
-      "firstSeen": "2026-11-26T21:31:17.874Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "kind": "video",
-      "matched": [
-        "course"
       ]
     },
     {

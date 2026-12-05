@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:45:33.150Z",
+  "generatedAt": "2026-12-05T20:29:13.729Z",
   "items": [
     {
       "id": "gh-anthropic-5498587008",
@@ -2255,30 +2255,6 @@
       "india": false,
       "remote": false,
       "board": "anthropic",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "gh-anthropic-5445760008",
-      "company": "Anthropic",
-      "title": "Applied AI Engineer, Beneficial Deployments (Clinical Development, Rare and Neglected Diseases)",
-      "location": "London, UK",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445760008",
-      "postedAt": "2026-10-06T20:06:00.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "ashby-openai-809d22a7-bb04-446f-a409-da323a6c327e",
-      "company": "OpenAI",
-      "title": "Lead Safety Engineer, Robotics",
-      "location": "San Francisco; Remote",
-      "url": "https://jobs.ashbyhq.com/openai/809d22a7-bb04-446f-a409-da323a6c327e",
-      "postedAt": "2026-10-06T18:45:08.138Z",
-      "india": false,
-      "remote": true,
-      "board": "openai",
       "firstSeen": "2026-10-22T11:09:02.285Z"
     }
   ]
