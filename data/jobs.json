@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-04T20:50:49.418Z",
+  "generatedAt": "2026-12-05T07:45:33.150Z",
   "items": [
+    {
+      "id": "gh-anthropic-5498587008",
+      "company": "Anthropic",
+      "title": "Safeguards Enforcement Analyst, Child Safety Evaluations",
+      "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498587008",
+      "postedAt": "2026-12-05T01:12:56.000Z",
+      "india": false,
+      "remote": false,
+      "board": "anthropic",
+      "firstSeen": "2026-12-05T07:45:33.150Z"
+    },
+    {
+      "id": "ashby-openai-cc51d660-e03a-498f-bd45-44525ba3dffa",
+      "company": "OpenAI",
+      "title": "Software Engineer, Safety Data Flywheel",
+      "location": "San Francisco; Remote",
+      "url": "https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa",
+      "postedAt": "2026-12-04T23:03:52.380Z",
+      "india": false,
+      "remote": true,
+      "board": "openai",
+      "firstSeen": "2026-12-05T07:45:33.150Z"
+    },
+    {
+      "id": "ashby-openai-d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+      "company": "OpenAI",
+      "title": "Data Scientist, Experimentation Partnerships",
+      "location": "San Francisco; Remote",
+      "url": "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
+      "postedAt": "2026-12-04T22:39:17.430Z",
+      "india": false,
+      "remote": true,
+      "board": "openai",
+      "firstSeen": "2026-12-05T07:45:33.150Z"
+    },
     {
       "id": "ashby-openai-5fe183f5-e5cc-45e3-940f-b7ad4b207c18",
       "company": "OpenAI",
@@ -1528,9 +1564,9 @@
     {
       "id": "amzn-10593555",
       "company": "Amazon",
-      "title": "Applied Scientist",
+      "title": "Applied Scientist, Minerva",
       "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10593555/applied-scientist",
+      "url": "https://www.amazon.jobs/en/jobs/10593555/applied-scientist-minerva",
       "postedAt": "2026-11-02T00:00:00.000Z",
       "india": true,
       "remote": false,
@@ -1600,9 +1636,9 @@
     {
       "id": "amzn-10593286",
       "company": "Amazon",
-      "title": "Applied Scientist",
+      "title": "Applied Scientist, Minerva",
       "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10593286/applied-scientist",
+      "url": "https://www.amazon.jobs/en/jobs/10593286/applied-scientist-minerva",
       "postedAt": "2026-10-30T00:00:00.000Z",
       "india": true,
       "remote": false,
@@ -1889,7 +1925,7 @@
       "id": "gh-anthropic-5458794008",
       "company": "Anthropic",
       "title": "Staff+ Software Engineer, Platform Safety",
-      "location": "San Francisco, CA | New York City, NY",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5458794008",
       "postedAt": "2026-10-20T18:30:27.000Z",
       "india": false,

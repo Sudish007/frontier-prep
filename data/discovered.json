@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:50:49.418Z",
+  "generatedAt": "2026-12-05T07:45:33.150Z",
   "items": [
     {
       "id": "c36842829f2ce86a",
@@ -1477,21 +1477,6 @@
       ]
     },
     {
-      "id": "736b59a4c481f557",
-      "url": "https://www.youtube.com/watch?v=_iVIugwpiUI",
-      "title": "How to Evaluate AI Agents: Benchmark Design | Stanford CS329Z Lecture 12 with John Yang",
-      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z Why are AI agents so hard to evaluate, and what makes a benchmark trustworthy? In this Stanford CS329Z: Engineering AI Agents lecture, John Yang, co-creator of SWE-bench, introduces how agent benchmarks…",
-      "publishedAt": "2026-11-26T16:00:09.000Z",
-      "firstSeen": "2026-11-26T21:31:17.874Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "kind": "video",
-      "matched": [
-        "course",
-        "paper"
-      ]
-    },
-    {
       "id": "02a088434703556c",
       "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
@@ -1910,20 +1895,6 @@
       "kind": "paper",
       "matched": [
         "paper"
-      ]
-    },
-    {
-      "id": "edef63b51aedc012",
-      "url": "https://openai.com/index/building-chatgpt-ad-stack",
-      "title": "How we built ChatGPT’s novel ad stack for user trust and relevance",
-      "summary": "Learn how OpenAI built ChatGPT’s LLM-powered ad stack to understand conversational intent, keep ads separate from answers, and deliver relevant ads at scale.",
-      "publishedAt": "2026-10-21T07:00:00.000Z",
-      "firstSeen": "2026-10-22T11:09:02.285Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "kind": "tutorial",
-      "matched": [
-        "tutorial"
       ]
     }
   ]
