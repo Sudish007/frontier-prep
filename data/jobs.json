@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-06T20:30:58.021Z",
+  "generatedAt": "2026-12-07T08:10:27.622Z",
   "items": [
+    {
+      "id": "gh-anthropic-5499347008",
+      "company": "Anthropic",
+      "title": "Staff+ Software Engineer, ML Infrastructure",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499347008",
+      "postedAt": "2026-12-07T06:33:22.000Z",
+      "india": false,
+      "remote": false,
+      "board": "anthropic",
+      "firstSeen": "2026-12-07T08:10:27.622Z"
+    },
     {
       "id": "gh-anthropic-5498587008",
       "company": "Anthropic",
@@ -2090,18 +2102,6 @@
       "firstSeen": "2026-10-22T11:11:38.073Z"
     },
     {
-      "id": "amzn-10578604",
-      "company": "Amazon",
-      "title": "Senior Applied Scientist, Alexa Sensitive Content Intelligence (ASCI)",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10578604/senior-applied-scientist-alexa-sensitive-content-intelligence-asci",
-      "postedAt": "2026-10-14T00:00:00.000Z",
-      "india": true,
-      "remote": false,
-      "board": "amazon-genai-india",
-      "firstSeen": "2026-10-22T11:11:38.073Z"
-    },
-    {
       "id": "amzn-10578605",
       "company": "Amazon",
       "title": "Applied Scientist, Alexa Sensitive Content Intelligence (ASCI)",
@@ -2217,30 +2217,6 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5447368008",
       "postedAt": "2026-10-08T18:10:17.000Z",
       "india": true,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "gh-anthropic-5443882008",
-      "company": "Anthropic",
-      "title": "Applied AI Architect",
-      "location": "Bangalore, India",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443882008",
-      "postedAt": "2026-10-08T05:01:57.000Z",
-      "india": true,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "gh-anthropic-5446029008",
-      "company": "Anthropic",
-      "title": "Manager of Applied AI Architecture, Startups",
-      "location": "San Francisco, CA | New York City, NY",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446029008",
-      "postedAt": "2026-10-07T22:13:55.000Z",
-      "india": false,
       "remote": false,
       "board": "anthropic",
       "firstSeen": "2026-10-22T11:09:02.285Z"
