@@ -1,6 +1,49 @@
 {
-  "generatedAt": "2026-12-07T08:10:27.622Z",
+  "generatedAt": "2026-12-08T01:59:36.330Z",
   "items": [
+    {
+      "id": "84c676fec84ae494",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "publishedAt": "2026-12-07T18:00:00.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "google-ai-blog",
+      "sourceName": "Google: The Keyword, AI",
+      "kind": "course",
+      "matched": [
+        "course"
+      ]
+    },
+    {
+      "id": "007e03f65aa51228",
+      "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai",
+      "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+      "summary": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and…",
+      "publishedAt": "2026-12-07T16:25:10.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "kind": "course",
+      "matched": [
+        "course",
+        "tutorial"
+      ]
+    },
+    {
+      "id": "0deced105bc88fbf",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "summary": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks. Plus, of course, the internal model…",
+      "publishedAt": "2026-12-07T15:40:40.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "yt-ai-explained",
+      "sourceName": "AI Explained (YouTube)",
+      "kind": "video",
+      "matched": [
+        "course"
+      ]
+    },
     {
       "id": "096e93d17fc6dddb",
       "url": "https://alignment.anthropic.com/2026/taste",
@@ -1029,7 +1072,7 @@
       "id": "0330433367fc4d0c",
       "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi",
       "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
-      "summary": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+      "summary": "When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
       "publishedAt": "2026-12-04T04:16:07.000Z",
       "firstSeen": "2026-12-04T07:55:56.464Z",
       "source": "latent-space",
@@ -1560,20 +1603,6 @@
       ]
     },
     {
-      "id": "61fd21c9759b2a49",
-      "url": "https://www.youtube.com/watch?v=bZCbIoeY1fQ",
-      "title": "µP & Muon: Scaling Optimizers to Infinite Width | Stanford CS312 Lecture 4 with Tatsunori Hashimoto",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN What should an optimizer do as a model gets wider and wider? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori Hashimoto works through scaling limits and feature…",
-      "publishedAt": "2026-11-27T20:00:06.000Z",
-      "firstSeen": "2026-11-28T20:01:41.982Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "kind": "video",
-      "matched": [
-        "course"
-      ]
-    },
-    {
       "id": "3e95abf741609cf4",
       "url": "https://arxiv.org/abs/2611.38168",
       "title": "Exact Solutions and Topological Phase Transitions to Boolean Logic in Minimal RNNs",
@@ -1700,20 +1729,6 @@
       ]
     },
     {
-      "id": "190619a69a1b2dac",
-      "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab",
-      "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
-      "summary": "November 24, 2026 — Neon beats Astra and Fable on LiveBench and cuts Theo’s TS Rust benchmark runtime by 48.6%.",
-      "publishedAt": "2026-11-25T04:29:07.000Z",
-      "firstSeen": "2026-11-25T08:33:30.671Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
       "id": "55ec82fbe03c214c",
       "url": "https://www.youtube.com/shorts/1zyra7yh0ZE",
       "title": "Stop Running Out of Time in System Design Interviews",
@@ -1754,20 +1769,6 @@
       "kind": "tutorial",
       "matched": [
         "tutorial"
-      ]
-    },
-    {
-      "id": "8a14aef6a1d309ff",
-      "url": "https://aws.amazon.com/blogs/machine-learning/inside-amazon-connect-talent-the-science-of-structured-ai-interviews",
-      "title": "Inside Amazon Connect Talent: The science of structured AI interviews",
-      "summary": "For organizations hiring hundreds or thousands of people, every interview presents the same challenge: How do you give candidates a consistent opportunity to demonstrate their skills while gathering the evidence needed to make informed hiring decisions? Structured behavioral…",
-      "publishedAt": "2026-11-19T21:23:20.000Z",
-      "firstSeen": "2026-11-20T07:15:47.619Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "kind": "interview",
-      "matched": [
-        "interview"
       ]
     },
     {

@@ -1,6 +1,519 @@
 {
-  "generatedAt": "2026-12-07T08:10:27.622Z",
+  "generatedAt": "2026-12-08T01:59:36.330Z",
   "items": [
+    {
+      "id": "27d5b9900f1a62a5",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "title": "Can coding agents accelerate social science?",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "anthropic-research",
+      "sourceName": "Anthropic research",
+      "class": "html-links",
+      "topics": [
+        "anthropic",
+        "research"
+      ]
+    },
+    {
+      "id": "4f47d04e31195ccd",
+      "url": "https://alignment.anthropic.com/2026/graft",
+      "title": "Reducing Reward Hacking by Localizing Bad Behavior Instead of Penalizing It When a model is caught cheating on a task during training, we confine its learning to a separate set of parameters. After training, we delete th",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "anthropic-alignment",
+      "sourceName": "Anthropic Alignment Science blog",
+      "class": "html-links",
+      "topics": [
+        "anthropic",
+        "alignment"
+      ]
+    },
+    {
+      "id": "86405d6d1e9fb855",
+      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+      "title": "Donating Agent Skills to the Agentic AI Foundation",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "anthropic-news",
+      "sourceName": "Anthropic news",
+      "class": "html-links",
+      "topics": [
+        "anthropic"
+      ]
+    },
+    {
+      "id": "98d45c75b11c937c",
+      "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+      "title": "Open call for guest investigators in the life sciences",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "anthropic-news",
+      "sourceName": "Anthropic news",
+      "class": "html-links",
+      "topics": [
+        "anthropic"
+      ]
+    },
+    {
+      "id": "1087f03a13c94f0a",
+      "url": "https://simonwillison.net/2026/Dec/7/llm",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two…",
+      "publishedAt": "2026-12-07T23:57:32.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "simon-willison",
+      "sourceName": "Simon Willison's weblog",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "4292ab1b15c57bc5",
+      "url": "https://latent.space/p/multiply",
+      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+      "publishedAt": "2026-12-07T22:44:03.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "a472c2a4d6132584",
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "title": "RSI's human factors",
+      "summary": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
+      "publishedAt": "2026-12-07T22:01:39.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "interconnects",
+      "sourceName": "Interconnects (Nathan Lambert)",
+      "class": "rss",
+      "topics": [
+        "research"
+      ]
+    },
+    {
+      "id": "ebacc5aff535fb1f",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live…",
+      "publishedAt": "2026-12-07T21:46:56.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "simon-willison",
+      "sourceName": "Simon Willison's weblog",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "fa04f5328e5d2aa8",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "title": "v2.1.339",
+      "summary": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy Added a \"don't ask again\"…",
+      "publishedAt": "2026-12-07T21:23:46.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "rel-claude-code",
+      "sourceName": "claude-code releases",
+      "class": "atom",
+      "topics": [
+        "anthropic",
+        "engineering"
+      ]
+    },
+    {
+      "id": "d081aecc0d0f2cbd",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio",
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "summary": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and…",
+      "publishedAt": "2026-12-07T21:20:42.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "e322cab39407504d",
+      "url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
+      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
+      "summary": "FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use. Co-founders Aman Gour and Sashank Gondala brought deep…",
+      "publishedAt": "2026-12-07T20:26:37.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "8163210f65c5e656",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
+      "title": "v3.66.0",
+      "summary": "3.66.0 (2026-12-07) Features api: add moderation options to image edits ( #4380 ) ( 22bb481 ) api: add subagent token usage ( #4373 ) ( 1dc6f02 ) api: support cyber access programs on agent sessions ( #4378 ) ( 05bd7a3 ) websockets: add opt-in SDK errors on connect ( #4386 ) (…",
+      "publishedAt": "2026-12-07T20:09:43.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "rel-openai-py",
+      "sourceName": "openai-python releases",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "engineering"
+      ]
+    },
+    {
+      "id": "3a0d12dfa8d74517",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+      "title": "OpenAI Agents SDK v1.0.0-alpha.5",
+      "summary": "OpenAI Agents SDK v1.0.0-alpha.5 Sandbox commands and command hooks can now read variables such as DOCKER_HOST from the executor. Set inherit_env=\"all\" on Sandbox when you create or restore a session. The default, \"core\" , still limits which variables commands inherit. Use \"all\"…",
+      "publishedAt": "2026-12-07T19:05:24.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "rel-openai-agents",
+      "sourceName": "openai-agents-python releases",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "engineering"
+      ]
+    },
+    {
+      "id": "47b266fada7f5427",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
+      "title": "v2.18.0",
+      "summary": "Features api: add plugin_id to organization skills analytics api: add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by default and has the same fields as the generally available resource, plus…",
+      "publishedAt": "2026-12-07T18:36:26.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "rel-anthropic-sdk-py",
+      "sourceName": "anthropic-sdk-python releases",
+      "class": "atom",
+      "topics": [
+        "anthropic",
+        "engineering"
+      ]
+    },
+    {
+      "id": "84c676fec84ae494",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "publishedAt": "2026-12-07T18:00:00.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "google-ai-blog",
+      "sourceName": "Google: The Keyword, AI",
+      "class": "rss",
+      "topics": [
+        "google"
+      ]
+    },
+    {
+      "id": "664c1a72d801e1b9",
+      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache",
+      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "summary": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and…",
+      "publishedAt": "2026-12-07T17:08:31.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "1aacca4e296a7238",
+      "url": "https://www.youtube.com/watch?v=k5J1pvMsSdQ",
+      "title": "Architecture Stability Across Depth/Time Predictions | Stanford CS312 Quiz 4 Review with Suhas Kotha",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN About the speaker: Suhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when…",
+      "publishedAt": "2026-12-07T17:00:35.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "class": "atom",
+      "topics": [
+        "fundamentals",
+        "video"
+      ]
+    },
+    {
+      "id": "0b2eba8cf0813054",
+      "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway",
+      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "summary": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles…",
+      "publishedAt": "2026-12-07T16:54:18.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "4e05c7e476cd91ae",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage",
+      "title": "How Commonwealth Bank of Australia built agentic data lineage",
+      "summary": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream…",
+      "publishedAt": "2026-12-07T16:45:13.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "007e03f65aa51228",
+      "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai",
+      "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+      "summary": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and…",
+      "publishedAt": "2026-12-07T16:25:10.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "3512e873a6fb1ed4",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation",
+      "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+      "summary": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an architecture that brings dashboards, datasets, and agents into one AWS Quick conversation, using MCP and Amazon Bedrock…",
+      "publishedAt": "2026-12-07T16:24:34.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "44da750797d36d67",
+      "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick",
+      "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+      "summary": "If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS Quick: choosing a skill or an agent, capturing the source…",
+      "publishedAt": "2026-12-07T16:24:27.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "edd33ae5f1c4203b",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore",
+      "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+      "summary": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the gateway boundary and block harmful content before it reaches your…",
+      "publishedAt": "2026-12-07T16:22:10.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "9670c5327bcff901",
+      "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies",
+      "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+      "summary": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements…",
+      "publishedAt": "2026-12-07T16:20:50.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "4945a78c422effa8",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock",
+      "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+      "summary": "CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a Snowflake data lake with citations, while content stays inside CNX's own…",
+      "publishedAt": "2026-12-07T16:20:15.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "5d94d1309a87ee52",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai",
+      "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+      "summary": "Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI, and measures the time-to-first-token, throughput, and cost savings on real-time endpoints.",
+      "publishedAt": "2026-12-07T16:19:03.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "871e7b1ed8e64258",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore",
+      "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+      "summary": "Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that enforce each file's existing permissions before results are returned, with no…",
+      "publishedAt": "2026-12-07T16:16:39.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "2b3ff94d57d2d714",
+      "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning",
+      "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+      "summary": "AWS and Phylo used Amazon Bedrock AgentCore and the AgentCore RL Toolkit to train two biomedical database agents with reinforcement learning, then exposed them as MCP tools for frontier agents. Reinforcement learning raised accuracy from 47.8% to 73.2%, and delegating database…",
+      "publishedAt": "2026-12-07T16:15:32.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "89e57fcc67f90251",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents",
+      "title": "Agentic OS: How AWS Quick runs and coordinates agents",
+      "summary": "AWS Quick runs its agents on an agentic OS: a deterministic coordinator over isolated workers and durable, append-only event-log sessions that keep long-running agents alive, crash-tolerant, and coordinated. This post walks through how it works, from the coordinator to deep…",
+      "publishedAt": "2026-12-07T16:13:29.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "3d4a1f5ce88b9888",
+      "url": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development",
+      "title": "Foundation first: an agentic approach to foundation model development",
+      "summary": "Learn an agentic approach to foundation model development that begins with the system around the model instead of the model itself. Combine an existing model with your data, tools, and guardrails, prove business value quickly, and train a custom model only when your evaluations…",
+      "publishedAt": "2026-12-07T16:12:16.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "c98b6d0aad62a24b",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock",
+      "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+      "summary": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and…",
+      "publishedAt": "2026-12-07T16:10:22.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "96d9bee915f14916",
+      "url": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock",
+      "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
+      "summary": "You built an agent CLI that works on a single item. This post shows how to run it unchanged across thousands of items by wrapping it in a container and running one container per work item on AWS Batch with AWS Fargate, using Amazon Bedrock for model access, with fault isolation,…",
+      "publishedAt": "2026-12-07T16:07:56.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "ea9c4bd2f15ce2ed",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore",
+      "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+      "summary": "Fewer than half of enterprise AI pilots reach production. Telia Play took the opposite route: each team builds and owns the agent for its domain, behind a shared orchestration layer, with identity verified at every hop and a human on every write. The first agent cut support…",
+      "publishedAt": "2026-12-07T16:04:49.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "0fc19f959561cd4a",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore",
+      "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+      "summary": "Carbon Arc, a data-infrastructure startup, used Amazon Bedrock AgentCore to turn pipeline onboarding from a median of 59 days of hand-written code into a single automated run of about two and a half hours. Engineers now review and approve the results instead of building every…",
+      "publishedAt": "2026-12-07T16:03:32.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "399dec7e486b6dae",
+      "url": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore",
+      "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
+      "summary": "Learn how to architect cross-agent semantic memory with Amazon Bedrock AgentCore so your Sales, Support, and Recommendations agents share one continuously learning memory store without custom sync code. This post covers creating shared memory, ingesting events, retrieving…",
+      "publishedAt": "2026-12-07T16:01:53.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "0deced105bc88fbf",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "summary": "Frontier models are now being paused at the discretion of the NSA, while labs debate the best mechanisms for ensuring humans control the future. From Anthropic’s proposal and Dario’s new essay, to OpenAI’s bold move and TheInformation leaks. Plus, of course, the internal model…",
+      "publishedAt": "2026-12-07T15:40:40.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "yt-ai-explained",
+      "sourceName": "AI Explained (YouTube)",
+      "class": "atom",
+      "topics": [
+        "research",
+        "video"
+      ]
+    },
     {
       "id": "00a32429c05462b0",
       "url": "https://alignment.anthropic.com/2026/auditing-overt-saboteur",
@@ -1076,21 +1589,6 @@
       ]
     },
     {
-      "id": "a842dc410cb55f4f",
-      "url": "https://www.anthropic.com/research/investigating-unintended-model-actions",
-      "title": "Investigating unintended model actions in our evaluations and internal use",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-research",
-      "sourceName": "Anthropic research",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "research"
-      ]
-    },
-    {
       "id": "ab1e0ebf1e3443ff",
       "url": "https://www.anthropic.com/research/expectations-for-the-future",
       "title": "Working at the frontier shapes expectations for the future",
@@ -1651,6 +2149,35 @@
       ]
     },
     {
+      "id": "cdf0db5887e38837",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "title": "v0.35.0",
+      "summary": "[CI] Fix DeepSeek-V2-Lite EPLB and >50GB DeepSeek-V4.1 Xet downloads …",
+      "publishedAt": "2026-12-07T07:29:15.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "rel-vllm",
+      "sourceName": "vLLM releases",
+      "class": "atom",
+      "topics": [
+        "engineering",
+        "inference"
+      ]
+    },
+    {
+      "id": "3ca74cf96ba64fd7",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2",
+      "title": "datasette-llm 0.3a0",
+      "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the…",
+      "publishedAt": "2026-12-07T07:03:41.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "simon-willison",
+      "sourceName": "Simon Willison's weblog",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
       "id": "c8e49425675e51a1",
       "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
       "title": "LLM UI Smells & How to Avoid Them",
@@ -1660,6 +2187,20 @@
       "source": "simon-willison",
       "sourceName": "Simon Willison's weblog",
       "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "40bcf391c440e771",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "title": "Harness Adapters for All, Now!",
+      "summary": "",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "firstSeen": "2026-12-08T01:59:36.330Z",
+      "source": "hf-blog",
+      "sourceName": "Hugging Face blog",
+      "class": "rss",
       "topics": [
         "engineering"
       ]
@@ -1727,7 +2268,7 @@
       "id": "4889ad4e5a3e7b34",
       "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
       "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-      "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+      "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
       "publishedAt": "2026-12-06T05:37:01.000Z",
       "firstSeen": "2026-12-06T20:30:58.021Z",
       "source": "latent-space",
@@ -2003,7 +2544,7 @@
       "id": "5bdc46f36c4abc08",
       "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
       "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+      "summary": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
       "publishedAt": "2026-12-04T18:24:42.000Z",
       "firstSeen": "2026-12-04T20:50:49.418Z",
       "source": "latent-space",
@@ -2241,20 +2782,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "fbb2fc1e71c485b3",
-      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
-      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-      "summary": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and…",
-      "publishedAt": "2026-12-04T15:47:36.000Z",
-      "firstSeen": "2026-12-04T20:50:49.418Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -3113,7 +3640,7 @@
       "id": "0330433367fc4d0c",
       "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi",
       "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
-      "summary": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+      "summary": "When Matt Palmer (@mattyp) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
       "publishedAt": "2026-12-04T04:16:07.000Z",
       "firstSeen": "2026-12-04T07:55:56.464Z",
       "source": "latent-space",
@@ -3234,21 +3761,6 @@
       "title": "Customizing GPT-Live",
       "summary": "In this lesson, we’ll customize a GPT-Live voice agent. We’ll explore built-in and custom voices, set up how the conversation begins, and learn how to prompt GPT-Live effectively. 00:00 Choosing a voice 00:22 Custom voices 01:09 Opening the call 01:49 Prompting GPT-Live Explore…",
       "publishedAt": "2026-12-04T02:50:36.000Z",
-      "firstSeen": "2026-12-04T07:55:56.464Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
-      "id": "0ec35e8f5e4ea492",
-      "url": "https://www.youtube.com/watch?v=KNXW7mRK0WE",
-      "title": "Build your first voice application with GPT-Live",
-      "summary": "In this lesson, we’ll build our first voice application with GPT-Live. We’ll start with how live audio streams over a connection, compare WebSocket and WebRTC, and walk through connecting a browser and application server to GPT-Live. 00:00 Streaming audio 00:40 WebSocket and…",
-      "publishedAt": "2026-12-04T02:50:20.000Z",
       "firstSeen": "2026-12-04T07:55:56.464Z",
       "source": "yt-openai",
       "sourceName": "OpenAI (YouTube)",
@@ -4046,7 +4558,7 @@
       "id": "8b8a419f005fcc4b",
       "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
       "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
-      "summary": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
+      "summary": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube for the demos, slides, an...",
       "publishedAt": "2026-12-01T20:18:12.000Z",
       "firstSeen": "2026-12-02T02:28:40.604Z",
       "source": "latent-space",
@@ -4436,20 +4948,6 @@
       "topics": [
         "openai",
         "engineering"
-      ]
-    },
-    {
-      "id": "ab032c4e503745fa",
-      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
-      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-      "summary": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
-      "publishedAt": "2026-11-30T18:55:54.000Z",
-      "firstSeen": "2026-12-01T02:02:52.812Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -4961,21 +5459,6 @@
       ]
     },
     {
-      "id": "61fd21c9759b2a49",
-      "url": "https://www.youtube.com/watch?v=bZCbIoeY1fQ",
-      "title": "µP & Muon: Scaling Optimizers to Infinite Width | Stanford CS312 Lecture 4 with Tatsunori Hashimoto",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN What should an optimizer do as a model gets wider and wider? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori Hashimoto works through scaling limits and feature…",
-      "publishedAt": "2026-11-27T20:00:06.000Z",
-      "firstSeen": "2026-11-28T20:01:41.982Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "class": "atom",
-      "topics": [
-        "fundamentals",
-        "video"
-      ]
-    },
-    {
       "id": "3e95abf741609cf4",
       "url": "https://arxiv.org/abs/2611.38168",
       "title": "Exact Solutions and Topological Phase Transitions to Boolean Logic in Minimal RNNs",
@@ -5033,20 +5516,6 @@
       "topics": [
         "papers",
         "alignment"
-      ]
-    },
-    {
-      "id": "a628d534a141df3f",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp",
-      "title": "datasette-mcp 0.4",
-      "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette",
-      "publishedAt": "2026-11-27T00:26:17.000Z",
-      "firstSeen": "2026-11-28T07:48:40.300Z",
-      "source": "simon-willison",
-      "sourceName": "Simon Willison's weblog",
-      "class": "atom",
-      "topics": [
-        "engineering"
       ]
     },
     {
@@ -5120,20 +5589,6 @@
       "topics": [
         "papers",
         "alignment"
-      ]
-    },
-    {
-      "id": "069f94445fa0f593",
-      "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou",
-      "title": "Quoting Jack Despain Zhou",
-      "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with…",
-      "publishedAt": "2026-11-26T15:09:31.000Z",
-      "firstSeen": "2026-11-26T21:31:17.874Z",
-      "source": "simon-willison",
-      "sourceName": "Simon Willison's weblog",
-      "class": "atom",
-      "topics": [
-        "engineering"
       ]
     },
     {
@@ -5264,20 +5719,6 @@
       "topics": [
         "google",
         "research"
-      ]
-    },
-    {
-      "id": "190619a69a1b2dac",
-      "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab",
-      "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
-      "summary": "November 24, 2026 — Neon beats Astra and Fable on LiveBench and cuts Theo’s TS Rust benchmark runtime by 48.6%.",
-      "publishedAt": "2026-11-25T04:29:07.000Z",
-      "firstSeen": "2026-11-25T08:33:30.671Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "class": "rss",
-      "topics": [
-        "engineering"
       ]
     },
     {
@@ -5470,20 +5911,6 @@
       ]
     },
     {
-      "id": "f3f6304a8cca8254",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls",
-      "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
-      "summary": "Amazon Bedrock now offers a trusted access program API: one place to discover, request, and enroll in model provider programs. The first two offerings, in public preview, are Anthropic's Enterprise Frontier Safeguards (EFS) and Enterprise Data Controls (EDC), which give you…",
-      "publishedAt": "2026-11-24T05:01:14.000Z",
-      "firstSeen": "2026-11-24T09:54:09.400Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
       "id": "0d1de3d8faa04456",
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.0",
       "title": "v0.26.0",
@@ -5623,21 +6050,6 @@
       "firstSeen": "2026-11-23T23:53:31.205Z",
       "source": "rel-openai-agents",
       "sourceName": "openai-agents-python releases",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "engineering"
-      ]
-    },
-    {
-      "id": "af1f23762346cbb0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.58.0",
-      "title": "v3.58.0",
-      "summary": "3.58.0 (2026-11-23) Features api: set and read agent session spending limits ( #4315 ) ( fc36aef ) Bug Fixes api: clarify when to omit completion choice count ( #4298 ) ( f63f14b )",
-      "publishedAt": "2026-11-23T19:00:21.000Z",
-      "firstSeen": "2026-11-23T23:53:31.205Z",
-      "source": "rel-openai-py",
-      "sourceName": "openai-python releases",
       "class": "atom",
       "topics": [
         "openai",
@@ -5790,20 +6202,6 @@
       ]
     },
     {
-      "id": "26e2979e9c83fed2",
-      "url": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick",
-      "title": "Meta ads is now available in AWS Quick",
-      "summary": "AWS Quick now has a Meta ads AI connector. Meta advertisers can use natural language in Quick to create, manage, and analyze campaigns while staying connected to the Meta ad management network, and combine Meta ad data with first- and third-party sources to build dashboards,…",
-      "publishedAt": "2026-11-22T01:59:13.000Z",
-      "firstSeen": "2026-11-22T06:47:56.318Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
       "id": "de5cd1a6d51dc917",
       "url": "https://openai.com/index/perplexity-and-intelligence",
       "title": "Perplexity and Intelligence",
@@ -5815,34 +6213,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "3628ce26a7979362",
-      "url": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together",
-      "title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
-      "summary": "AWS Quick is the AI workspace built only for work. Today we're releasing updates that help your team get more done: build and run business-process flows in chat, triage your day in the updated web app, get more complete answers from multiple agents at once, and connect new data…",
-      "publishedAt": "2026-11-21T01:06:42.000Z",
-      "firstSeen": "2026-11-21T07:07:41.254Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
-      "id": "e1b0c4ede4d1eb3f",
-      "url": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill",
-      "title": "Cut self-hosted LLM cost and latency with the distributed KV caching agent skill",
-      "summary": "Self-hosting LLMs on GPUs means paying to recompute the same context on every turn. Distributed KV caching with Amazon ElastiCache can cut inference cost by up to 40% and time to first token by up to 80%. This post walks through the distributed KV caching skill in the Agent…",
-      "publishedAt": "2026-11-21T00:14:26.000Z",
-      "firstSeen": "2026-11-21T07:07:41.254Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -5858,34 +6228,6 @@
       "topics": [
         "google",
         "research"
-      ]
-    },
-    {
-      "id": "668baa710142dd51",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm",
-      "title": "Introducing managed cluster extensions for observability and user management in Amazon SageMaker HyperPod Slurm",
-      "summary": "Amazon SageMaker HyperPod now offers managed cluster extensions for observability and user management, bringing declarative, API- and console-driven configuration to the software running on Slurm cluster nodes. This post explains how the extensions work and follows a platform…",
-      "publishedAt": "2026-11-20T23:07:03.000Z",
-      "firstSeen": "2026-11-21T07:07:41.254Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
-      "id": "5259c7996b79c471",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-sagemaker-hyperpod-global-inference-gateway-one-endpoint-across-regions-and-clusters",
-      "title": "Introducing Amazon SageMaker HyperPod Global Inference Gateway: One endpoint across Regions and clusters",
-      "summary": "Amazon SageMaker HyperPod introduces the Global Inference Gateway, one managed endpoint that routes inference requests across your HyperPod clusters in one Region or across Regions. It picks the best cluster, fails over automatically, and authenticates every request with SigV4…",
-      "publishedAt": "2026-11-20T22:35:24.000Z",
-      "firstSeen": "2026-11-21T07:07:41.254Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -5919,34 +6261,6 @@
       ]
     },
     {
-      "id": "dc26abff63441211",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai",
-      "title": "How Standard Bank Group automates AI risk assessment for generative AI",
-      "summary": "Standard Bank Group automated the evidence behind its generative AI approval gates. Working with AWS Professional Services, the bank built an assessment in its own AWS account that scores each use case against international AI standards and its own policies using LLM-as-a-judge…",
-      "publishedAt": "2026-11-20T20:37:31.000Z",
-      "firstSeen": "2026-11-21T07:07:41.254Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
-      "id": "e9ec780811f7fd6e",
-      "url": "https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents",
-      "title": "Announcing Amazon Textract Insights: Verifiable generative AI for documents",
-      "summary": "Announcing the general availability of Amazon Textract Insights, a new generative AI feature of Amazon Textract. Describe the fields you need in natural language, submit a document or a mixed packet, and receive structured results with a confidence score and page-level grounding…",
-      "publishedAt": "2026-11-20T20:22:00.000Z",
-      "firstSeen": "2026-11-21T07:07:41.254Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
       "id": "9afed0143cc7325c",
       "url": "https://www.anthropic.com/news/ipo-close",
       "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
@@ -5958,20 +6272,6 @@
       "class": "html-links",
       "topics": [
         "anthropic"
-      ]
-    },
-    {
-      "id": "1993e3871a4476a3",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues",
-      "title": "Introducing enhanced infrastructure observability in Amazon SageMaker HyperPod",
-      "summary": "Amazon SageMaker HyperPod now offers enhanced observability to help you diagnose GPU training issues faster. It brings together diagnostic and profiling capabilities for training workloads on both Amazon EKS and Slurm orchestrators, pinpointing issues across GPU, network, and…",
-      "publishedAt": "2026-11-20T18:24:06.000Z",
-      "firstSeen": "2026-11-20T20:19:33.218Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -6001,34 +6301,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "d47187ac7d511370",
-      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2",
-      "title": "Amazon SageMaker Inference: 2026 launches in review, part 2",
-      "summary": "This second installment reviews 13 more Amazon SageMaker AI inference launches from 2026, spanning configuration recommendations, fitting more models onto each GPU, serving models too large for one instance, cross-Region routing, and post-launch tuning, bringing the year's total…",
-      "publishedAt": "2026-11-20T00:34:07.000Z",
-      "firstSeen": "2026-11-20T07:15:47.619Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
-      "id": "c7569a295cb76304",
-      "url": "https://aws.amazon.com/blogs/machine-learning/use-kimi-code-cli-with-models-on-amazon-bedrock",
-      "title": "Use Kimi Code CLI with models on Amazon Bedrock",
-      "summary": "Kimi Code CLI v2.7.0 adds a native Amazon Bedrock provider, so you can connect the open source coding agent to models like Kimi K3.1 Pro using your standard AWS credential chain (named profiles or SSO) instead of a separate API key. This post shows how to configure the provider…",
-      "publishedAt": "2026-11-20T00:33:30.000Z",
-      "firstSeen": "2026-11-20T07:15:47.619Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -6088,48 +6360,6 @@
       ]
     },
     {
-      "id": "e2069ba493c3ca46",
-      "url": "https://aws.amazon.com/blogs/machine-learning/enable-ai-agents-to-pay-for-aws-marketplace-x402-products-with-amazon-bedrock-agentcore-payments",
-      "title": "Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments",
-      "summary": "Amazon Bedrock AgentCore payments now supports AWS Marketplace, so agents can discover and buy x402-enabled products, APIs, data, and content and pay in USD on the developer's AWS bill, with no stablecoin wallets or API keys. This post walks through a research agent that finds a…",
-      "publishedAt": "2026-11-19T23:02:16.000Z",
-      "firstSeen": "2026-11-20T07:15:47.619Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
-      "id": "50979d7393a8f30c",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-the-bmw-group-governs-hundreds-of-agents-across-thousands-of-developers",
-      "title": "How the BMW Group governs hundreds of agents across thousands of developers",
-      "summary": "When hundreds of agents serve thousands of developers, governance cannot be an afterthought. The BMW Group shares the practices and patterns its R&D teams use to build, govern, and operate AI agents at enterprise scale without sacrificing speed, quality, or compliance.",
-      "publishedAt": "2026-11-19T22:20:23.000Z",
-      "firstSeen": "2026-11-20T07:15:47.619Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
-      "id": "b555cb95b60d6e2b",
-      "url": "https://aws.amazon.com/blogs/machine-learning/run-your-whole-selling-business-in-aws-quick",
-      "title": "Run your whole selling business in AWS Quick",
-      "summary": "Most sellers do not need another AI product to learn. They need the tools and information they already use brought together, so they can see what is happening in their business and act on it.",
-      "publishedAt": "2026-11-19T22:16:22.000Z",
-      "firstSeen": "2026-11-20T07:15:47.619Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
       "id": "9166064c2f31e744",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329",
       "title": "v2.1.329",
@@ -6142,34 +6372,6 @@
       "topics": [
         "anthropic",
         "engineering"
-      ]
-    },
-    {
-      "id": "2fc66815c5be68f1",
-      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-detects-latency-drift-idle-gpus-and-missed-optimizations-on-your-inference-endpoints",
-      "title": "Amazon SageMaker AI now detects latency drift, idle GPUs, and missed optimizations on your inference endpoints",
-      "summary": "Amazon SageMaker AI now monitors your generative AI inference endpoints by default and tells you when a change could improve performance or lower cost. It tracks latency, GPU utilization, and serving configuration, then sends a finding through AWS Health with a one-click path to…",
-      "publishedAt": "2026-11-19T21:28:18.000Z",
-      "firstSeen": "2026-11-20T07:15:47.619Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
-      "id": "8a14aef6a1d309ff",
-      "url": "https://aws.amazon.com/blogs/machine-learning/inside-amazon-connect-talent-the-science-of-structured-ai-interviews",
-      "title": "Inside Amazon Connect Talent: The science of structured AI interviews",
-      "summary": "For organizations hiring hundreds or thousands of people, every interview presents the same challenge: How do you give candidates a consistent opportunity to demonstrate their skills while gathering the evidence needed to make informed hiring decisions? Structured behavioral…",
-      "publishedAt": "2026-11-19T21:23:20.000Z",
-      "firstSeen": "2026-11-20T07:15:47.619Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -6218,20 +6420,6 @@
       ]
     },
     {
-      "id": "ebd75882b3d9e79b",
-      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-agentcore-harness-adds-strands-harness-defaults-built-in-tools-and-lifecycle-hooks",
-      "title": "Amazon Bedrock AgentCore harness adds Strands harness defaults, built-in tools, and lifecycle hooks",
-      "summary": "Amazon Bedrock AgentCore harness now runs on the open-source Strands harness, bringing a recommended model, task-oriented defaults, automatic prompt caching, proactive context management, and new built-in tools. It also adds lifecycle hooks so you can run deterministic allow or…",
-      "publishedAt": "2026-11-19T20:01:06.000Z",
-      "firstSeen": "2026-11-19T20:37:17.021Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
       "id": "0befceefd071cd5c",
       "url": "https://www.youtube.com/watch?v=FORdPIWOH5k",
       "title": "Is Gemini our path to AGI?",
@@ -6244,20 +6432,6 @@
       "topics": [
         "google",
         "video"
-      ]
-    },
-    {
-      "id": "5590d4d47ed2184b",
-      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-polly-launches-voice-cloning-a-unique-voice-for-your-brand",
-      "title": "Amazon Polly launches voice cloning: A unique voice for your brand",
-      "summary": "Voice cloning in Amazon Polly is now generally available. Give Amazon Polly a few minutes of recordings from a consenting speaker, and it builds a custom voice that reads new text in that speaker's voice. Cloned voices run on the Amazon Polly generative engine and support seven…",
-      "publishedAt": "2026-11-19T19:53:32.000Z",
-      "firstSeen": "2026-11-19T20:37:17.021Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -6373,21 +6547,6 @@
       "class": "html-links",
       "topics": [
         "anthropic"
-      ]
-    },
-    {
-      "id": "249cf944c137757c",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.328",
-      "title": "v2.1.328",
-      "summary": "What's changed Added auto mode for Claude Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude apps gateway; interactive sessions with no permission mode start in it Added \"onFailure\": \"block\" for mcp_tool hooks, as for command…",
-      "publishedAt": "2026-11-19T01:14:04.000Z",
-      "firstSeen": "2026-11-19T07:25:55.761Z",
-      "source": "rel-claude-code",
-      "sourceName": "claude-code releases",
-      "class": "atom",
-      "topics": [
-        "anthropic",
-        "engineering"
       ]
     },
     {
@@ -7840,21 +7999,6 @@
       ]
     },
     {
-      "id": "8ffaadf3c0bbd5be",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.8.0",
-      "title": "v2.8.0",
-      "summary": "Features api: add Claude Tag metrics to the analytics summaries and users reports api: add reply_mode to Claude Tag Slack channel settings Bug Fixes bedrock: send \";\" in a model ID as is, and refuse a model ID whose part before the first \";\" is empty, \".\" or \"..\" google-cloud:…",
-      "publishedAt": "2026-11-10T16:32:58.000Z",
-      "firstSeen": "2026-11-10T19:43:37.225Z",
-      "source": "rel-anthropic-sdk-py",
-      "sourceName": "anthropic-sdk-python releases",
-      "class": "atom",
-      "topics": [
-        "anthropic",
-        "engineering"
-      ]
-    },
-    {
       "id": "fc6b6a56df7b3650",
       "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available",
       "title": "Gemini 4 Carbon is now available",
@@ -8209,36 +8353,6 @@
       ]
     },
     {
-      "id": "7c379e13ad372607",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc0",
-      "title": "v0.34.0rc0: [Transformers backend] Migrate Gemma and StableLM (#66393)",
-      "summary": "Signed-off-by: Harry Mellor 19981378+hmellor@users.noreply.github.com Co-authored-by: Claude Opus 5.5 noreply@anthropic.com",
-      "publishedAt": "2026-11-08T18:38:57.000Z",
-      "firstSeen": "2026-11-10T07:18:03.039Z",
-      "source": "rel-vllm",
-      "sourceName": "vLLM releases",
-      "class": "atom",
-      "topics": [
-        "engineering",
-        "inference"
-      ]
-    },
-    {
-      "id": "aa246d454f0a3147",
-      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.7",
-      "title": "Agents SDK v0.24.0-alpha.7",
-      "summary": "Agents SDK v0.24.0-alpha.7 Highlights Use Classic workflows alongside native execution. Import the retained v0 runtime through agents.classic . This alpha also changes executor write defaults; review the upgrade actions before opening existing environments. Keep conversations in…",
-      "publishedAt": "2026-11-08T07:07:12.000Z",
-      "firstSeen": "2026-11-08T13:24:48.042Z",
-      "source": "rel-openai-agents",
-      "sourceName": "openai-agents-python releases",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "engineering"
-      ]
-    },
-    {
       "id": "594105e3c51985ed",
       "url": "https://www.anthropic.com/research/components-of-agent-memory",
       "title": "The components of agent memory",
@@ -8409,20 +8523,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "d7e9e3e89ee778d6",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash",
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "summary": "Gemini Omni 1.2 Flash brings native 15-second video generation and editing, stronger consistency, and 30% lower pricing.",
-      "publishedAt": "2026-11-05T17:00:00.000Z",
-      "firstSeen": "2026-11-05T19:57:00.667Z",
-      "source": "google-ai-blog",
-      "sourceName": "Google: The Keyword, AI",
-      "class": "rss",
-      "topics": [
-        "google"
       ]
     },
     {
@@ -9721,79 +9821,6 @@
       "class": "rss",
       "topics": [
         "research"
-      ]
-    },
-    {
-      "id": "057a86be6882ac7b",
-      "url": "https://research.google/blog/bringing-foundational-models-to-the-front-lines-of-tb-screening",
-      "title": "Bringing foundational models to the front lines of TB screening",
-      "summary": "Generative AI",
-      "publishedAt": "2026-10-23T18:51:33.000Z",
-      "firstSeen": "2026-10-23T21:24:45.587Z",
-      "source": "google-research",
-      "sourceName": "Google Research blog",
-      "class": "rss",
-      "topics": [
-        "google",
-        "research"
-      ]
-    },
-    {
-      "id": "bf6986b39fbc3713",
-      "url": "https://www.anthropic.com/research/alignment-assessment-ukaisi",
-      "title": "An alignment assessment of the UK AISI cybertesting incident",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-10-23T17:07:27.560Z",
-      "source": "anthropic-research",
-      "sourceName": "Anthropic research",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "research"
-      ]
-    },
-    {
-      "id": "298c8de07d18f423",
-      "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
-      "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
-      "summary": "Learn how OpenAI scaled Habitat with reliable multi-tenancy, global caching, and Azure Cosmos DB to deliver 12× faster reads for ChatGPT.",
-      "publishedAt": "2026-10-23T17:00:00.000Z",
-      "firstSeen": "2026-10-23T17:07:27.560Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "2db5899be23b0474",
-      "url": "https://www.amazon.science/blog/better-speech-synthesis-for-audiobooks",
-      "title": "Better speech synthesis for audiobooks",
-      "summary": "“Controllable text to speech” makes speech more expressive, character voices more distinct and consistent.",
-      "publishedAt": "2026-10-23T15:20:02.000Z",
-      "firstSeen": "2026-10-23T17:07:27.560Z",
-      "source": "amazon-science",
-      "sourceName": "Amazon Science",
-      "class": "rss",
-      "topics": [
-        "amazon",
-        "research"
-      ]
-    },
-    {
-      "id": "48e2274fdf2ba9fe",
-      "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
-      "title": "Securing our frontier model training environment",
-      "summary": "OpenAI explains how we strengthened containment for frontier model training and evaluation, including offline environments and high-compute red-teaming.",
-      "publishedAt": "2026-10-23T10:00:00.000Z",
-      "firstSeen": "2026-10-23T21:24:45.587Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
       ]
     }
   ]
