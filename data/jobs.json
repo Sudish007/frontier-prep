@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:59:36.330Z",
+  "generatedAt": "2026-12-08T18:25:42.606Z",
   "items": [
     {
       "id": "ashby-openai-2eb52315-a00b-4322-a3c8-dc722f08f8ad",
@@ -12,6 +12,54 @@
       "remote": true,
       "board": "openai",
       "firstSeen": "2026-12-08T01:59:36.330Z"
+    },
+    {
+      "id": "amzn-10621955",
+      "company": "Amazon",
+      "title": "Applied Scientist II, Risk and Compliance Solutions (RCS)",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10621955/applied-scientist-ii-risk-and-compliance-solutions-rcs",
+      "postedAt": "2026-12-08T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-ml-india",
+      "firstSeen": "2026-12-08T18:25:42.606Z"
+    },
+    {
+      "id": "amzn-10621957",
+      "company": "Amazon",
+      "title": "Data Scientist II, Risk and Compliance Solutions (RCS)",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10621957/data-scientist-ii-risk-and-compliance-solutions-rcs",
+      "postedAt": "2026-12-08T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-ml-india",
+      "firstSeen": "2026-12-08T18:25:42.606Z"
+    },
+    {
+      "id": "amzn-10622890",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Seller and AM GenAI Tools",
+      "location": "Hyderabad, Telangana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10622890/software-development-engineer-seller-and-am-genai-tools",
+      "postedAt": "2026-12-08T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-genai-india",
+      "firstSeen": "2026-12-08T18:25:42.606Z"
+    },
+    {
+      "id": "amzn-10622912",
+      "company": "Amazon",
+      "title": "Solutions Architect, AWS Industries India - S&T",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10622912/solutions-architect-aws-industries-india-s-t",
+      "postedAt": "2026-12-08T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-ml-india",
+      "firstSeen": "2026-12-08T18:25:42.606Z"
     },
     {
       "id": "gh-anthropic-5503602008",
@@ -563,18 +611,6 @@
       "india": false,
       "remote": true,
       "board": "openai",
-      "firstSeen": "2026-11-23T23:53:31.205Z"
-    },
-    {
-      "id": "amzn-10611253",
-      "company": "Amazon",
-      "title": "Associate, ML Data Operations, GO-AI Operations",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10611253/associate-ml-data-operations-go-ai-operations",
-      "postedAt": "2026-11-23T00:00:00.000Z",
-      "india": true,
-      "remote": false,
-      "board": "amazon-ml-india",
       "firstSeen": "2026-11-23T23:53:31.205Z"
     },
     {
