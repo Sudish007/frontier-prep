@@ -1,6 +1,30 @@
 {
-  "generatedAt": "2026-12-09T11:22:02.553Z",
+  "generatedAt": "2026-12-10T03:00:34.944Z",
   "items": [
+    {
+      "id": "gh-anthropic-5505956008",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Multi-Agent Systems",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505956008",
+      "postedAt": "2026-12-09T20:13:46.000Z",
+      "india": false,
+      "remote": false,
+      "board": "anthropic",
+      "firstSeen": "2026-12-10T03:00:34.944Z"
+    },
+    {
+      "id": "ashby-openai-c33a5bc3-208f-4691-9c6d-8c672ea82fc8",
+      "company": "OpenAI",
+      "title": "Research Engineer/Research Scientist-Post Training, Consumer Agents",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/c33a5bc3-208f-4691-9c6d-8c672ea82fc8",
+      "postedAt": "2026-12-09T19:20:37.767Z",
+      "india": false,
+      "remote": false,
+      "board": "openai",
+      "firstSeen": "2026-12-10T03:00:34.944Z"
+    },
     {
       "id": "gh-anthropic-5506000008",
       "company": "Anthropic",
@@ -24,6 +48,18 @@
       "remote": false,
       "board": "amazon-genai-india",
       "firstSeen": "2026-12-09T11:22:02.553Z"
+    },
+    {
+      "id": "amzn-10624851",
+      "company": "Amazon",
+      "title": "Senior Applied Scientist, AB Data Analytics and Insights",
+      "location": "Hyderabad, Telangana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10624851/senior-applied-scientist-ab-data-analytics-and-insights",
+      "postedAt": "2026-12-09T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-ml-india",
+      "firstSeen": "2026-12-10T03:00:34.944Z"
     },
     {
       "id": "gh-anthropic-5505465008",
@@ -1632,18 +1668,6 @@
       "remote": false,
       "board": "amazon-genai-india",
       "firstSeen": "2026-11-02T15:52:51.057Z"
-    },
-    {
-      "id": "amzn-10593723",
-      "company": "Amazon",
-      "title": "Data Scientist II",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10593723/data-scientist-ii",
-      "postedAt": "2026-11-02T00:00:00.000Z",
-      "india": true,
-      "remote": false,
-      "board": "amazon-ml-india",
-      "firstSeen": "2026-12-04T20:50:49.418Z"
     },
     {
       "id": "ashby-openai-18b4427e-b168-475e-a1e2-92a86c73f0f0",
