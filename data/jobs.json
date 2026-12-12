@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-11T15:06:05.255Z",
+  "generatedAt": "2026-12-12T09:34:28.313Z",
   "items": [
+    {
+      "id": "gh-anthropic-5390774008",
+      "company": "Anthropic",
+      "title": "Manager, Applied AI Engineer Specialists",
+      "location": "London, UK",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390774008",
+      "postedAt": "2026-12-11T21:12:20.000Z",
+      "india": false,
+      "remote": false,
+      "board": "anthropic",
+      "firstSeen": "2026-12-12T09:34:28.313Z"
+    },
     {
       "id": "gh-anthropic-5507935008",
       "company": "Anthropic",
@@ -324,6 +336,18 @@
       "remote": false,
       "board": "anthropic",
       "firstSeen": "2026-12-09T11:22:02.553Z"
+    },
+    {
+      "id": "ashby-openai-95e2b31d-8b07-4b66-8e17-8204743447f2",
+      "company": "OpenAI",
+      "title": "GTM Strategy & Operations, Technical Success",
+      "location": "San Francisco; Remote",
+      "url": "https://jobs.ashbyhq.com/openai/95e2b31d-8b07-4b66-8e17-8204743447f2",
+      "postedAt": "2026-12-08T18:46:57.616Z",
+      "india": false,
+      "remote": true,
+      "board": "openai",
+      "firstSeen": "2026-12-12T09:34:28.313Z"
     },
     {
       "id": "amzn-10621955",
@@ -1526,18 +1550,6 @@
       "firstSeen": "2026-11-06T19:24:27.295Z"
     },
     {
-      "id": "gh-anthropic-5473195008",
-      "company": "Anthropic",
-      "title": "Applied AI Architect, International Policy",
-      "location": "San Francisco, CA | New York City, NY",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5473195008",
-      "postedAt": "2026-11-06T17:43:11.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-11-06T19:24:27.295Z"
-    },
-    {
       "id": "ashby-openai-bd1ac97f-20f9-4727-9f92-7064035a416f",
       "company": "OpenAI",
       "title": "Data Scientist, Preparedness",
@@ -1699,18 +1711,6 @@
       "title": "Senior Delivery Consultant – (AI/ML Specialist), Telecommunications, AWS Professional Services",
       "location": "Bengaluru, Karnataka, IND",
       "url": "https://www.amazon.jobs/en/jobs/10595037/senior-delivery-consultant-ai-ml-specialist-telecommunications-aws-professional-services",
-      "postedAt": "2026-11-05T00:00:00.000Z",
-      "india": true,
-      "remote": false,
-      "board": "amazon-genai-india",
-      "firstSeen": "2026-11-05T19:57:00.667Z"
-    },
-    {
-      "id": "amzn-10595957",
-      "company": "Amazon",
-      "title": "Data Scientist, Traffic Quality",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10595957/data-scientist-traffic-quality",
       "postedAt": "2026-11-05T00:00:00.000Z",
       "india": true,
       "remote": false,
@@ -2306,18 +2306,6 @@
       "firstSeen": "2026-10-22T11:09:02.285Z"
     },
     {
-      "id": "gh-anthropic-5454650008",
-      "company": "Anthropic",
-      "title": "Applied AI Engineer, Startups (Life Sciences)",
-      "location": "San Francisco, CA | New York City, NY",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454650008",
-      "postedAt": "2026-10-15T22:47:12.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
       "id": "ashby-openai-5dce6671-9aa8-4c49-b263-b175a2a927f8",
       "company": "OpenAI",
       "title": "Applied Data Scientist, Personalization & Machine Learning",
@@ -2444,18 +2432,6 @@
       "location": "London, UK",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5440821008",
       "postedAt": "2026-10-13T11:46:09.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "gh-anthropic-5443331008",
-      "company": "Anthropic",
-      "title": "Manager, Applied AI Architect",
-      "location": "Tokyo, Japan",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443331008",
-      "postedAt": "2026-10-13T03:07:58.000Z",
       "india": false,
       "remote": false,
       "board": "anthropic",

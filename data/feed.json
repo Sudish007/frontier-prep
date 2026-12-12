@@ -1,6 +1,269 @@
 {
-  "generatedAt": "2026-12-11T15:06:05.255Z",
+  "generatedAt": "2026-12-12T09:34:28.313Z",
   "items": [
+    {
+      "id": "b4ac807f8d771cff",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+      "publishedAt": "2026-12-12T04:30:34.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "49936675bbb1de13",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.68.0",
+      "title": "v3.68.0",
+      "summary": "3.68.0 (2026-12-12) Features api: support agent session expiration ( #4401 ) ( 2be3787 )",
+      "publishedAt": "2026-12-12T04:27:21.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "rel-openai-py",
+      "sourceName": "openai-python releases",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "engineering"
+      ]
+    },
+    {
+      "id": "5355003ce5c8d59d",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "publishedAt": "2026-12-12T01:57:00.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "8582da8610c6bbb2",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for…",
+      "publishedAt": "2026-12-11T23:52:35.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "simon-willison",
+      "sourceName": "Simon Willison's weblog",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "65d9fa73708de2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+      "title": "GPT-6.3 Astra",
+      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per…",
+      "publishedAt": "2026-12-11T22:30:41.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "simon-willison",
+      "sourceName": "Simon Willison's weblog",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "f928ddbfd427bf99",
+      "url": "https://www.youtube.com/watch?v=jgPRijtENYI",
+      "title": "GPT-6.3 Astra at work",
+      "summary": "Meet GPT-6.3 Astra, our most powerful model yet. From turning 3D models into technical drawings to building interactive dashboards that track global shipments, Astra helps teams take on more ambitious work. On Terminal-Bench 4.1, Astra outperforms competing models while costing…",
+      "publishedAt": "2026-12-11T22:21:53.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "a0a51b8ee884af83",
+      "url": "https://www.youtube.com/watch?v=w8gtRpm40QA",
+      "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
+      "summary": "“I have not seen a model do that before.” Anton Biryukov at Ramp used GPT-6.3 Astra to build a physics puzzle game for testing how AI models solve problems and learn from mistakes. When he asked Astra to explain part of the game, he expected a text answer. Astra created a…",
+      "publishedAt": "2026-12-11T21:26:27.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "a23d0fd29f3078f1",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
+      "title": "datasette-graphql 3.2a0",
+      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
+      "publishedAt": "2026-12-11T21:16:05.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "simon-willison",
+      "sourceName": "Simon Willison's weblog",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "2ec07fa7e26ffbe6",
+      "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+      "title": "Audio and Video Understanding in GPT-6.3 Astra",
+      "summary": "What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API. Astra can understand how speech, sound, and motion fit together over time.…",
+      "publishedAt": "2026-12-11T21:07:55.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "53ea7966c36b1dd8",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "title": "v2.1.346",
+      "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with…",
+      "publishedAt": "2026-12-11T19:54:56.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "rel-claude-code",
+      "sourceName": "claude-code releases",
+      "class": "atom",
+      "topics": [
+        "anthropic",
+        "engineering"
+      ]
+    },
+    {
+      "id": "f695382f50007219",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.67.0",
+      "title": "v3.67.0",
+      "summary": "3.67.0 (2026-12-11) Features api: add GPT-6.3 Astra to Responses and Chat Completions ( ecdc740 ) api: add hosted and client-side video reads ( ecdc740 ) api: add organization and project text watermarking settings ( #4398 ) ( 9a64cf7 ) api: add persistent reasoning and clock…",
+      "publishedAt": "2026-12-11T19:46:27.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "rel-openai-py",
+      "sourceName": "openai-python releases",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "engineering"
+      ]
+    },
+    {
+      "id": "8afb0bb8c4855220",
+      "url": "https://www.youtube.com/watch?v=i-dwTuumiPA",
+      "title": "GPT-6.3 Astra made this entire video",
+      "summary": "GPT-6.3 Astra is all you need. It made this entire video. It’s a faster, better collaborator on the rest of your project, and advances the frontier on coding, visual design, and professional work. It picks up on the context you’ve already shared, whether you’re refining an…",
+      "publishedAt": "2026-12-11T19:26:15.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "cb646cd62a66d13e",
+      "url": "https://www.youtube.com/watch?v=0WppbTW8nb4",
+      "title": "GPT-6.3 Astra can perceive motion and sound directly.",
+      "summary": "For the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss. https://openai.com/index/introducing-gpt-6-3-astra/",
+      "publishedAt": "2026-12-11T19:22:27.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "a0beaac744c1327e",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
+    {
+      "id": "ae17217419e68159",
+      "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+      "title": "Introducing GPT-6.3 Astra",
+      "summary": "GPT-6.3 Astra is building things end to end no model could complete before. Including this video. It advances the frontier across coding, visual design, and professional work—and is a better collaborator along the way. Rolling out today, with 3x more usage for Plus, Pro, and…",
+      "publishedAt": "2026-12-11T18:59:32.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "6bfe8dfb4e397151",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "summary": "Health & Bioscience",
+      "publishedAt": "2026-12-11T17:00:02.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "google-research",
+      "sourceName": "Google Research blog",
+      "class": "rss",
+      "topics": [
+        "google",
+        "research"
+      ]
+    },
+    {
+      "id": "4763bfe7d1fae129",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain…",
+      "publishedAt": "2026-12-11T16:12:47.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "fce75094d39a1142",
+      "url": "https://www.youtube.com/watch?v=bh7FcWQdr7A",
+      "title": "Breaking world records with ChatGPT",
+      "summary": "When Joshua Iyalla first heard about the speed-punching world record, he thought it was for superhumans. Then he decided to give it a go. His first attempt didn’t work out, so he turned to ChatGPT to help rethink his training plan. It recommended the metronome method: practicing…",
+      "publishedAt": "2026-12-11T15:14:45.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
     {
       "id": "27d1cb96a513b7d6",
       "url": "https://www.anthropic.com/news/risk-report-updates",
@@ -188,6 +451,20 @@
       "class": "rss",
       "topics": [
         "engineering"
+      ]
+    },
+    {
+      "id": "e9e709dd7903baff",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
       ]
     },
     {
@@ -2497,21 +2774,6 @@
       ]
     },
     {
-      "id": "a9f52dcfcf70566c",
-      "url": "https://www.youtube.com/shorts/bZEEQGVNAdA",
-      "title": "How ChatGPT saved my wedding",
-      "summary": "Make a wedding website you would say “I do” to. Build it with ChatGPT Sites. Learn how to build with ChatGPT Sites: https://openai.com/academy/chatgpt-sites/",
-      "publishedAt": "2026-12-08T15:42:57.000Z",
-      "firstSeen": "2026-12-08T18:25:42.606Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
       "id": "bf2cfc9bf99be018",
       "url": "https://latent.space/p/time-travel",
       "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
@@ -2769,21 +3031,6 @@
       ]
     },
     {
-      "id": "e322cab39407504d",
-      "url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
-      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
-      "summary": "FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use. Co-founders Aman Gour and Sashank Gondala brought deep…",
-      "publishedAt": "2026-12-07T20:26:37.000Z",
-      "firstSeen": "2026-12-08T01:59:36.330Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
       "id": "8163210f65c5e656",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
       "title": "v3.66.0",
@@ -2935,20 +3182,6 @@
       "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
       "summary": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and…",
       "publishedAt": "2026-12-07T16:25:10.000Z",
-      "firstSeen": "2026-12-08T01:59:36.330Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
-      "id": "3512e873a6fb1ed4",
-      "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation",
-      "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
-      "summary": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an architecture that brings dashboards, datasets, and agents into one AWS Quick conversation, using MCP and Amazon Bedrock…",
-      "publishedAt": "2026-12-07T16:24:34.000Z",
       "firstSeen": "2026-12-08T01:59:36.330Z",
       "source": "aws-ml-blog",
       "sourceName": "AWS Machine Learning blog",
@@ -4942,21 +5175,6 @@
       ]
     },
     {
-      "id": "185eb92893c1822d",
-      "url": "https://www.youtube.com/shorts/v_8JKG3rwQc",
-      "title": "How GoDaddy scales security with OpenAI Daybreak",
-      "summary": "“It’s not humanly possible to scale security at the pace at which we are moving.” GoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling to code review and automated penetration…",
-      "publishedAt": "2026-12-04T22:31:42.000Z",
-      "firstSeen": "2026-12-05T07:45:33.150Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
       "id": "cdef2e714fcab4c8",
       "url": "https://arxiv.org/abs/2612.08340",
       "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
@@ -5059,21 +5277,6 @@
       ]
     },
     {
-      "id": "6cb6460ef75619c3",
-      "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg",
-      "title": "Getting started with dots",
-      "summary": "Meet your dot, a proactive assistant in ChatGPT that keeps working between chats, learns how you like things done, and checks in when something needs your attention. In this video, we’ll show you how to set up and personalize your dot, connect your email and calendar, and hand…",
-      "publishedAt": "2026-12-04T18:00:05.000Z",
-      "firstSeen": "2026-12-04T20:50:49.418Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
       "id": "c36842829f2ce86a",
       "url": "https://www.youtube.com/watch?v=qGPH0rxoBwE",
       "title": "Proactive AI Agents: When Should AI Act on Its Own? | Stanford CS329Z Lecture 16 with Diyi Yang",
@@ -5131,21 +5334,6 @@
       "topics": [
         "google",
         "research"
-      ]
-    },
-    {
-      "id": "b63b64f13a6a3eaa",
-      "url": "https://www.youtube.com/watch?v=82q_tzFR-BI",
-      "title": "How GoDaddy scales security with OpenAI Daybreak",
-      "summary": "“It’s not humanly possible to scale security at the pace at which we are moving.” GoDaddy CISO Sarath Geethakumar shares how his team is using AI to help security keep pace with product development, from product design and threat modeling to code review and automated penetration…",
-      "publishedAt": "2026-12-04T16:00:37.000Z",
-      "firstSeen": "2026-12-04T20:50:49.418Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
       ]
     },
     {
@@ -5234,36 +5422,6 @@
       "topics": [
         "anthropic",
         "research"
-      ]
-    },
-    {
-      "id": "51ae4dbed21d66a9",
-      "url": "https://www.youtube.com/watch?v=la8wDFOcAbM",
-      "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
-      "summary": "If you tick tomatoes off the shopping list on your phone, how does the rest of your family see the change? We’ll use a meal planner to show you how a Site stores the list and keeps it up to date for everyone. We also walk through how to choose who can use your Site and who can…",
-      "publishedAt": "2026-12-04T07:00:38.000Z",
-      "firstSeen": "2026-12-04T07:55:56.464Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
-      "id": "3397d065d2c33f7d",
-      "url": "https://www.youtube.com/watch?v=Y0TCFh57s2A",
-      "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
-      "summary": "Whose account does a Site use when you connect it to another tool? We use our own connections to bring Stripe payments, HubSpot deals and Linear milestones into one dashboard. Then we switch roles. If you’re submitting a design request, we show you how to connect your own Slack…",
-      "publishedAt": "2026-12-04T07:00:26.000Z",
-      "firstSeen": "2026-12-04T07:55:56.464Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
       ]
     },
     {
@@ -5961,20 +6119,6 @@
       ]
     },
     {
-      "id": "8b8a419f005fcc4b",
-      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
-      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
-      "summary": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube for the demos, slides, an...",
-      "publishedAt": "2026-12-01T20:18:12.000Z",
-      "firstSeen": "2026-12-02T02:28:40.604Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
       "id": "6cf8383edeab5e74",
       "url": "https://arxiv.org/abs/2612.04420",
       "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
@@ -6204,20 +6348,6 @@
       "firstSeen": "2026-12-01T02:02:52.812Z",
       "source": "hf-blog",
       "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "022ac7a78f7e051c",
-      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead",
-      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
-      "summary": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
-      "publishedAt": "2026-11-30T22:02:40.000Z",
-      "firstSeen": "2026-12-01T02:02:52.812Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
       "class": "rss",
       "topics": [
         "engineering"
@@ -6528,21 +6658,6 @@
       ]
     },
     {
-      "id": "ee86e4f0d7dad761",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.60.0",
-      "title": "v3.60.0",
-      "summary": "3.60.0 (2026-11-26) Features api: add spend alerts and response compaction fields ( #4335 ) ( 4713afd ) api: support updating session vaults ( #4334 ) ( c386f19 ) Chores api: clarify message retries and Batch endpoints ( #4333 ) ( b5b55ab ) api: clarify Realtime audio noise…",
-      "publishedAt": "2026-11-26T07:09:55.000Z",
-      "firstSeen": "2026-11-26T08:16:57.384Z",
-      "source": "rel-openai-py",
-      "sourceName": "openai-python releases",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "engineering"
-      ]
-    },
-    {
       "id": "c01600d4160315a4",
       "url": "https://huggingface.co/blog/training-swarms",
       "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
@@ -6601,21 +6716,6 @@
       ]
     },
     {
-      "id": "15aa96a95483eaba",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-      "title": "v2.1.332",
-      "summary": "What's changed Added skills from MCP servers (beta). They show as server:skill in the / menu; other skills keep their names Added a PreSkillShellCommand hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file…",
-      "publishedAt": "2026-11-25T01:32:14.000Z",
-      "firstSeen": "2026-11-25T08:33:30.671Z",
-      "source": "rel-claude-code",
-      "sourceName": "claude-code releases",
-      "class": "atom",
-      "topics": [
-        "anthropic",
-        "engineering"
-      ]
-    },
-    {
       "id": "d8d6777ecf090783",
       "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
       "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
@@ -6641,21 +6741,6 @@
       "class": "atom",
       "topics": [
         "anthropic",
-        "engineering"
-      ]
-    },
-    {
-      "id": "7152c562859755c6",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.59.0",
-      "title": "v3.59.0",
-      "summary": "3.59.0 (2026-11-24) Features api: add healthcare model IDs for Responses ( #4327 ) ( 804a9af ) Bug Fixes check the agent upload directory after path resolution ( #4323 ) ( bc02da4 ) redact credential headers on API error requests ( #4316 ) ( 9d7f58e ) reject empty webhook…",
-      "publishedAt": "2026-11-24T19:18:59.000Z",
-      "firstSeen": "2026-11-24T22:26:20.961Z",
-      "source": "rel-openai-py",
-      "sourceName": "openai-python releases",
-      "class": "atom",
-      "topics": [
-        "openai",
         "engineering"
       ]
     },
@@ -7615,7 +7700,7 @@
     {
       "id": "e683d40fba103b5f",
       "url": "https://openai.com/index/the-silent-consensus",
-      "title": "The Silent Consensus",
+      "title": "The silent consensus",
       "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
       "publishedAt": "2026-11-18T10:00:00.000Z",
       "firstSeen": "2026-11-18T20:30:52.549Z",
@@ -10125,136 +10210,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "41c97fe8dc29ac4a",
-      "url": "https://openai.com/index/legora",
-      "title": "Legora is building the agentic operating system for legal work",
-      "summary": "See how Legora uses OpenAI models, ChatGPT, and Codex to accelerate legal workflows, expand contract analysis, and free lawyers to focus on higher-value work.",
-      "publishedAt": "2026-10-28T09:30:00.000Z",
-      "firstSeen": "2026-10-28T22:35:25.817Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "16faca12f9641778",
-      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-10-28T05:42:10.686Z",
-      "source": "anthropic-news",
-      "sourceName": "Anthropic news",
-      "class": "html-links",
-      "topics": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "543233bf7b252649",
-      "url": "https://www.anthropic.com/research/agents-judgment-calls",
-      "title": "How AI agents shape experts’ judgment calls",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-10-27T22:14:15.236Z",
-      "source": "anthropic-research",
-      "sourceName": "Anthropic research",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "research"
-      ]
-    },
-    {
-      "id": "fdf27bf9960b1109",
-      "url": "https://www.anthropic.com/research/early-progress-drug-development",
-      "title": "Early progress on accelerating drug development with Claude",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-10-27T22:14:15.236Z",
-      "source": "anthropic-research",
-      "sourceName": "Anthropic research",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "research"
-      ]
-    },
-    {
-      "id": "feb4caa835f163bd",
-      "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning",
-      "title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
-      "summary": "Education Innovation",
-      "publishedAt": "2026-10-27T17:35:00.000Z",
-      "firstSeen": "2026-10-27T18:00:36.083Z",
-      "source": "google-research",
-      "sourceName": "Google Research blog",
-      "class": "rss",
-      "topics": [
-        "google",
-        "research"
-      ]
-    },
-    {
-      "id": "db98bf59a6c7e420",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3",
-      "title": "Build specialized multimodal models with LFM3",
-      "summary": "",
-      "publishedAt": "2026-10-27T17:16:52.000Z",
-      "firstSeen": "2026-10-27T18:00:36.083Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "3bd3315ede2e153c",
-      "url": "https://newsletter.pragmaticengineer.com/p/ai-sre",
-      "title": "AI SRE: what is it, how could it change on-call – and does it work?",
-      "summary": "“AI SRE” is fast becoming a trending term fueled by flashy demos from vendors, but has an AI SRE ever really been on-call while engineers slept? Deepdive",
-      "publishedAt": "2026-10-27T16:19:22.000Z",
-      "firstSeen": "2026-10-27T18:00:36.083Z",
-      "source": "pragmatic-engineer",
-      "sourceName": "The Pragmatic Engineer",
-      "class": "rss",
-      "topics": [
-        "career"
-      ]
-    },
-    {
-      "id": "5ef94984dce414f6",
-      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation",
-      "title": "Genie 4: A new generation of world simulation",
-      "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
-      "publishedAt": "2026-10-27T16:01:38.000Z",
-      "firstSeen": "2026-10-27T18:00:36.083Z",
-      "source": "deepmind-blog",
-      "sourceName": "Google DeepMind blog",
-      "class": "rss",
-      "topics": [
-        "google"
-      ]
-    },
-    {
-      "id": "8a965d9f9cf7fe1a",
-      "url": "https://www.youtube.com/watch?v=sFfPkUJd_Jk",
-      "title": "Genie 4: A new generation of world simulation",
-      "summary": "Meet Genie 4, Google DeepMind’s most realistic and interactive world model yet. Built on our Gemini models, Genie 4 lets you step inside dynamic worlds in real time, steer scenes on the fly with natural language, and watch what happens next: how the world responds, how it…",
-      "publishedAt": "2026-10-27T16:00:41.000Z",
-      "firstSeen": "2026-10-27T18:00:36.083Z",
-      "source": "yt-deepmind",
-      "sourceName": "Google DeepMind (YouTube)",
-      "class": "atom",
-      "topics": [
-        "google",
-        "video"
       ]
     }
   ]

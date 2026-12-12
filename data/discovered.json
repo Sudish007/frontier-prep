@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-11T15:06:05.255Z",
+  "generatedAt": "2026-12-12T09:34:28.313Z",
   "items": [
+    {
+      "id": "b4ac807f8d771cff",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+      "publishedAt": "2026-12-12T04:30:34.000Z",
+      "firstSeen": "2026-12-12T09:34:28.313Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
     {
       "id": "b35b31c9f2de38b2",
       "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
@@ -1186,20 +1200,6 @@
       "firstSeen": "2026-12-08T18:25:42.606Z",
       "source": "yt-deepmind",
       "sourceName": "Google DeepMind (YouTube)",
-      "kind": "video",
-      "matched": [
-        "tutorial"
-      ]
-    },
-    {
-      "id": "a9f52dcfcf70566c",
-      "url": "https://www.youtube.com/shorts/bZEEQGVNAdA",
-      "title": "How ChatGPT saved my wedding",
-      "summary": "Make a wedding website you would say “I do” to. Build it with ChatGPT Sites. Learn how to build with ChatGPT Sites: https://openai.com/academy/chatgpt-sites/",
-      "publishedAt": "2026-12-08T15:42:57.000Z",
-      "firstSeen": "2026-12-08T18:25:42.606Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
       "kind": "video",
       "matched": [
         "tutorial"
