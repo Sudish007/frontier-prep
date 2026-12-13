@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-12T09:34:28.313Z",
+  "generatedAt": "2026-12-13T04:26:14.760Z",
   "items": [
+    {
+      "id": "16faca12f9641778",
+      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-13T04:26:14.760Z",
+      "source": "anthropic-news",
+      "sourceName": "Anthropic news",
+      "class": "html-links",
+      "topics": [
+        "anthropic"
+      ]
+    },
+    {
+      "id": "543233bf7b252649",
+      "url": "https://www.anthropic.com/research/agents-judgment-calls",
+      "title": "How AI agents shape experts’ judgment calls",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-13T04:26:14.760Z",
+      "source": "anthropic-research",
+      "sourceName": "Anthropic research",
+      "class": "html-links",
+      "topics": [
+        "anthropic",
+        "research"
+      ]
+    },
+    {
+      "id": "fdf27bf9960b1109",
+      "url": "https://www.anthropic.com/research/early-progress-drug-development",
+      "title": "Early progress on accelerating drug development with Claude",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-13T04:26:14.760Z",
+      "source": "anthropic-research",
+      "sourceName": "Anthropic research",
+      "class": "html-links",
+      "topics": [
+        "anthropic",
+        "research"
+      ]
+    },
     {
       "id": "b4ac807f8d771cff",
       "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
@@ -5249,20 +5293,6 @@
       ]
     },
     {
-      "id": "0c039545bb56cf51",
-      "url": "https://simonwillison.net/2026/Dec/4/november",
-      "title": "November sponsors-only newsletter",
-      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2…",
-      "publishedAt": "2026-12-04T18:48:52.000Z",
-      "firstSeen": "2026-12-04T20:50:49.418Z",
-      "source": "simon-willison",
-      "sourceName": "Simon Willison's weblog",
-      "class": "atom",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
       "id": "5bdc46f36c4abc08",
       "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
       "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
@@ -10065,146 +10095,6 @@
       "summary": "Ropes & Gray is developing AI for transactional diligence with OpenAI. Lawyers review grouped documents, summaries, and reports before advising clients.",
       "publishedAt": "2026-10-29T07:00:00.000Z",
       "firstSeen": "2026-10-29T22:45:38.259Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "6750c2461412185f",
-      "url": "https://openai.com/index/credit-saison",
-      "title": "Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot",
-      "summary": "Credit Saison’s ChatGPT Enterprise pilot delivered 954% ROI. See how leaders and employees helped turn the results into companywide adoption.",
-      "publishedAt": "2026-10-29T00:00:00.000Z",
-      "firstSeen": "2026-10-30T22:20:28.143Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "85d975255b4f9d00",
-      "url": "https://huggingface.co/blog/anydecisionmodel",
-      "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
-      "summary": "",
-      "publishedAt": "2026-10-29T00:00:00.000Z",
-      "firstSeen": "2026-10-29T13:00:33.698Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "a1765f446c5b64b5",
-      "url": "https://huggingface.co/blog/mistral-large4",
-      "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
-      "summary": "",
-      "publishedAt": "2026-10-29T00:00:00.000Z",
-      "firstSeen": "2026-10-29T22:45:38.259Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "e1c742c1d925baf7",
-      "url": "https://huggingface.co/blog/announcing-project-protostar",
-      "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
-      "summary": "",
-      "publishedAt": "2026-10-29T00:00:00.000Z",
-      "firstSeen": "2026-10-29T22:45:38.259Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "ad10900db6cdd66b",
-      "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions",
-      "title": "AI for Science expands to foundations and research institutions",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-10-28T22:35:25.817Z",
-      "source": "anthropic-news",
-      "sourceName": "Anthropic news",
-      "class": "html-links",
-      "topics": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "bbd4d7a8dcb56d48",
-      "url": "https://openai.com/ads/customers/evernote",
-      "title": "Evernote turns AI-driven discovery into paid subscriptions",
-      "summary": "Evernote used ChatGPT Ads to introduce its note-taking app to people working with AI. The team tracked how often free trials led to paid subscriptions.",
-      "publishedAt": "2026-10-28T19:40:49.000Z",
-      "firstSeen": "2026-11-03T23:23:29.284Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "34b0bf3f94c3851e",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model",
-      "title": "Gemini 4 Carbon: Our next frontier model",
-      "summary": "",
-      "publishedAt": "2026-10-28T17:00:58.000Z",
-      "firstSeen": "2026-10-28T22:35:25.817Z",
-      "source": "deepmind-blog",
-      "sourceName": "Google DeepMind blog",
-      "class": "rss",
-      "topics": [
-        "google"
-      ]
-    },
-    {
-      "id": "75e2017ed4c5a2ec",
-      "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
-      "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
-      "summary": "OpenAI and ServiceNow expand their partnership to bring OpenAI models and agents into ServiceNow and ServiceNow workflows into ChatGPT and Codex.",
-      "publishedAt": "2026-10-28T13:15:00.000Z",
-      "firstSeen": "2026-10-28T22:35:25.817Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "45f878f3f6da2df1",
-      "url": "https://www.interconnects.ai/p/artificial-analysis-v5-and-the-benchmarkers",
-      "title": "Artificial Analysis v5 and the benchmarker's dilemma",
-      "summary": "A sort of review of the benchmarking industry and what's missing.",
-      "publishedAt": "2026-10-28T12:58:39.000Z",
-      "firstSeen": "2026-10-28T22:35:25.817Z",
-      "source": "interconnects",
-      "sourceName": "Interconnects (Nathan Lambert)",
-      "class": "rss",
-      "topics": [
-        "research"
-      ]
-    },
-    {
-      "id": "0dc3cf0b7c98dcde",
-      "url": "https://openai.com/index/the-future-of-the-firm",
-      "title": "The future of the firm",
-      "summary": "How AI might enter the org chart—beneath, beside, and between us.",
-      "publishedAt": "2026-10-28T10:00:00.000Z",
-      "firstSeen": "2026-10-28T22:35:25.817Z",
       "source": "openai-news",
       "sourceName": "OpenAI news",
       "class": "rss",
