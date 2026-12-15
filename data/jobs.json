@@ -1,6 +1,102 @@
 {
-  "generatedAt": "2026-12-14T14:04:29.795Z",
+  "generatedAt": "2026-12-15T13:56:03.016Z",
   "items": [
+    {
+      "id": "ashby-openai-ede45956-201e-4f46-b149-9952753cae25",
+      "company": "OpenAI",
+      "title": "Manager, Applied AI Architects",
+      "location": "Seoul, South Korea; Remote",
+      "url": "https://jobs.ashbyhq.com/openai/ede45956-201e-4f46-b149-9952753cae25",
+      "postedAt": "2026-12-15T07:10:37.730Z",
+      "india": false,
+      "remote": true,
+      "board": "openai",
+      "firstSeen": "2026-12-15T13:56:03.016Z"
+    },
+    {
+      "id": "ashby-openai-96d70065-38c7-4dc4-a58a-126eff528ea8",
+      "company": "OpenAI",
+      "title": "Applied AI Delivery Lead, Tokyo",
+      "location": "Tokyo, Japan",
+      "url": "https://jobs.ashbyhq.com/openai/96d70065-38c7-4dc4-a58a-126eff528ea8",
+      "postedAt": "2026-12-15T04:16:22.259Z",
+      "india": false,
+      "remote": false,
+      "board": "openai",
+      "firstSeen": "2026-12-15T13:56:03.016Z"
+    },
+    {
+      "id": "gh-anthropic-5509053008",
+      "company": "Anthropic",
+      "title": "Manager, Applied AI, Beneficial Deployments (Global Education & Economic Mobility)",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509053008",
+      "postedAt": "2026-12-15T00:09:46.000Z",
+      "india": false,
+      "remote": false,
+      "board": "anthropic",
+      "firstSeen": "2026-12-15T13:56:03.016Z"
+    },
+    {
+      "id": "ashby-openai-c7fb8105-f760-40a6-84dc-0a49f9ed93da",
+      "company": "OpenAI",
+      "title": "GTM Strategy & Operations, Technical Success",
+      "location": "London, UK; Remote",
+      "url": "https://jobs.ashbyhq.com/openai/c7fb8105-f760-40a6-84dc-0a49f9ed93da",
+      "postedAt": "2026-12-14T22:04:53.198Z",
+      "india": false,
+      "remote": true,
+      "board": "openai",
+      "firstSeen": "2026-12-15T13:56:03.016Z"
+    },
+    {
+      "id": "ashby-openai-e0064896-6918-4b6c-8e85-13f13fecbde8",
+      "company": "OpenAI",
+      "title": "Forward Deployed Engineer (FDE), Physical Engineering - SF",
+      "location": "New York City; San Francisco; Remote",
+      "url": "https://jobs.ashbyhq.com/openai/e0064896-6918-4b6c-8e85-13f13fecbde8",
+      "postedAt": "2026-12-14T16:42:04.222Z",
+      "india": false,
+      "remote": true,
+      "board": "openai",
+      "firstSeen": "2026-12-15T13:56:03.016Z"
+    },
+    {
+      "id": "ashby-openai-d2389bb3-5c37-46cb-b171-855193b7f149",
+      "company": "OpenAI",
+      "title": "Forward Deployed Engineer (FDE), Physical Engineering - NYC",
+      "location": "New York City; San Francisco; Remote",
+      "url": "https://jobs.ashbyhq.com/openai/d2389bb3-5c37-46cb-b171-855193b7f149",
+      "postedAt": "2026-12-14T16:41:49.336Z",
+      "india": false,
+      "remote": true,
+      "board": "openai",
+      "firstSeen": "2026-12-15T13:56:03.016Z"
+    },
+    {
+      "id": "gh-anthropic-5509744008",
+      "company": "Anthropic",
+      "title": "Staff+ Research Engineer, RL Data",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509744008",
+      "postedAt": "2026-12-14T14:59:08.000Z",
+      "india": false,
+      "remote": false,
+      "board": "anthropic",
+      "firstSeen": "2026-12-15T13:56:03.016Z"
+    },
+    {
+      "id": "ashby-openai-28b4adae-e920-4de6-accf-78cb978558fa",
+      "company": "OpenAI",
+      "title": "Applied AI Architect, Cyber Healthcare ",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/28b4adae-e920-4de6-accf-78cb978558fa",
+      "postedAt": "2026-12-14T14:06:42.855Z",
+      "india": false,
+      "remote": false,
+      "board": "openai",
+      "firstSeen": "2026-12-15T13:56:03.016Z"
+    },
     {
       "id": "ashby-openai-36fdedc4-7ffc-44b4-bac7-71cc194e4c35",
       "company": "OpenAI",
@@ -254,42 +350,6 @@
       "firstSeen": "2026-12-10T22:43:38.666Z"
     },
     {
-      "id": "gh-anthropic-5507172008",
-      "company": "Anthropic",
-      "title": "Security Architect, Applied AI ",
-      "location": "Paris, France",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507172008",
-      "postedAt": "2026-12-10T13:58:35.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-12-10T22:43:38.666Z"
-    },
-    {
-      "id": "gh-anthropic-5507180008",
-      "company": "Anthropic",
-      "title": "Security Architect, Applied AI",
-      "location": "Munich, Germany",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507180008",
-      "postedAt": "2026-12-10T12:06:02.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-12-10T22:43:38.666Z"
-    },
-    {
-      "id": "gh-anthropic-5507184008",
-      "company": "Anthropic",
-      "title": "Security Architect, Applied AI",
-      "location": "London, UK",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507184008",
-      "postedAt": "2026-12-10T11:58:26.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-12-10T22:43:38.666Z"
-    },
-    {
       "id": "gh-anthropic-5506988008",
       "company": "Anthropic",
       "title": "Applied AI Engineering Manager, Beneficial Deployments,  Life Sciences (AI in Molecular Design)",
@@ -323,18 +383,6 @@
       "india": false,
       "remote": false,
       "board": "anthropic",
-      "firstSeen": "2026-12-10T22:43:38.666Z"
-    },
-    {
-      "id": "amzn-10624110",
-      "company": "Amazon",
-      "title": "Applied Scientist I, Amazon Supply Chain Services",
-      "location": "Gurugram, Haryana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10624110/applied-scientist-i-amazon-supply-chain-services",
-      "postedAt": "2026-12-10T00:00:00.000Z",
-      "india": true,
-      "remote": false,
-      "board": "amazon-ml-india",
       "firstSeen": "2026-12-10T22:43:38.666Z"
     },
     {
@@ -384,18 +432,6 @@
       "remote": false,
       "board": "amazon-genai-india",
       "firstSeen": "2026-12-09T11:22:02.553Z"
-    },
-    {
-      "id": "amzn-10624851",
-      "company": "Amazon",
-      "title": "Senior Applied Scientist, AB Data Analytics and Insights",
-      "location": "Hyderabad, Telangana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10624851/senior-applied-scientist-ab-data-analytics-and-insights",
-      "postedAt": "2026-12-09T00:00:00.000Z",
-      "india": true,
-      "remote": false,
-      "board": "amazon-ml-india",
-      "firstSeen": "2026-12-10T03:00:34.944Z"
     },
     {
       "id": "gh-anthropic-5505465008",
@@ -1120,7 +1156,7 @@
     {
       "id": "ashby-openai-0503a31f-5550-44e8-bec3-99b493532000",
       "company": "OpenAI",
-      "title": "Researcher, Cyber Safety Training",
+      "title": "Researcher, Safety Training - Frontier Risks and Robustness",
       "location": "San Francisco",
       "url": "https://jobs.ashbyhq.com/openai/0503a31f-5550-44e8-bec3-99b493532000",
       "postedAt": "2026-11-21T00:40:42.959Z",
@@ -2360,18 +2396,6 @@
       "location": "San Francisco, CA | New York City, NY",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445806008",
       "postedAt": "2026-10-16T15:55:07.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "gh-anthropic-5454673008",
-      "company": "Anthropic",
-      "title": "Applied AI Engineer, Startups (Physical AI)",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5454673008",
-      "postedAt": "2026-10-15T22:50:02.000Z",
       "india": false,
       "remote": false,
       "board": "anthropic",
