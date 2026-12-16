@@ -1,6 +1,66 @@
 {
-  "generatedAt": "2026-12-16T08:33:30.002Z",
+  "generatedAt": "2026-12-16T21:03:54.090Z",
   "items": [
+    {
+      "id": "gh-anthropic-5512426008",
+      "company": "Anthropic",
+      "title": "Research Scientist, Life Sciences (Infectious Disease)",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512426008",
+      "postedAt": "2026-12-16T20:21:40.000Z",
+      "india": false,
+      "remote": false,
+      "board": "anthropic",
+      "firstSeen": "2026-12-16T21:03:54.090Z"
+    },
+    {
+      "id": "ashby-openai-4948533f-1df6-49f7-af9e-a2da0e02ebca",
+      "company": "OpenAI",
+      "title": "Data Scientist, Capacity Analysis & Tooling",
+      "location": "San Francisco; Remote",
+      "url": "https://jobs.ashbyhq.com/openai/4948533f-1df6-49f7-af9e-a2da0e02ebca",
+      "postedAt": "2026-12-16T13:05:25.865Z",
+      "india": false,
+      "remote": true,
+      "board": "openai",
+      "firstSeen": "2026-12-16T21:03:54.090Z"
+    },
+    {
+      "id": "ashby-openai-a5d7531f-2440-49c4-90dd-6dd4039910de",
+      "company": "OpenAI",
+      "title": "Manager, Forward Deployed Engineering - UAE",
+      "location": "Abu Dhabi, UAE; Remote",
+      "url": "https://jobs.ashbyhq.com/openai/a5d7531f-2440-49c4-90dd-6dd4039910de",
+      "postedAt": "2026-12-16T10:40:54.050Z",
+      "india": false,
+      "remote": true,
+      "board": "openai",
+      "firstSeen": "2026-12-16T21:03:54.090Z"
+    },
+    {
+      "id": "ashby-openai-435a8ae6-a435-488f-9a48-c160a00a3b2d",
+      "company": "OpenAI",
+      "title": "Child Safety Manager",
+      "location": "San Francisco; New York City; Washington, DC; US - Remote; Remote",
+      "url": "https://jobs.ashbyhq.com/openai/435a8ae6-a435-488f-9a48-c160a00a3b2d",
+      "postedAt": "2026-12-16T08:33:39.809Z",
+      "india": false,
+      "remote": true,
+      "board": "openai",
+      "firstSeen": "2026-12-16T21:03:54.090Z"
+    },
+    {
+      "id": "amzn-10628689",
+      "company": "Amazon",
+      "title": "Machine Learning Engineer II, Field AI Inference",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10628689/machine-learning-engineer-ii-field-ai-inference",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-ml-india",
+      "firstSeen": "2026-12-16T21:03:54.090Z"
+    },
     {
       "id": "amzn-10630587",
       "company": "Amazon",
@@ -12,6 +72,18 @@
       "remote": false,
       "board": "amazon-ml-india",
       "firstSeen": "2026-12-16T08:33:30.002Z"
+    },
+    {
+      "id": "amzn-10630642",
+      "company": "Amazon",
+      "title": "Applied Scientist II, International Seller Services",
+      "location": "Hyderabad, Telangana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10630642/applied-scientist-ii-international-seller-services",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-ml-india",
+      "firstSeen": "2026-12-16T21:03:54.090Z"
     },
     {
       "id": "ashby-openai-795dbbc9-998d-4c9e-885a-5598553a186c",
@@ -1430,18 +1502,6 @@
       "firstSeen": "2026-11-17T07:55:10.584Z"
     },
     {
-      "id": "gh-anthropic-5477416008",
-      "company": "Anthropic",
-      "title": "Research Engineer, AI Monitoring",
-      "location": "London, UK",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477416008",
-      "postedAt": "2026-11-16T21:28:41.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-11-16T22:01:39.043Z"
-    },
-    {
       "id": "ashby-openai-be87a51f-067f-499c-a4df-97c145946ae6",
       "company": "OpenAI",
       "title": "Applied AI Architect",
@@ -2171,18 +2231,6 @@
       "india": true,
       "remote": false,
       "board": "amazon-genai-india",
-      "firstSeen": "2026-10-29T22:45:38.259Z"
-    },
-    {
-      "id": "amzn-10592212",
-      "company": "Amazon",
-      "title": "Sr Applied Scientist, Amazon Shipping",
-      "location": "Gurugram, Haryana, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10592212/sr-applied-scientist-amazon-shipping",
-      "postedAt": "2026-10-29T00:00:00.000Z",
-      "india": true,
-      "remote": false,
-      "board": "amazon-ml-india",
       "firstSeen": "2026-10-29T22:45:38.259Z"
     },
     {

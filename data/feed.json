@@ -1,6 +1,372 @@
 {
-  "generatedAt": "2026-12-16T08:33:30.002Z",
+  "generatedAt": "2026-12-16T21:03:54.090Z",
   "items": [
+    {
+      "id": "03613f4deef3f163",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "anthropic-news",
+      "sourceName": "Anthropic news",
+      "class": "html-links",
+      "topics": [
+        "anthropic"
+      ]
+    },
+    {
+      "id": "57752613ef62bb56",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and…",
+      "publishedAt": "2026-12-16T20:36:31.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "057414f2b5dcbfa7",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "",
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "deepmind-blog",
+      "sourceName": "Google DeepMind blog",
+      "class": "rss",
+      "topics": [
+        "google"
+      ]
+    },
+    {
+      "id": "691e64a24bee194f",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the…",
+      "publishedAt": "2026-12-16T19:53:32.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "e8c08f6225102f9d",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "title": "v2.1.350",
+      "summary": "What's changed Bug fixes and reliability improvements",
+      "publishedAt": "2026-12-16T19:45:09.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "rel-claude-code",
+      "sourceName": "claude-code releases",
+      "class": "atom",
+      "topics": [
+        "anthropic",
+        "engineering"
+      ]
+    },
+    {
+      "id": "8a4d74d4409d9a45",
+      "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
+      "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+      "summary": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how to isolate specific stem elements and make precise,…",
+      "publishedAt": "2026-12-16T18:15:50.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "yt-deepmind",
+      "sourceName": "Google DeepMind (YouTube)",
+      "class": "atom",
+      "topics": [
+        "google",
+        "video"
+      ]
+    },
+    {
+      "id": "217ac3a9f5d855da",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "title": "v2.1.349",
+      "summary": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp , and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API…",
+      "publishedAt": "2026-12-16T18:15:07.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "rel-claude-code",
+      "sourceName": "claude-code releases",
+      "class": "atom",
+      "topics": [
+        "anthropic",
+        "engineering"
+      ]
+    },
+    {
+      "id": "536cad4750415f17",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "title": "Building AI agents with Angie Jones",
+      "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+      "publishedAt": "2026-12-16T17:06:32.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "pragmatic-engineer",
+      "sourceName": "The Pragmatic Engineer",
+      "class": "rss",
+      "topics": [
+        "career"
+      ]
+    },
+    {
+      "id": "16e2485438be5aa6",
+      "url": "https://www.youtube.com/shorts/HTjfmxnJH6U",
+      "title": "5 ways queues solve system design problems",
+      "summary": "Imagine you’re processing ad clicks. You partition by advertiserId, so all of Nike’s clicks hash to the same Kafka partition. Then Nike launches a huge campaign. That one partition gets slammed while the others still have plenty of spare capacity. That’s a 𝐡𝐨𝐭…",
+      "publishedAt": "2026-12-16T17:01:34.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "yt-hello-interview",
+      "sourceName": "Hello Interview (YouTube)",
+      "class": "atom",
+      "topics": [
+        "interview",
+        "video"
+      ]
+    },
+    {
+      "id": "dab79a89e42d507a",
+      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms",
+      "title": "Trust in Depth at work: Let agents do more, on your terms",
+      "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside…",
+      "publishedAt": "2026-12-16T16:43:51.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "00eba729b167f0e6",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0",
+      "title": "v2.22.0",
+      "summary": "Features api: add IAM user and root user caller types for Amazon Bedrock api: add plugin IDs to organization plugin analytics api: add support for telemetry destinations outside beta api: remove deprecated fields from beta telemetry destinations The beta telemetry destinations…",
+      "publishedAt": "2026-12-16T16:42:17.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "rel-anthropic-sdk-py",
+      "sourceName": "anthropic-sdk-python releases",
+      "class": "atom",
+      "topics": [
+        "anthropic",
+        "engineering"
+      ]
+    },
+    {
+      "id": "bc709024b65fe468",
+      "url": "https://www.youtube.com/shorts/qGPcbMvx6ew",
+      "title": "How Brex is testing OpenAI Daybreak for security reviews",
+      "summary": "Eileen Filmus, Head of Trust at Brex, explains how her team tested OpenAI Daybreak to flag findings for review. Brex’s engineers still decide what needs a fix, with more time for complex investigations. https://openai.com/business/customer-stories/brex-daybreak-security-reviews/",
+      "publishedAt": "2026-12-16T16:38:28.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "e199167a3a327ee2",
+      "url": "https://www.youtube.com/watch?v=QVjQIHkpx1I",
+      "title": "How Brex is testing OpenAI Daybreak to speed up security reviews",
+      "summary": "Eileen Filmus, Head of Trust at Brex, explains how her team tested OpenAI Daybreak in application security. With fewer false alarms to review, experienced engineers could spend more time on complex investigations. They still decide which findings need a fix. Explore how Brex is…",
+      "publishedAt": "2026-12-16T16:37:59.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "23695ecd0b830734",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "",
+      "publishedAt": "2026-12-16T16:00:35.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "deepmind-blog",
+      "sourceName": "Google DeepMind blog",
+      "class": "rss",
+      "topics": [
+        "google"
+      ]
+    },
+    {
+      "id": "6d1aade10c4ed9f3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "google-ai-blog",
+      "sourceName": "Google: The Keyword, AI",
+      "class": "rss",
+      "topics": [
+        "google"
+      ]
+    },
+    {
+      "id": "c0570fb561b4c1f7",
+      "url": "https://www.youtube.com/shorts/1I5ty4lQl2c",
+      "title": "What could AI help us discover?",
+      "summary": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. Listen to Inside Anthropic wherever you get your podcasts. https://www.anthropic.com/podcast",
+      "publishedAt": "2026-12-16T15:38:16.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "yt-anthropic",
+      "sourceName": "Anthropic (YouTube)",
+      "class": "atom",
+      "topics": [
+        "anthropic",
+        "video"
+      ]
+    },
+    {
+      "id": "238b69cd63d080b7",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.298",
+      "title": "v0.3.298",
+      "summary": "0.3.298 (2026-12-16) Security Hugging Face eval.yaml tasks accept only plain data arguments for their solvers and scorers ( #7334 ) ( 4bfd494 ) npm publish refuses extra or misplaced tarball members and always uses the npm registry ( #7369 ) ( 1945faf ) Features eval-set:…",
+      "publishedAt": "2026-12-16T13:53:21.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "rel-inspect",
+      "sourceName": "inspect_ai releases",
+      "class": "atom",
+      "topics": [
+        "engineering",
+        "evals"
+      ]
+    },
+    {
+      "id": "19e31c1d63ba9b9d",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "title": "Hugging Face Memo Series",
+      "summary": "",
+      "publishedAt": "2026-12-16T12:20:44.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "hf-blog",
+      "sourceName": "Hugging Face blog",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "8a68ebd654cbb061",
+      "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+      "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+      "summary": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your production process using audio references and localized…",
+      "publishedAt": "2026-12-16T12:05:24.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "yt-deepmind",
+      "sourceName": "Google DeepMind (YouTube)",
+      "class": "atom",
+      "topics": [
+        "google",
+        "video"
+      ]
+    },
+    {
+      "id": "2f325878adb455ce",
+      "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+      "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+      "summary": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, capable of storing fragile quantum bits (qubits) as reliably as a conventional hard drive stores classical bits, has been a dream in the field since the early…",
+      "publishedAt": "2026-12-16T10:28:33.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "yt-deepmind",
+      "sourceName": "Google DeepMind (YouTube)",
+      "class": "atom",
+      "topics": [
+        "google",
+        "video"
+      ]
+    },
+    {
+      "id": "12a79c0f586a9719",
+      "url": "https://www.youtube.com/watch?v=dh-zHx-YEYU",
+      "title": "Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim",
+      "summary": "Deutsche Telekom is using OpenAI models to help people communicate across languages through everyday phone calls. Julia Blankenheim, Product Director at Deutsche Telekom, explains how her team puts human needs at the heart of product development, making AI feel like a natural…",
+      "publishedAt": "2026-12-16T09:30:28.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "d2ac47ee1a04d986",
+      "url": "https://www.youtube.com/watch?v=8wvDmeVVdVY",
+      "title": "Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek",
+      "summary": "Deutsche Telekom is working with OpenAI to make conversations across languages feel as natural as any other phone call. Jakub Hermanek, Product Manager for Deutsche Telekom’s Magenta AI Assistant, explains the technical challenges behind real-time translation, from understanding…",
+      "publishedAt": "2026-12-16T09:30:27.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "4396d82614ee18b5",
+      "url": "https://www.youtube.com/watch?v=AcJdHN6pkE8",
+      "title": "How Deutsche Telekom is transforming telecommunications with OpenAI",
+      "summary": "What if speaking different languages was no longer a barrier to conversation? Discover how Deutsche Telekom uses OpenAI models and Codex to bring real-time translation directly into phone calls, helping people connect and be understood without the need for a separate app. Part…",
+      "publishedAt": "2026-12-16T09:30:25.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "e63aecfa5625cb12",
+      "url": "https://www.youtube.com/watch?v=M3dDhUOHmF4",
+      "title": "Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth",
+      "summary": "Deutsche Telekom is using OpenAI models to bring real-time translation directly into its telecommunications network. Kartik Sheth, Chief AI Officer at Deutsche Telekom in Europe, explains how an OpenAI voice demonstration opened up new possibilities for customers and how the two…",
+      "publishedAt": "2026-12-16T09:30:11.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "b21bd853d867a040",
+      "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ",
+      "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
+      "summary": "Codex is helping Deutsche Telekom accelerate product development and get new ideas into customers’ hands sooner. Khaoula Ben Chabaane, Product Manager at Deutsche Telekom, explains how she uses Codex to build working prototypes in hours rather than days, test the limits of AI…",
+      "publishedAt": "2026-12-16T09:30:10.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
     {
       "id": "12a1b36de72cf296",
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
@@ -115,6 +481,48 @@
       "class": "atom",
       "topics": [
         "openai",
+        "engineering"
+      ]
+    },
+    {
+      "id": "4c652b4198480763",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
+    {
+      "id": "bab42aca1526c7eb",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
+    {
+      "id": "f258e33b5eb5e3ad",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "summary": "",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "hf-blog",
+      "sourceName": "Hugging Face blog",
+      "class": "rss",
+      "topics": [
         "engineering"
       ]
     },
@@ -599,51 +1007,6 @@
       "title": "Getting started with Tax Checkup in ChatGPT",
       "summary": "With Tax Checkup in ChatGPT, you can get an early estimate of what you may owe or get back on your 2026 U.S. taxes and explore personalized ways to save on taxes. Start your Tax Checkup →…",
       "publishedAt": "2026-12-15T17:16:18.000Z",
-      "firstSeen": "2026-12-16T08:33:30.002Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
-      "id": "949a592d719993b4",
-      "url": "https://www.youtube.com/shorts/wSk3_fZnWbw",
-      "title": "How CodeRabbit’s ASCII rabbit came to life with Codex",
-      "summary": "That rabbit hopping toward a carrot during a CodeRabbit review is made entirely of text characters. Product designer Isabella Wang estimates it took her about 20 minutes to animate the final design with Codex. She shipped it that night. Watch the full video:…",
-      "publishedAt": "2026-12-15T17:02:59.000Z",
-      "firstSeen": "2026-12-16T08:33:30.002Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
-      "id": "3c8cd77d192f656d",
-      "url": "https://www.youtube.com/watch?v=FL5Gp-2FZyk",
-      "title": "How a CodeRabbit designer used Codex to ship on day one",
-      "summary": "On her first day at CodeRabbit, product designer Isabella Wang asked Codex, “Hi, how do I make a PR?” By the end of the day, her first change was live. Now Isabella uses Codex to turn designs into working previews and ship them herself. Watch how she built CodeRabbit’s loading…",
-      "publishedAt": "2026-12-15T16:55:52.000Z",
-      "firstSeen": "2026-12-16T08:33:30.002Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
-      "id": "f6fa911d7f731da3",
-      "url": "https://www.youtube.com/watch?v=lmYbIq5JTno",
-      "title": "Designing a Drone from Scratch with Codex",
-      "summary": "All four mounting holes line up. So why does the flight controller still hit the drone frame in eight places? Tony Loehr uses Codex and the Physical Engineering plugin to design Lantern 65, a 65 mm indoor quadcopter. See how he models the frame in CAD, routes a custom flight…",
-      "publishedAt": "2026-12-15T16:43:37.000Z",
       "firstSeen": "2026-12-16T08:33:30.002Z",
       "source": "yt-openai",
       "sourceName": "OpenAI (YouTube)",
@@ -1702,21 +2065,6 @@
       ]
     },
     {
-      "id": "a814d064536f0399",
-      "url": "https://www.youtube.com/watch?v=kqCv05HrLrU",
-      "title": "Rachmaninoff – Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey",
-      "summary": "You asked for the full performance from our GPT-6.3 Astra demo. Here it is! Jonah Kim and Christine McLeavey perform the Andante, the third movement of Sergei Rachmaninoff’s Sonata for Cello and Piano in G minor, Op. 19. The piano introduces the melody, and the cello picks it up…",
-      "publishedAt": "2026-12-15T00:13:44.000Z",
-      "firstSeen": "2026-12-15T13:56:03.016Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
       "id": "59ec5836446d750a",
       "url": "https://arxiv.org/abs/2612.23474",
       "title": "LLM Tool Use over MCP: Tool-Level Experience and Cross-Server Interoperability in Engineering Design",
@@ -1786,21 +2134,6 @@
       "class": "atom",
       "topics": [
         "engineering"
-      ]
-    },
-    {
-      "id": "7bdf2308ef136778",
-      "url": "https://www.youtube.com/watch?v=HyCI00V-rDA",
-      "title": "Steve Way + Danny Kurtzman React to Skydive in ChatGPT",
-      "summary": "“If I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had. But I’m so grateful that at 35, I now have something I lost forever.” - Steve Way to Danny Kurtzman of THEGOODBADTHINGS when he tried Skydive in ChatGPT…",
-      "publishedAt": "2026-12-14T22:52:47.000Z",
-      "firstSeen": "2026-12-15T13:56:03.016Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
       ]
     },
     {
@@ -1948,36 +2281,6 @@
       "topics": [
         "anthropic",
         "engineering"
-      ]
-    },
-    {
-      "id": "4828e2aab0aef417",
-      "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
-      "title": "Meet Skydive in ChatGPT",
-      "summary": "You speak. Skydive does. Introducing Skydive in ChatGPT, a whole new way of using your computer. Just tell it what you want, by speaking or typing, and watch it happen at lightning speed. Skydive is the fastest way for AI to operate your computer, made possible by recent…",
-      "publishedAt": "2026-12-14T19:52:50.000Z",
-      "firstSeen": "2026-12-15T13:56:03.016Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
-      "id": "69907553ca5a8e90",
-      "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-      "title": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought",
-      "summary": "Sam Altman, Ari Weinstein, Ryan Hileman, Luke Miles, Hanson Wang, and Tomer introduce and demo Skydive.",
-      "publishedAt": "2026-12-14T19:31:56.000Z",
-      "firstSeen": "2026-12-15T13:56:03.016Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
       ]
     },
     {
@@ -2625,7 +2928,7 @@
     {
       "id": "27d1cb96a513b7d6",
       "url": "https://www.anthropic.com/news/risk-report-updates",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and develo",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-11T15:06:05.255Z",
@@ -3662,34 +3965,6 @@
       ]
     },
     {
-      "id": "5f4904d937a4793f",
-      "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments",
-      "title": "Enable safe agentic payments through your agent with AgentCore payments",
-      "summary": "Amazon Bedrock AgentCore payments brings agentic checkout to your shopping agent. Add payments across Stripe, PayPal, and Amazon Pay through one API, with hosted buyer approval, signed mandates, and built-in observability, so your agent can complete a purchase in the same…",
-      "publishedAt": "2026-12-09T17:59:42.000Z",
-      "firstSeen": "2026-12-10T03:00:34.944Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
-      "id": "d51a8aa4f9d56e6f",
-      "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay",
-      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
-      "summary": "AgentCore payments, a capability of Amazon Bedrock AgentCore, now supports agentic commerce. Merchants can build shopping agents that complete a sale inside a chat window, with Stripe, PayPal, and Amazon Pay at launch, while the buyer approves every charge.",
-      "publishedAt": "2026-12-09T17:59:36.000Z",
-      "firstSeen": "2026-12-10T03:00:34.944Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
       "id": "756019390af2caae",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
       "title": "We’re co-designing an AI research assistant for policymakers.",
@@ -3890,20 +4165,6 @@
       "topics": [
         "anthropic",
         "engineering"
-      ]
-    },
-    {
-      "id": "e4507a5db64452d1",
-      "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200",
-      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
-      "summary": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances,…",
-      "publishedAt": "2026-12-08T21:36:23.000Z",
-      "firstSeen": "2026-12-09T11:22:02.553Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -6370,21 +6631,6 @@
       ]
     },
     {
-      "id": "507ce3c342b927fc",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "title": "v2.1.336",
-      "summary": "What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent…",
-      "publishedAt": "2026-12-03T20:16:11.000Z",
-      "firstSeen": "2026-12-04T07:55:56.464Z",
-      "source": "rel-claude-code",
-      "sourceName": "claude-code releases",
-      "class": "atom",
-      "topics": [
-        "anthropic",
-        "engineering"
-      ]
-    },
-    {
       "id": "6bee981db21f34c3",
       "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
       "title": "v2.17.0",
@@ -6568,21 +6814,6 @@
       "class": "atom",
       "topics": [
         "openai",
-        "engineering"
-      ]
-    },
-    {
-      "id": "708d098abfccae7d",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-      "title": "v2.1.335",
-      "summary": "What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added Tab completion for /model , /effort , /mcp , /advisor , /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what…",
-      "publishedAt": "2026-12-03T00:17:36.000Z",
-      "firstSeen": "2026-12-03T07:20:07.080Z",
-      "source": "rel-claude-code",
-      "sourceName": "claude-code releases",
-      "class": "atom",
-      "topics": [
-        "anthropic",
         "engineering"
       ]
     },
@@ -7613,20 +7844,6 @@
       ]
     },
     {
-      "id": "39c2da17cef629dc",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps",
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-      "publishedAt": "2026-11-23T17:00:00.000Z",
-      "firstSeen": "2026-11-23T23:53:31.205Z",
-      "source": "google-ai-blog",
-      "sourceName": "Google: The Keyword, AI",
-      "class": "rss",
-      "topics": [
-        "google"
-      ]
-    },
-    {
       "id": "61dcf1169479ac82",
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
       "title": "Finding faster quantum algorithms with agents and formal verification",
@@ -7753,21 +7970,6 @@
       "class": "html-links",
       "topics": [
         "anthropic"
-      ]
-    },
-    {
-      "id": "7c7a283819e5b1ae",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.12.0",
-      "title": "v2.12.0",
-      "summary": "Features api: add the image_dimensions_too_large error code Bug Fixes bedrock: send the user profile ID in the request body Amazon Bedrock reads user_profile_id from the request body and ignores the anthropic-user-profile-id header, so a profile ID given to AnthropicBedrock or…",
-      "publishedAt": "2026-11-20T15:56:21.000Z",
-      "firstSeen": "2026-11-20T20:19:33.218Z",
-      "source": "rel-anthropic-sdk-py",
-      "sourceName": "anthropic-sdk-python releases",
-      "class": "atom",
-      "topics": [
-        "anthropic",
-        "engineering"
       ]
     },
     {
@@ -9558,21 +9760,6 @@
       "topics": [
         "anthropic",
         "research"
-      ]
-    },
-    {
-      "id": "bd03b6ebfe950d2c",
-      "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.288",
-      "title": "v0.3.288",
-      "summary": "0.3.288 (2026-11-06) Breaking Changes environments with google-genai 2.x fail the validate_google_client version check. Install google-genai>=3.0.0 . Evaluations using the automatically generated Docker sandbox must provide an explicit image if they need the nonroot account,…",
-      "publishedAt": "2026-11-07T01:13:21.000Z",
-      "firstSeen": "2026-11-07T05:58:07.120Z",
-      "source": "rel-inspect",
-      "sourceName": "inspect_ai releases",
-      "class": "atom",
-      "topics": [
-        "engineering",
-        "evals"
       ]
     },
     {

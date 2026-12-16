@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-16T08:33:30.002Z",
+  "generatedAt": "2026-12-16T21:03:54.090Z",
   "items": [
+    {
+      "id": "8a68ebd654cbb061",
+      "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+      "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+      "summary": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your production process using audio references and localized…",
+      "publishedAt": "2026-12-16T12:05:24.000Z",
+      "firstSeen": "2026-12-16T21:03:54.090Z",
+      "source": "yt-deepmind",
+      "sourceName": "Google DeepMind (YouTube)",
+      "kind": "video",
+      "matched": [
+        "tutorial"
+      ]
+    },
     {
       "id": "0915453046d5cb50",
       "url": "https://arxiv.org/abs/2612.25141",
@@ -111,20 +125,6 @@
       "kind": "paper",
       "matched": [
         "paper"
-      ]
-    },
-    {
-      "id": "f6fa911d7f731da3",
-      "url": "https://www.youtube.com/watch?v=lmYbIq5JTno",
-      "title": "Designing a Drone from Scratch with Codex",
-      "summary": "All four mounting holes line up. So why does the flight controller still hit the drone frame in eight places? Tony Loehr uses Codex and the Physical Engineering plugin to design Lantern 65, a 65 mm indoor quadcopter. See how he models the frame in CAD, routes a custom flight…",
-      "publishedAt": "2026-12-15T16:43:37.000Z",
-      "firstSeen": "2026-12-16T08:33:30.002Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "kind": "video",
-      "matched": [
-        "tutorial"
       ]
     },
     {
