@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-16T21:03:54.090Z",
+  "generatedAt": "2026-12-17T05:52:11.889Z",
   "windowDays": 45,
   "jobWindowDays": 60,
   "counts": {
-    "items": 724,
-    "discovered": 144,
-    "jobs": 209,
+    "items": 722,
+    "discovered": 141,
+    "jobs": 207,
     "jobsIndia": 34,
     "sources": {
-      "ok": 38,
+      "ok": 39,
       "empty": 0,
-      "failed": 1,
+      "failed": 0,
       "skipped": 0
     }
   },
@@ -25,7 +25,7 @@
       "count": 25,
       "newest": "2026-12-16T21:03:54.090Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": "no feed; links scraped, dated by first sighting"
     },
@@ -39,7 +39,7 @@
       "count": 22,
       "newest": "2026-12-15T13:56:03.016Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": "no feed; links scraped"
     },
@@ -53,7 +53,7 @@
       "count": 21,
       "newest": "2026-12-07T08:10:27.622Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": "no feed; links scraped (engineering posts now live under /research)"
     },
@@ -67,7 +67,7 @@
       "count": 64,
       "newest": "2026-12-16T08:33:30.002Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": "no feed; links scraped"
     },
@@ -78,10 +78,10 @@
       "kind": "lab",
       "homepage": "https://openai.com/news",
       "status": "ok",
-      "count": 129,
+      "count": 127,
       "newest": "2026-12-16T00:00:00.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -95,7 +95,7 @@
       "count": 24,
       "newest": "2026-12-16T20:03:38.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -106,10 +106,10 @@
       "kind": "lab",
       "homepage": "https://research.google/blog/",
       "status": "ok",
-      "count": 15,
-      "newest": "2026-12-15T20:59:02.000Z",
+      "count": 16,
+      "newest": "2026-12-16T21:50:44.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -123,7 +123,7 @@
       "count": 9,
       "newest": "2026-12-14T17:01:03.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -137,7 +137,7 @@
       "count": 20,
       "newest": "2026-12-16T20:36:31.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -148,10 +148,10 @@
       "kind": "lab",
       "homepage": "https://www.amazon.science/",
       "status": "ok",
-      "count": 12,
-      "newest": "2026-12-14T21:03:38.000Z",
+      "count": 13,
+      "newest": "2026-12-16T21:39:50.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -165,7 +165,7 @@
       "count": 50,
       "newest": "2026-12-16T12:20:44.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -176,10 +176,10 @@
       "kind": "community",
       "homepage": "https://simonwillison.net/",
       "status": "ok",
-      "count": 15,
-      "newest": "2026-12-15T23:54:07.000Z",
+      "count": 14,
+      "newest": "2026-12-16T23:54:15.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -193,7 +193,7 @@
       "count": 0,
       "newest": null,
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -207,7 +207,7 @@
       "count": 8,
       "newest": "2026-12-15T12:02:51.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -219,9 +219,9 @@
       "homepage": "https://www.latent.space/",
       "status": "ok",
       "count": 20,
-      "newest": "2026-12-16T05:10:37.000Z",
+      "newest": "2026-12-17T02:22:56.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -235,7 +235,7 @@
       "count": 0,
       "newest": null,
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -245,12 +245,12 @@
       "class": "rss",
       "kind": "community",
       "homepage": "https://importai.substack.com/",
-      "status": "failed",
+      "status": "ok",
       "count": 6,
       "newest": "2026-12-07T14:02:45.000Z",
-      "error": "blocked: 403 Cloudflare",
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
-      "failingSince": "2026-12-15T13:56:03.016Z",
+      "error": null,
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
+      "failingSince": null,
       "note": null
     },
     {
@@ -261,9 +261,9 @@
       "homepage": "https://arxiv.org/list/cs.CL/recent",
       "status": "ok",
       "count": 40,
-      "newest": "2026-12-15T18:58:43.000Z",
+      "newest": "2026-12-16T18:59:34.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -275,9 +275,9 @@
       "homepage": "https://arxiv.org/list/cs.AI/recent",
       "status": "ok",
       "count": 29,
-      "newest": "2026-12-15T10:04:12.000Z",
+      "newest": "2026-12-16T05:16:34.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -288,10 +288,10 @@
       "kind": "papers",
       "homepage": "https://arxiv.org/list/cs.AI/recent",
       "status": "ok",
-      "count": 28,
-      "newest": "2026-12-15T18:20:46.000Z",
+      "count": 26,
+      "newest": "2026-12-16T18:55:19.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -305,7 +305,7 @@
       "count": 0,
       "newest": null,
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -319,7 +319,7 @@
       "count": 6,
       "newest": "2026-12-16T15:38:16.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -331,9 +331,9 @@
       "homepage": "https://www.youtube.com/@OpenAI",
       "status": "ok",
       "count": 15,
-      "newest": "2026-12-16T16:38:28.000Z",
+      "newest": "2026-12-17T04:55:00.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -347,7 +347,7 @@
       "count": 15,
       "newest": "2026-12-16T18:15:50.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -358,10 +358,10 @@
       "kind": "video",
       "homepage": "https://www.youtube.com/@3blue1brown",
       "status": "ok",
-      "count": 7,
-      "newest": "2026-12-11T14:39:45.000Z",
+      "count": 8,
+      "newest": "2026-12-16T22:51:55.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -375,7 +375,7 @@
       "count": 0,
       "newest": null,
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -389,7 +389,7 @@
       "count": 4,
       "newest": "2026-12-07T15:40:40.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -403,7 +403,7 @@
       "count": 13,
       "newest": "2026-12-11T00:00:21.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -417,7 +417,7 @@
       "count": 13,
       "newest": "2026-12-16T17:01:34.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -431,7 +431,7 @@
       "count": 20,
       "newest": "2026-12-16T16:00:00.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -445,7 +445,7 @@
       "count": 18,
       "newest": "2026-12-07T08:10:27.622Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": "no feed; links scraped, dated by first sighting"
     },
@@ -459,7 +459,7 @@
       "count": 16,
       "newest": "2026-12-16T17:06:32.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -473,7 +473,7 @@
       "count": 10,
       "newest": "2026-12-16T16:42:17.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -485,9 +485,9 @@
       "homepage": "https://github.com/anthropics/claude-code",
       "status": "ok",
       "count": 10,
-      "newest": "2026-12-16T19:45:09.000Z",
+      "newest": "2026-12-16T23:15:14.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -501,7 +501,7 @@
       "count": 0,
       "newest": null,
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -513,9 +513,9 @@
       "homepage": "https://github.com/openai/openai-python",
       "status": "ok",
       "count": 10,
-      "newest": "2026-12-16T06:52:09.000Z",
+      "newest": "2026-12-16T22:29:46.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -529,7 +529,7 @@
       "count": 10,
       "newest": "2026-12-14T18:56:50.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -543,7 +543,7 @@
       "count": 10,
       "newest": "2026-12-16T13:53:21.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     },
@@ -557,7 +557,7 @@
       "count": 10,
       "newest": "2026-12-16T07:44:31.000Z",
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z",
+      "fetchedAt": "2026-12-17T05:52:11.889Z",
       "failingSince": null,
       "note": null
     }
@@ -571,7 +571,7 @@
       "url": "https://www.anthropic.com/careers/jobs",
       "count": 59,
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z"
+      "fetchedAt": "2026-12-17T05:52:11.889Z"
     },
     {
       "id": "openai",
@@ -579,9 +579,9 @@
       "kind": "ashby",
       "status": "ok",
       "url": "https://openai.com/careers/search/",
-      "count": 121,
+      "count": 119,
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z"
+      "fetchedAt": "2026-12-17T05:52:11.889Z"
     },
     {
       "id": "amazon-genai-india",
@@ -591,7 +591,7 @@
       "url": "https://www.amazon.jobs/en/search?base_query=generative+AI&country=IND",
       "count": 14,
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z"
+      "fetchedAt": "2026-12-17T05:52:11.889Z"
     },
     {
       "id": "amazon-ml-india",
@@ -601,7 +601,7 @@
       "url": "https://www.amazon.jobs/en/search?base_query=machine+learning&country=IND",
       "count": 15,
       "error": null,
-      "fetchedAt": "2026-12-16T21:03:54.090Z"
+      "fetchedAt": "2026-12-17T05:52:11.889Z"
     },
     {
       "id": "microsoft-manual",
