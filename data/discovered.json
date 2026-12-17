@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:52:11.889Z",
+  "generatedAt": "2026-12-17T13:04:13.377Z",
   "items": [
     {
       "id": "e9792f5251d18f66",
@@ -1963,20 +1963,6 @@
       "kind": "video",
       "matched": [
         "tutorial"
-      ]
-    },
-    {
-      "id": "ed4b58253682640f",
-      "url": "https://openai.com/index/lifeval",
-      "title": "LifeVal",
-      "summary": "Introducing LifeVal, a benchmark measuring how well AI helps people complete everyday tasks, from finding childcare to managing finances and government paperwork.",
-      "publishedAt": "2026-11-02T09:00:00.000Z",
-      "firstSeen": "2026-11-03T00:57:55.528Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "kind": "paper",
-      "matched": [
-        "paper"
       ]
     }
   ]

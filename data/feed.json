@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-17T05:52:11.889Z",
+  "generatedAt": "2026-12-17T13:04:13.377Z",
   "items": [
+    {
+      "id": "f37ed56f5dc8bc1c",
+      "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
+      "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+      "summary": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate restyling by turning a track into early 2000s…",
+      "publishedAt": "2026-12-17T12:10:42.000Z",
+      "firstSeen": "2026-12-17T13:04:13.377Z",
+      "source": "yt-deepmind",
+      "sourceName": "Google DeepMind (YouTube)",
+      "class": "atom",
+      "topics": [
+        "google",
+        "video"
+      ]
+    },
+    {
+      "id": "78062b7fa413efa1",
+      "url": "https://www.youtube.com/watch?v=orzfno7-BBo",
+      "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
+      "summary": "Meet co-founder Marisa Poster and the team at PerfectTed, who are using ChatGPT to bring bigger ideas to life—from custom 3D-printed designs to nationwide campaigns. Discover how the growing matcha brand is helping people across the business build new skills, solve problems and…",
+      "publishedAt": "2026-12-17T09:09:39.000Z",
+      "firstSeen": "2026-12-17T13:04:13.377Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "dc5b507735c8b3a5",
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
+      "publishedAt": "2026-12-17T08:45:17.000Z",
+      "firstSeen": "2026-12-17T13:04:13.377Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
     {
       "id": "99192f69f89598e9",
       "url": "https://www.youtube.com/watch?v=UOM938uBhm0",
@@ -28,6 +72,20 @@
       "class": "rss",
       "topics": [
         "engineering"
+      ]
+    },
+    {
+      "id": "3bf7f4bcfffbb288",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "firstSeen": "2026-12-17T13:04:13.377Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
       ]
     },
     {
@@ -1800,21 +1858,6 @@
       "url": "https://www.youtube.com/watch?v=liKb8Gef6F0",
       "title": "Connect ChatGPT to your work",
       "summary": "Prepare for your next meeting with a brief based on your emails, messages, and calendar. Then turn a Slack thread into an action plan and see how ChatGPT can use your computer to handle everyday tasks across apps and browser tabs. This video is part of a six-part series designed…",
-      "publishedAt": "2026-12-15T18:00:41.000Z",
-      "firstSeen": "2026-12-16T08:33:30.002Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
-      "id": "74ad30396fb4d9e6",
-      "url": "https://www.youtube.com/watch?v=o4oo7AF8Jzc",
-      "title": "Collaborate with your team and ChatGPT",
-      "summary": "Edit documents and slides together in ChatGPT. See how to create a Space where your team can leave comments and ask ChatGPT to make updates. With the same project files for context, anyone can pick up where a teammate left off. This video is part of a six-part series designed to…",
       "publishedAt": "2026-12-15T18:00:41.000Z",
       "firstSeen": "2026-12-16T08:33:30.002Z",
       "source": "yt-openai",
@@ -6575,20 +6618,6 @@
       ]
     },
     {
-      "id": "ad22a68f537b463e",
-      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot",
-      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
-      "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
-      "publishedAt": "2026-12-04T04:47:10.000Z",
-      "firstSeen": "2026-12-04T07:55:56.464Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
       "id": "30cf7eb35d27d1e5",
       "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
       "title": "OpenAI Agents SDK v1.0.0-alpha.4",
@@ -9234,21 +9263,6 @@
       ]
     },
     {
-      "id": "448196bbc491299b",
-      "url": "https://www.youtube.com/watch?v=uND6iY2qp_c",
-      "title": "AlphaGenome 2: Teaching AI to read the entire human genome",
-      "summary": "98% of human DNA doesn't build proteins—it controls how our cells work, and holds vital clues to why diseases happen and why 90% of new drugs fail in clinical trials. Understanding the genome at the molecular level is the key to deciphering the blueprint of human life. In this…",
-      "publishedAt": "2026-11-11T18:00:31.000Z",
-      "firstSeen": "2026-11-11T19:35:47.983Z",
-      "source": "yt-deepmind",
-      "sourceName": "Google DeepMind (YouTube)",
-      "class": "atom",
-      "topics": [
-        "google",
-        "video"
-      ]
-    },
-    {
       "id": "c68c8652534d61ca",
       "url": "https://www.amazon.science/blog/using-mathematics-to-validate-network-configurations",
       "title": "Using mathematics to validate network configurations",
@@ -10433,20 +10447,6 @@
       "topics": [
         "research",
         "policy"
-      ]
-    },
-    {
-      "id": "ed4b58253682640f",
-      "url": "https://openai.com/index/lifeval",
-      "title": "LifeVal",
-      "summary": "Introducing LifeVal, a benchmark measuring how well AI helps people complete everyday tasks, from finding childcare to managing finances and government paperwork.",
-      "publishedAt": "2026-11-02T09:00:00.000Z",
-      "firstSeen": "2026-11-03T00:57:55.528Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
       ]
     }
   ]

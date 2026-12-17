@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-17T05:52:11.889Z",
+  "generatedAt": "2026-12-17T13:04:13.377Z",
   "items": [
+    {
+      "id": "gh-anthropic-5513387008",
+      "company": "Anthropic",
+      "title": "Manager, Applied AI Architects Startups EMEA (New Business)",
+      "location": "Dublin, IE",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513387008",
+      "postedAt": "2026-12-17T12:45:29.000Z",
+      "india": false,
+      "remote": false,
+      "board": "anthropic",
+      "firstSeen": "2026-12-17T13:04:13.377Z"
+    },
     {
       "id": "gh-anthropic-5512426008",
       "company": "Anthropic",
@@ -851,18 +863,6 @@
       "india": true,
       "remote": true,
       "board": "openai",
-      "firstSeen": "2026-12-03T07:20:07.080Z"
-    },
-    {
-      "id": "amzn-10611891",
-      "company": "Amazon",
-      "title": "Applied Scientist II, Advertising Trust",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10611891/applied-scientist-ii-advertising-trust",
-      "postedAt": "2026-12-03T00:00:00.000Z",
-      "india": true,
-      "remote": false,
-      "board": "amazon-ml-india",
       "firstSeen": "2026-12-03T07:20:07.080Z"
     },
     {
