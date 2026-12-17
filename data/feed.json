@@ -1,6 +1,307 @@
 {
-  "generatedAt": "2026-12-17T13:04:13.377Z",
+  "generatedAt": "2026-12-17T22:04:43.715Z",
   "items": [
+    {
+      "id": "f17cd330eb807852",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick",
+      "title": "Build and refine dashboards through conversation in AWS Quick",
+      "summary": "AWS Quick now lets authors build and refine a complete multi-sheet analysis through conversation, then publish it as a dashboard. This post follows one category review from the first prompt to a finished analysis in AWS Quick chat and the docked analysis editor, and the checks…",
+      "publishedAt": "2026-12-17T21:02:54.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "21ad56452f5f5726",
+      "url": "https://www.youtube.com/watch?v=ATvEGA9jpeM",
+      "title": "Calling your dot from Apple CarPlay",
+      "summary": "On his drive home, Romain calls his dot, Croissant, through Apple CarPlay to get ready for a talk. Who’s in the audience, and what would they want to hear? Before they hang up, Croissant spots a demo and two developer docs that still use an older model. Romain asks it to update…",
+      "publishedAt": "2026-12-17T20:13:07.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "826ff95d406e8277",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "summary": "",
+      "publishedAt": "2026-12-17T19:24:18.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "hf-blog",
+      "sourceName": "Hugging Face blog",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "eb0aec2fba15b2fb",
+      "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+      "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+      "summary": "Anthropic’s internal Model 7, 6.3 Astra and the amazing things you can now do with it, the privacy bonfire, the AECI explosion, BounceBench, two beefy reports read in full, plus a dozen other essays, system cards, articles and interviews digested for your viewing pleasure. 2027…",
+      "publishedAt": "2026-12-17T18:39:07.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "yt-ai-explained",
+      "sourceName": "AI Explained (YouTube)",
+      "class": "atom",
+      "topics": [
+        "research",
+        "video"
+      ]
+    },
+    {
+      "id": "320a6dba163a802f",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "title": "v2.1.352",
+      "summary": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an…",
+      "publishedAt": "2026-12-17T18:35:15.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "rel-claude-code",
+      "sourceName": "claude-code releases",
+      "class": "atom",
+      "topics": [
+        "anthropic",
+        "engineering"
+      ]
+    },
+    {
+      "id": "f9d7feb4f49c7cd4",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2",
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "summary": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of…",
+      "publishedAt": "2026-12-17T18:31:34.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "513b8a967fa29782",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence",
+      "title": "How operations teams use AWS Quick to achieve operational excellence",
+      "summary": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by automating cross-system workflows, delivering scheduled reports, and answering…",
+      "publishedAt": "2026-12-17T18:12:48.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "8485ed6425a7fb12",
+      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "summary": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode of Google DeepMind: The Podcast,…",
+      "publishedAt": "2026-12-17T18:00:28.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "yt-deepmind",
+      "sourceName": "Google DeepMind (YouTube)",
+      "class": "atom",
+      "topics": [
+        "google",
+        "video"
+      ]
+    },
+    {
+      "id": "80626ec2ed07e34d",
+      "url": "https://www.youtube.com/watch?v=OdtnEOckO10",
+      "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
+      "summary": "CodeRabbit replayed thousands of pull requests from open-source projects to see how well GPT-6.3 Astra could catch bugs that span multiple files. In early testing, Astra generated roughly 20% more code review comments than the previous generation of Astra and Sol, with fewer…",
+      "publishedAt": "2026-12-17T18:00:11.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "f4110be563fa6a85",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "summary": "",
+      "publishedAt": "2026-12-17T17:52:43.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "hf-blog",
+      "sourceName": "Hugging Face blog",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "744102fd44d5a504",
+      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+      "title": "The latest from our biology team",
+      "summary": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com.…",
+      "publishedAt": "2026-12-17T17:24:23.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "yt-anthropic",
+      "sourceName": "Anthropic (YouTube)",
+      "class": "atom",
+      "topics": [
+        "anthropic",
+        "video"
+      ]
+    },
+    {
+      "id": "5c896f4badc74d15",
+      "url": "https://www.youtube.com/watch?v=1tyywaRhWck",
+      "title": "Introducing Claude Conjectures",
+      "summary": "Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we’re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for scientists to test them. The conjectures…",
+      "publishedAt": "2026-12-17T17:12:59.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "yt-anthropic",
+      "sourceName": "Anthropic (YouTube)",
+      "class": "atom",
+      "topics": [
+        "anthropic",
+        "video"
+      ]
+    },
+    {
+      "id": "224080d5625f3e12",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "google-ai-blog",
+      "sourceName": "Google: The Keyword, AI",
+      "class": "rss",
+      "topics": [
+        "google"
+      ]
+    },
+    {
+      "id": "5004236b2894c2ae",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "google-ai-blog",
+      "sourceName": "Google: The Keyword, AI",
+      "class": "rss",
+      "topics": [
+        "google"
+      ]
+    },
+    {
+      "id": "7379159793efdd5e",
+      "url": "https://openai.com/index/global-post-election-report",
+      "title": "Global post-election report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
+    {
+      "id": "dfd8b8a6f0d9928b",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training",
+      "title": "Where to split large models across GPU nodes, Part 1: Training",
+      "summary": "When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network. In this first of two posts, you build a placement-aware workflow for multi-node training on Amazon EKS and SageMaker HyperPod: verify your EFA…",
+      "publishedAt": "2026-12-17T16:07:20.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "e875584a2c413c3b",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference",
+      "title": "Where to split large models across GPU nodes, Part 2: Inference",
+      "summary": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts…",
+      "publishedAt": "2026-12-17T16:07:06.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "8cf416be3e8ff06a",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer",
+      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+      "summary": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its…",
+      "publishedAt": "2026-12-17T16:02:12.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "606349267fad2b65",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "e5a779891157d71a",
+      "url": "https://latent.space/p/langchain-agents",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
+      "publishedAt": "2026-12-17T14:07:52.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "c4b0537d737b2e35",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+      "title": "What artists taught us about creative tools in 2026",
+      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "google-ai-blog",
+      "sourceName": "Google: The Keyword, AI",
+      "class": "rss",
+      "topics": [
+        "google"
+      ]
+    },
     {
       "id": "f37ed56f5dc8bc1c",
       "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
@@ -75,6 +376,34 @@
       ]
     },
     {
+      "id": "ac968c903ccd3145",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
+      "title": "datasette-enrichments-re2 0.2a0",
+      "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new…",
+      "publishedAt": "2026-12-17T01:02:01.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "simon-willison",
+      "sourceName": "Simon Willison's weblog",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "2521eacaea280db2",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "summary": "",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "hf-blog",
+      "sourceName": "Hugging Face blog",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
       "id": "3bf7f4bcfffbb288",
       "url": "https://openai.com/business/customer-stories/perfectted",
       "title": "PerfectTed is making AI everyone’s advantage",
@@ -86,6 +415,20 @@
       "class": "rss",
       "topics": [
         "openai"
+      ]
+    },
+    {
+      "id": "824bc9422260b81c",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "summary": "",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "firstSeen": "2026-12-17T22:04:43.715Z",
+      "source": "hf-blog",
+      "sourceName": "Hugging Face blog",
+      "class": "rss",
+      "topics": [
+        "engineering"
       ]
     },
     {
@@ -1854,21 +2197,6 @@
       ]
     },
     {
-      "id": "0ae2a4cba835adc0",
-      "url": "https://www.youtube.com/watch?v=liKb8Gef6F0",
-      "title": "Connect ChatGPT to your work",
-      "summary": "Prepare for your next meeting with a brief based on your emails, messages, and calendar. Then turn a Slack thread into an action plan and see how ChatGPT can use your computer to handle everyday tasks across apps and browser tabs. This video is part of a six-part series designed…",
-      "publishedAt": "2026-12-15T18:00:41.000Z",
-      "firstSeen": "2026-12-16T08:33:30.002Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
       "id": "76016a71b8e1c201",
       "url": "https://www.youtube.com/watch?v=F0Dq9X8X9TY",
       "title": "Make ChatGPT sound like you",
@@ -1888,21 +2216,6 @@
       "url": "https://www.youtube.com/watch?v=K2RBo4Sety4",
       "title": "From notes to polished work with ChatGPT",
       "summary": "Use ChatGPT to turn meeting notes into a project plan, create slides with your team’s templates, and build an interactive site to share the results. Bring it all together in one Space where your team can collaborate. This video is part of a six-part series designed to help you…",
-      "publishedAt": "2026-12-15T18:00:41.000Z",
-      "firstSeen": "2026-12-16T08:33:30.002Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
-      "id": "a58d023810509b85",
-      "url": "https://www.youtube.com/watch?v=UyZe41IiQzU",
-      "title": "Let ChatGPT take on the work you do often",
-      "summary": "Automate the work you do often, from updating your to-do list to preparing a weekly team update. See how to schedule a slide deck refresh and ask for a draft to review before it’s shared. This video is part of a six-part series designed to help you get started with ChatGPT at…",
       "publishedAt": "2026-12-15T18:00:41.000Z",
       "firstSeen": "2026-12-16T08:33:30.002Z",
       "source": "yt-openai",
@@ -2749,21 +3062,6 @@
       ]
     },
     {
-      "id": "543233bf7b252649",
-      "url": "https://www.anthropic.com/research/agents-judgment-calls",
-      "title": "How AI agents shape experts’ judgment calls",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-13T04:26:14.760Z",
-      "source": "anthropic-research",
-      "sourceName": "Anthropic research",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "research"
-      ]
-    },
-    {
       "id": "fdf27bf9960b1109",
       "url": "https://www.anthropic.com/research/early-progress-drug-development",
       "title": "Early progress on accelerating drug development with Claude",
@@ -3377,20 +3675,6 @@
       ]
     },
     {
-      "id": "35717aeeb710d1d7",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory",
-      "title": "How Databox built personalization into Genie with Amazon Bedrock AgentCore Memory",
-      "summary": "Databox gave Genie, its AI analyst, long-term memory with Amazon Bedrock AgentCore Memory, so it carries each user's context from one conversation to the next. See why a small team chose a managed memory service, how Genie loads memory before each turn, and the results after…",
-      "publishedAt": "2026-12-10T20:12:17.000Z",
-      "firstSeen": "2026-12-10T22:43:38.666Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
       "id": "1eddf125fd458375",
       "url": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
       "title": "Formally verifying authorization decisions with Verus",
@@ -3436,20 +3720,6 @@
       ]
     },
     {
-      "id": "af1207ad2425b45f",
-      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore",
-      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
-      "summary": "Continuous insights is a new capability in Amazon Bedrock AgentCore that tracks recurring agent failures over time. Starting from your first evaluated sessions, it groups failures into named insights with stable IDs, so you can see which problems recur and whether a prompt,…",
-      "publishedAt": "2026-12-10T19:11:01.000Z",
-      "firstSeen": "2026-12-10T22:43:38.666Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
       "id": "a5a2a786f40d4ddf",
       "url": "https://arxiv.org/abs/2612.17306",
       "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
@@ -3462,20 +3732,6 @@
       "topics": [
         "papers",
         "alignment"
-      ]
-    },
-    {
-      "id": "9a54030e7cf3ff27",
-      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context",
-      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
-      "summary": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using the same catalog, permissions, and lineage they already use for analytics.",
-      "publishedAt": "2026-12-10T18:52:09.000Z",
-      "firstSeen": "2026-12-10T22:43:38.666Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -3523,20 +3779,6 @@
       ]
     },
     {
-      "id": "617c5fe853431a59",
-      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer",
-      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
-      "summary": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labeled data, scoring its quality, labeling with confidence, deduplicating and…",
-      "publishedAt": "2026-12-10T17:09:29.000Z",
-      "firstSeen": "2026-12-10T22:43:38.666Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
       "id": "2ec9060bd9533f2e",
       "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
       "title": "Accurate, robust transcription for real-world audio",
@@ -3548,20 +3790,6 @@
       "class": "rss",
       "topics": [
         "google"
-      ]
-    },
-    {
-      "id": "9e7c3f17fae9b712",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore",
-      "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
-      "summary": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how a call passes two governance checkpoints, and how to pause or revoke one agent…",
-      "publishedAt": "2026-12-10T17:02:23.000Z",
-      "firstSeen": "2026-12-10T22:43:38.666Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -3622,20 +3850,6 @@
       ]
     },
     {
-      "id": "b080b2e5393598bf",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock",
-      "title": "How GUESS builds shoppable looks with Amazon Bedrock",
-      "summary": "GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like \"a date night outfit that sparkles\" into complete, shoppable looks from its live catalog. This post describes the architecture: an inspectable JSON search plan, hybrid retrieval with…",
-      "publishedAt": "2026-12-10T16:52:43.000Z",
-      "firstSeen": "2026-12-10T22:43:38.666Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
       "id": "1db7d8237c51fcc5",
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership",
       "title": "Our work with the Farm Bureau to support U.S. farmers",
@@ -3647,20 +3861,6 @@
       "class": "rss",
       "topics": [
         "google"
-      ]
-    },
-    {
-      "id": "cf110853a2fa5f53",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "summary": "",
-      "publishedAt": "2026-12-10T15:05:52.000Z",
-      "firstSeen": "2026-12-10T22:43:38.666Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
       ]
     },
     {
@@ -3956,20 +4156,6 @@
       "title": "datasette-llama-server-mac 1.1.1a0",
       "summary": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and have it start a working Datasette + Datasette Agent +…",
       "publishedAt": "2026-12-09T22:58:54.000Z",
-      "firstSeen": "2026-12-10T03:00:34.944Z",
-      "source": "simon-willison",
-      "sourceName": "Simon Willison's weblog",
-      "class": "atom",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "24dfa296ca639314",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server",
-      "title": "datasette-llama-server 0.1a0",
-      "summary": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses variations) and a neat JavaScript UI as well. The server also…",
-      "publishedAt": "2026-12-09T22:49:53.000Z",
       "firstSeen": "2026-12-10T03:00:34.944Z",
       "source": "simon-willison",
       "sourceName": "Simon Willison's weblog",
@@ -4586,21 +4772,6 @@
       ]
     },
     {
-      "id": "fa04f5328e5d2aa8",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "title": "v2.1.339",
-      "summary": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy Added a \"don't ask again\"…",
-      "publishedAt": "2026-12-07T21:23:46.000Z",
-      "firstSeen": "2026-12-08T01:59:36.330Z",
-      "source": "rel-claude-code",
-      "sourceName": "claude-code releases",
-      "class": "atom",
-      "topics": [
-        "anthropic",
-        "engineering"
-      ]
-    },
-    {
       "id": "8163210f65c5e656",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
       "title": "v3.66.0",
@@ -4940,20 +5111,6 @@
       "topics": [
         "anthropic",
         "alignment"
-      ]
-    },
-    {
-      "id": "26f5049650b43a59",
-      "url": "https://www.anthropic.com/news/genesis-mission-commitment",
-      "title": "Building on our commitment to American scientific discovery",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-news",
-      "sourceName": "Anthropic news",
-      "class": "html-links",
-      "topics": [
-        "anthropic"
       ]
     },
     {
@@ -6471,34 +6628,6 @@
       ]
     },
     {
-      "id": "e835193ce520497d",
-      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly",
-      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
-      "publishedAt": "2026-12-04T19:48:56.000Z",
-      "firstSeen": "2026-12-04T20:50:49.418Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "5bdc46f36c4abc08",
-      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
-      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "summary": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
-      "publishedAt": "2026-12-04T18:24:42.000Z",
-      "firstSeen": "2026-12-04T20:50:49.418Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
       "id": "c36842829f2ce86a",
       "url": "https://www.youtube.com/watch?v=qGPH0rxoBwE",
       "title": "Proactive AI Agents: When Should AI Act on Its Own? | Stanford CS329Z Lecture 16 with Diyi Yang",
@@ -7297,20 +7426,6 @@
       ]
     },
     {
-      "id": "bfe2889e22dfdeff",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "title": "How agents are reshaping software engineering",
-      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "publishedAt": "2026-11-30T17:00:00.000Z",
-      "firstSeen": "2026-12-01T02:02:52.812Z",
-      "source": "google-ai-blog",
-      "sourceName": "Google: The Keyword, AI",
-      "class": "rss",
-      "topics": [
-        "google"
-      ]
-    },
-    {
       "id": "7d9b2122caf56112",
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
@@ -7322,20 +7437,6 @@
       "class": "rss",
       "topics": [
         "engineering"
-      ]
-    },
-    {
-      "id": "edc6d3799d6043c0",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-      "publishedAt": "2026-11-30T15:00:00.000Z",
-      "firstSeen": "2026-12-01T02:02:52.812Z",
-      "source": "google-ai-blog",
-      "sourceName": "Google: The Keyword, AI",
-      "class": "rss",
-      "topics": [
-        "google"
       ]
     },
     {
@@ -7624,20 +7725,6 @@
       "topics": [
         "interview",
         "video"
-      ]
-    },
-    {
-      "id": "e2544bc1aeb2953e",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "publishedAt": "2026-11-24T16:00:00.000Z",
-      "firstSeen": "2026-11-24T22:26:20.961Z",
-      "source": "google-ai-blog",
-      "sourceName": "Google: The Keyword, AI",
-      "class": "rss",
-      "topics": [
-        "google"
       ]
     },
     {
@@ -8381,21 +8468,6 @@
       "title": "Behind the scenes with Genie 4",
       "summary": "Go behind the scenes of our recent Genie 4 film as we explore our most realistic and interactive world model yet. Instead of generating static video, Genie 4 simulates dynamic worlds in real time. Watch how our team used Genie 4 and Project Genie to turn text prompts into…",
       "publishedAt": "2026-11-18T18:12:24.000Z",
-      "firstSeen": "2026-11-18T20:30:52.549Z",
-      "source": "yt-deepmind",
-      "sourceName": "Google DeepMind (YouTube)",
-      "class": "atom",
-      "topics": [
-        "google",
-        "video"
-      ]
-    },
-    {
-      "id": "b53b872a0923d70d",
-      "url": "https://www.youtube.com/watch?v=EDp4IoAUsXY",
-      "title": "Introducing the new Project Genie, powered by Genie 4",
-      "summary": "Step inside your imagination with Project Genie, now powered by Google DeepMind’s most realistic and interactive world model yet, Genie 4. Project Genie brings our most advanced world and multimodal models together with Gemini so you can turn ideas into explorable, shareable…",
-      "publishedAt": "2026-11-18T18:12:21.000Z",
       "firstSeen": "2026-11-18T20:30:52.549Z",
       "source": "yt-deepmind",
       "sourceName": "Google DeepMind (YouTube)",
@@ -10361,92 +10433,6 @@
       "class": "rss",
       "topics": [
         "engineering"
-      ]
-    },
-    {
-      "id": "262cfa35f4308cc0",
-      "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
-      "title": "Preparing our next security sprint to harden OpenAI",
-      "summary": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI.",
-      "publishedAt": "2026-11-02T18:00:00.000Z",
-      "firstSeen": "2026-11-03T14:14:49.128Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "6fd6ad7938fa5bc5",
-      "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
-      "title": "Rewarding defenders with bigger bug bounties",
-      "summary": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers.",
-      "publishedAt": "2026-11-02T18:00:00.000Z",
-      "firstSeen": "2026-11-03T14:14:49.128Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "09a53d43cf4082a4",
-      "url": "https://www.youtube.com/watch?v=0Kw6_DTZPrY",
-      "title": "‘We may release models we can’t control’: Amodei, Altman … and Gemini Carbon",
-      "summary": "You know what, by AI standards, it might not have been the craziest week, but that doesn’t mean several headline-worthy things happened - from Altman and Anthropic implying they would release models they can’t control, with behavior they cannot verify, to Gemini 4 Carbon…",
-      "publishedAt": "2026-11-02T17:02:16.000Z",
-      "firstSeen": "2026-11-03T14:14:49.128Z",
-      "source": "yt-ai-explained",
-      "sourceName": "AI Explained (YouTube)",
-      "class": "atom",
-      "topics": [
-        "research",
-        "video"
-      ]
-    },
-    {
-      "id": "de4cf53f9db96311",
-      "url": "https://openai.com/index/scaling-git-at-openai",
-      "title": "Scaling Git at OpenAI",
-      "summary": "How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible.",
-      "publishedAt": "2026-11-02T15:30:00.000Z",
-      "firstSeen": "2026-11-03T00:57:55.528Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "19244c7aa2063fd3",
-      "url": "https://openai.com/index/grid-protectors-program",
-      "title": "Introducing the Grid Protectors Program",
-      "summary": "OpenAI’s Grid Protectors Program will work with utilities to help future compute campuses support grid reliability and protect consumer electricity costs.",
-      "publishedAt": "2026-11-02T15:00:00.000Z",
-      "firstSeen": "2026-11-02T15:52:51.057Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "9091e4453210d34c",
-      "url": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
-      "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
-      "summary": "What do LLMs think about vision models?",
-      "publishedAt": "2026-11-02T14:30:54.000Z",
-      "firstSeen": "2026-11-14T22:24:27.884Z",
-      "source": "import-ai",
-      "sourceName": "Import AI (Jack Clark)",
-      "class": "rss",
-      "topics": [
-        "research",
-        "policy"
       ]
     }
   ]
