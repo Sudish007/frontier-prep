@@ -1,6 +1,48 @@
 {
-  "generatedAt": "2026-12-18T12:45:17.996Z",
+  "generatedAt": "2026-12-18T21:59:03.422Z",
   "items": [
+    {
+      "id": "c41da58474885124",
+      "url": "https://www.youtube.com/watch?v=yKqgZnT3OSk",
+      "title": "Depth vs. Width & Transformer Bottlenecks | Stanford CS312 Lecture 9 with Tatsunori Hashimoto",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN Is it better to make a network deeper or wider? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori Hashimoto covers extending model capacity: depth vs. width,…",
+      "publishedAt": "2026-12-18T21:00:31.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "kind": "video",
+      "matched": [
+        "course"
+      ]
+    },
+    {
+      "id": "c4b6e15bf100cd00",
+      "url": "https://www.youtube.com/shorts/pXvBK1mFphA",
+      "title": "The vector search filtering trap",
+      "summary": "Interview question: your hybrid search returned 3 products when you asked for 10. Post-filter or pre-filter? It depends on how much of the catalog matches. Full video: https://www.hellointerview.com/youtube/to/learn/system-design/deep-dives/vector-databases #shorts",
+      "publishedAt": "2026-12-18T17:03:22.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "yt-hello-interview",
+      "sourceName": "Hello Interview (YouTube)",
+      "kind": "video",
+      "matched": [
+        "interview"
+      ]
+    },
+    {
+      "id": "d7e1ba763c15f50e",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "kind": "tutorial",
+      "matched": [
+        "tutorial"
+      ]
+    },
     {
       "id": "5b82c4a6d130f5eb",
       "url": "https://arxiv.org/abs/2612.29450",
@@ -1304,20 +1346,6 @@
       ]
     },
     {
-      "id": "8d1d48ee03e46f29",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs",
-      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
-      "summary": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and connects to Nova 2.5 Sonic through Amazon Bedrock to deliver…",
-      "publishedAt": "2026-12-10T21:29:28.000Z",
-      "firstSeen": "2026-12-10T22:43:38.666Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "kind": "tutorial",
-      "matched": [
-        "tutorial"
-      ]
-    },
-    {
       "id": "c824e813130e031d",
       "url": "https://www.youtube.com/watch?v=4nqAwz7TXtE",
       "title": "Modern AI Engineering: Prompting, RAG & Agents | Stanford CS230 Lecture 8 with Kian Katanforoosh",
@@ -1753,20 +1781,6 @@
       ]
     },
     {
-      "id": "d9ab4ea64b6041de",
-      "url": "https://www.youtube.com/watch?v=svGRZtwuUs4",
-      "title": "AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang",
-      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z What can go wrong when AI agents get access to your tools and data? In this Stanford CS329Z: Engineering AI Agents lecture, Stanford professor Diyi Yang covers the privacy risks of tool access, prompt…",
-      "publishedAt": "2026-12-01T16:00:33.000Z",
-      "firstSeen": "2026-12-02T02:28:40.604Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "kind": "video",
-      "matched": [
-        "course"
-      ]
-    },
-    {
       "id": "355d53d8dd9f9e60",
       "url": "https://www.youtube.com/shorts/1GPB_Hl_Isw",
       "title": "System Design Interviews: Stop Doing Estimation Math Up Front",
@@ -1947,20 +1961,6 @@
       "kind": "paper",
       "matched": [
         "paper"
-      ]
-    },
-    {
-      "id": "2216c041a7b33d16",
-      "url": "https://www.youtube.com/watch?v=zColCgWc3NY",
-      "title": "Embeddings Explained for ML Engineering Interviews",
-      "summary": "📘 Full breakdown: https://www.hellointerview.com/youtube/to/learn/ml-system-design/core-concepts/embeddings How do embeddings learn what belongs together? We build an upsell recommender from simple product representations to matrix factorization, two-tower models, contrastive…",
-      "publishedAt": "2026-11-03T17:05:07.000Z",
-      "firstSeen": "2026-11-04T19:45:12.825Z",
-      "source": "yt-hello-interview",
-      "sourceName": "Hello Interview (YouTube)",
-      "kind": "video",
-      "matched": [
-        "tutorial"
       ]
     }
   ]

@@ -1,6 +1,417 @@
 {
-  "generatedAt": "2026-12-18T12:45:17.996Z",
+  "generatedAt": "2026-12-18T21:59:03.422Z",
   "items": [
+    {
+      "id": "87379ad534d1d890",
+      "url": "https://www.anthropic.com/research/progress-on-flashprove",
+      "title": "Progress on FlashProve: New features and improved efficiency",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "anthropic-research",
+      "sourceName": "Anthropic research",
+      "class": "html-links",
+      "topics": [
+        "anthropic",
+        "research"
+      ]
+    },
+    {
+      "id": "ecce018825ae1f83",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.74.1",
+      "title": "v3.74.1",
+      "summary": "3.74.1 (2026-12-18) Performance Improvements avoid copying growing text while draining Responses streams ( #4495 ) ( 0512170 ) avoid copying unused initial WebSocket metadata ( #4501 ) ( a142b53 ) avoid importing NumPy for the first embedding ( #4484 ) ( 6928eb8 ) consider the…",
+      "publishedAt": "2026-12-18T21:48:54.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "rel-openai-py",
+      "sourceName": "openai-python releases",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "engineering"
+      ]
+    },
+    {
+      "id": "c41da58474885124",
+      "url": "https://www.youtube.com/watch?v=yKqgZnT3OSk",
+      "title": "Depth vs. Width & Transformer Bottlenecks | Stanford CS312 Lecture 9 with Tatsunori Hashimoto",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN Is it better to make a network deeper or wider? In this Stanford CS312: Deep Learning Alchemy lecture, Assistant Professor Tatsunori Hashimoto covers extending model capacity: depth vs. width,…",
+      "publishedAt": "2026-12-18T21:00:31.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "class": "atom",
+      "topics": [
+        "fundamentals",
+        "video"
+      ]
+    },
+    {
+      "id": "673d1ec28202082a",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "title": "v2.1.353",
+      "summary": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added…",
+      "publishedAt": "2026-12-18T20:34:55.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "rel-claude-code",
+      "sourceName": "claude-code releases",
+      "class": "atom",
+      "topics": [
+        "anthropic",
+        "engineering"
+      ]
+    },
+    {
+      "id": "a625c6d3164b73bf",
+      "url": "https://www.youtube.com/shorts/dsZYoxcd_zQ",
+      "title": "Lay down your own greatest hits with ChatGPT Voice.",
+      "summary": "",
+      "publishedAt": "2026-12-18T19:52:10.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "c689b40ec2ef1814",
+      "url": "https://www.youtube.com/shorts/5QSvEFeWSXc",
+      "title": "Plan your next group trip with ChatGPT Sites",
+      "summary": "Operators are standing by! Included in ChatGPT Plus and Pro.",
+      "publishedAt": "2026-12-18T19:50:56.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "31f53144efefb1cc",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
+      "title": "Mathematical proof discovery with Gemini",
+      "summary": "Algorithms & Theory",
+      "publishedAt": "2026-12-18T19:40:00.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "google-research",
+      "sourceName": "Google Research blog",
+      "class": "rss",
+      "topics": [
+        "google",
+        "research"
+      ]
+    },
+    {
+      "id": "e8a3a402c6ac52f2",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
+      "publishedAt": "2026-12-18T19:10:24.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "55dc07f142762c51",
+      "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
+      "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
+      "summary": "What would you build if your product could live inside ChatGPT? We brought founders and developers together at OpenAI HQ in San Francisco for the Built for ChatGPT Hackathon. By the end of the day, teams had submitted 82 projects. Meet five of the builders and see what they…",
+      "publishedAt": "2026-12-18T19:00:27.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "f297deb1ca68aec8",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready…",
+      "publishedAt": "2026-12-18T18:44:55.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "e05c5016c96678a6",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
+      "title": "v2.23.0",
+      "summary": "Features api: add Claude Science to the product filter of the usage and cost reports api: add connector file upload and download counts to user analytics api: add each user's tagged request count to the analytics users report api: add images in MCP tool results Send…",
+      "publishedAt": "2026-12-18T18:43:12.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "rel-anthropic-sdk-py",
+      "sourceName": "anthropic-sdk-python releases",
+      "class": "atom",
+      "topics": [
+        "anthropic",
+        "engineering"
+      ]
+    },
+    {
+      "id": "f6b4b9b5d898667e",
+      "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+      "title": "Finding communities in a token graph speeds up long-context LLM inference",
+      "summary": "Grouping tokens by how they attend to one another lets a model read only the relevant parts of its memory without retraining, speeding up long-context generation by as much as 71%.",
+      "publishedAt": "2026-12-18T18:31:31.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "amazon-science",
+      "sourceName": "Amazon Science",
+      "class": "rss",
+      "topics": [
+        "amazon",
+        "research"
+      ]
+    },
+    {
+      "id": "892b550766625b01",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon…",
+      "publishedAt": "2026-12-18T18:17:12.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "c6611ab657630129",
+      "url": "https://www.youtube.com/shorts/-R7LTOhCTrg",
+      "title": "How GPT-6.3 Astra catches bugs across files",
+      "summary": "A seemingly harmless change in one file can break something in another. CodeRabbit co-founder and CEO Harjot Gill shares how GPT-6.3 Astra handled one of the hardest parts of AI code review, spotting connections across files that other models often miss.",
+      "publishedAt": "2026-12-18T18:00:34.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "b060433a3bc04a57",
+      "url": "https://latent.space/p/databricks-unity-ontology",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+      "publishedAt": "2026-12-18T17:59:00.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "a8267de170ff57db",
+      "url": "https://www.youtube.com/watch?v=3ZQbp3FMCyA",
+      "title": "ChatGPT for Marketing | Market beyond your means",
+      "summary": "This was going to be an email. With ChatGPT for Marketing, teams of any size can turn a single idea into an entire campaign. Our new Marketing plugin draws on your customer research and brand guidelines, while partner plugins connect the tools you already use to create ads,…",
+      "publishedAt": "2026-12-18T17:11:39.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "84eb93d9c72a40e8",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+      "title": "v0.28.0",
+      "summary": "0.28.0 (2026-12-18) Features add an optional typed A2A client for Python agents ( #6725 ) ( 80deee4 ) add optional speech synthesis limits to VoicePipeline ( #6730 ) ( 68164e6 ) identify model and guardrail failures in streamed runs ( #6727 ) ( 28d9e74 ) let integrations inspect…",
+      "publishedAt": "2026-12-18T17:09:32.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "rel-openai-agents",
+      "sourceName": "openai-agents-python releases",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "engineering"
+      ]
+    },
+    {
+      "id": "a6eef6c901184697",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.74.0",
+      "title": "v3.74.0",
+      "summary": "3.74.0 (2026-12-18) Features api: add Live speech eagerness, audio delegation and WebRTC video ( #4469 ) ( e5c61a9 ) api: support Responses tool updates and preserve replayed fields ( #4459 ) ( 1675455 ) examples: share embedding billing pauses across local workers ( #4467 ) (…",
+      "publishedAt": "2026-12-18T17:09:18.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "rel-openai-py",
+      "sourceName": "openai-python releases",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "engineering"
+      ]
+    },
+    {
+      "id": "c4b6e15bf100cd00",
+      "url": "https://www.youtube.com/shorts/pXvBK1mFphA",
+      "title": "The vector search filtering trap",
+      "summary": "Interview question: your hybrid search returned 3 products when you asked for 10. Post-filter or pre-filter? It depends on how much of the catalog matches. Full video: https://www.hellointerview.com/youtube/to/learn/system-design/deep-dives/vector-databases #shorts",
+      "publishedAt": "2026-12-18T17:03:22.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "yt-hello-interview",
+      "sourceName": "Hello Interview (YouTube)",
+      "class": "atom",
+      "topics": [
+        "interview",
+        "video"
+      ]
+    },
+    {
+      "id": "8f6c1dc47e7fdc26",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "summary": "Health & Bioscience",
+      "publishedAt": "2026-12-18T16:53:57.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "google-research",
+      "sourceName": "Google Research blog",
+      "class": "rss",
+      "topics": [
+        "google",
+        "research"
+      ]
+    },
+    {
+      "id": "63b9fcb70722dd1b",
+      "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw",
+      "title": "Meet Live Video in ChatGPT Voice",
+      "summary": "ChatGPT can now see, listen, and speak all at the same time. With live video in ChatGPT Voice, powered by GPT-Live-1.2, you can show ChatGPT what’s around you, ask questions, and tell it when to chime in. Start a voice conversation in the ChatGPT app on iOS or Android, then tap…",
+      "publishedAt": "2026-12-18T16:24:12.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "0db37e2109359ad9",
+      "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
+      "title": "GPT-Live 1.2 is here",
+      "summary": "The API now supports live video input, so you can build voice agents that see, listen, and speak at the same time. Also now powering voice in ChatGPT and Codex.",
+      "publishedAt": "2026-12-18T16:24:05.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "6bce76f2428a65a8",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "google-ai-blog",
+      "sourceName": "Google: The Keyword, AI",
+      "class": "rss",
+      "topics": [
+        "google"
+      ]
+    },
+    {
+      "id": "8fff96b7d4825e00",
+      "url": "https://latent.space/p/atlassian",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+      "publishedAt": "2026-12-18T15:00:00.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "7888e8526e565ff0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
+      "title": "v0.36.0rc1",
+      "summary": "[CI/Build] Backport CUDA release runtime locks and torch backend sele…",
+      "publishedAt": "2026-12-18T13:18:22.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "rel-vllm",
+      "sourceName": "vLLM releases",
+      "class": "atom",
+      "topics": [
+        "engineering",
+        "inference"
+      ]
+    },
+    {
+      "id": "7937d54a3be5daec",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
+    {
+      "id": "3aeade938fbaf241",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
+    {
+      "id": "d7e1ba763c15f50e",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
     {
       "id": "e73420fba4ba7636",
       "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
@@ -86,6 +497,34 @@
       "topics": [
         "openai",
         "video"
+      ]
+    },
+    {
+      "id": "2bce7c1a02278a90",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "summary": "",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "hf-blog",
+      "sourceName": "Hugging Face blog",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "73dd2a7b8870ab58",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "title": "Market beyond your means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
       ]
     },
     {
@@ -1383,21 +1822,6 @@
       ]
     },
     {
-      "id": "99192f69f89598e9",
-      "url": "https://www.youtube.com/watch?v=UOM938uBhm0",
-      "title": "How MIXI uses Codex to test games and help employees build software",
-      "summary": "MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software. See how a business team member with no programming experience prototyped software for MIXI’s conversational robot, Romi, in a day. Read the full story:…",
-      "publishedAt": "2026-12-17T04:55:00.000Z",
-      "firstSeen": "2026-12-17T05:52:11.889Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
       "id": "46c9fbebe0840638",
       "url": "https://arxiv.org/abs/2612.27891",
       "title": "Learning symbolic Koopman representations to discover governing equations from sparse observations",
@@ -1539,21 +1963,6 @@
       "class": "atom",
       "topics": [
         "engineering"
-      ]
-    },
-    {
-      "id": "1821af631c9c96c7",
-      "url": "https://www.youtube.com/shorts/7XmtxeF4mck",
-      "title": "Messi asks ChatGPT to plan a family vacation",
-      "summary": "Messi is planning a family vacation and ChatGPT helped pull together a jam packed itinerary. He made one change: a day with absolutely nothing planned. Try it yourself: “Help us plan a trip with something fun for everyone.”",
-      "publishedAt": "2026-12-16T23:39:22.000Z",
-      "firstSeen": "2026-12-17T05:52:11.889Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
       ]
     },
     {
@@ -1821,36 +2230,6 @@
       ]
     },
     {
-      "id": "bc709024b65fe468",
-      "url": "https://www.youtube.com/shorts/qGPcbMvx6ew",
-      "title": "How Brex is testing OpenAI Daybreak for security reviews",
-      "summary": "Eileen Filmus, Head of Trust at Brex, explains how her team tested OpenAI Daybreak to flag findings for review. Brex’s engineers still decide what needs a fix, with more time for complex investigations. https://openai.com/business/customer-stories/brex-daybreak-security-reviews/",
-      "publishedAt": "2026-12-16T16:38:28.000Z",
-      "firstSeen": "2026-12-16T21:03:54.090Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
-      "id": "e199167a3a327ee2",
-      "url": "https://www.youtube.com/watch?v=QVjQIHkpx1I",
-      "title": "How Brex is testing OpenAI Daybreak to speed up security reviews",
-      "summary": "Eileen Filmus, Head of Trust at Brex, explains how her team tested OpenAI Daybreak in application security. With fewer false alarms to review, experienced engineers could spend more time on complex investigations. They still decide which findings need a fix. Explore how Brex is…",
-      "publishedAt": "2026-12-16T16:37:59.000Z",
-      "firstSeen": "2026-12-16T21:03:54.090Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
       "id": "23695ecd0b830734",
       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -1949,51 +2328,6 @@
       "class": "atom",
       "topics": [
         "google",
-        "video"
-      ]
-    },
-    {
-      "id": "12a79c0f586a9719",
-      "url": "https://www.youtube.com/watch?v=dh-zHx-YEYU",
-      "title": "Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim",
-      "summary": "Deutsche Telekom is using OpenAI models to help people communicate across languages through everyday phone calls. Julia Blankenheim, Product Director at Deutsche Telekom, explains how her team puts human needs at the heart of product development, making AI feel like a natural…",
-      "publishedAt": "2026-12-16T09:30:28.000Z",
-      "firstSeen": "2026-12-16T21:03:54.090Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
-      "id": "d2ac47ee1a04d986",
-      "url": "https://www.youtube.com/watch?v=8wvDmeVVdVY",
-      "title": "Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek",
-      "summary": "Deutsche Telekom is working with OpenAI to make conversations across languages feel as natural as any other phone call. Jakub Hermanek, Product Manager for Deutsche Telekom’s Magenta AI Assistant, explains the technical challenges behind real-time translation, from understanding…",
-      "publishedAt": "2026-12-16T09:30:27.000Z",
-      "firstSeen": "2026-12-16T21:03:54.090Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
-      "id": "4396d82614ee18b5",
-      "url": "https://www.youtube.com/watch?v=AcJdHN6pkE8",
-      "title": "How Deutsche Telekom is transforming telecommunications with OpenAI",
-      "summary": "What if speaking different languages was no longer a barrier to conversation? Discover how Deutsche Telekom uses OpenAI models and Codex to bring real-time translation directly into phone calls, helping people connect and be understood without the need for a separate app. Part…",
-      "publishedAt": "2026-12-16T09:30:25.000Z",
-      "firstSeen": "2026-12-16T21:03:54.090Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
         "video"
       ]
     },
@@ -3149,21 +3483,6 @@
       ]
     },
     {
-      "id": "fdf27bf9960b1109",
-      "url": "https://www.anthropic.com/research/early-progress-drug-development",
-      "title": "Early progress on accelerating drug development with Claude",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-13T04:26:14.760Z",
-      "source": "anthropic-research",
-      "sourceName": "Anthropic research",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "research"
-      ]
-    },
-    {
       "id": "bdce7456ca96523e",
       "url": "https://arxiv.org/abs/2612.20402",
       "title": "CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set",
@@ -3443,20 +3762,6 @@
       ]
     },
     {
-      "id": "4763bfe7d1fae129",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
-      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain…",
-      "publishedAt": "2026-12-11T16:12:47.000Z",
-      "firstSeen": "2026-12-12T09:34:28.313Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
       "id": "27d1cb96a513b7d6",
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and develo",
@@ -3690,20 +3995,6 @@
       ]
     },
     {
-      "id": "a3d134d1bc0435d8",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore",
-      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
-      "summary": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the…",
-      "publishedAt": "2026-12-10T22:29:27.000Z",
-      "firstSeen": "2026-12-10T22:43:38.666Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
       "id": "3f1000d169e2aa16",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "title": "v2.1.345",
@@ -3730,20 +4021,6 @@
       "class": "rss",
       "topics": [
         "engineering"
-      ]
-    },
-    {
-      "id": "8d1d48ee03e46f29",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs",
-      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
-      "summary": "Learn how to build a conversational voice agent on WebRTC with Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux Go service joins an Amazon IVS stage, receives browser audio over WebRTC, and connects to Nova 2.5 Sonic through Amazon Bedrock to deliver…",
-      "publishedAt": "2026-12-10T21:29:28.000Z",
-      "firstSeen": "2026-12-10T22:43:38.666Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -4516,21 +4793,6 @@
       ]
     },
     {
-      "id": "3b83c62d31d233a7",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
-      "title": "v2.1.340",
-      "summary": "What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own…",
-      "publishedAt": "2026-12-08T22:05:51.000Z",
-      "firstSeen": "2026-12-09T11:22:02.553Z",
-      "source": "rel-claude-code",
-      "sourceName": "claude-code releases",
-      "class": "atom",
-      "topics": [
-        "anthropic",
-        "engineering"
-      ]
-    },
-    {
       "id": "32a73805d6620782",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
       "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -4628,6 +4890,20 @@
       "class": "rss",
       "topics": [
         "engineering"
+      ]
+    },
+    {
+      "id": "ce0ffadaa6aeab05",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium",
+      "title": "Introducing Gemini Helium",
+      "summary": "",
+      "publishedAt": "2026-12-08T14:20:38.000Z",
+      "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "deepmind-blog",
+      "sourceName": "Google DeepMind blog",
+      "class": "rss",
+      "topics": [
+        "google"
       ]
     },
     {
@@ -4799,21 +5075,6 @@
       "class": "rss",
       "topics": [
         "research"
-      ]
-    },
-    {
-      "id": "8163210f65c5e656",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.66.0",
-      "title": "v3.66.0",
-      "summary": "3.66.0 (2026-12-07) Features api: add moderation options to image edits ( #4380 ) ( 22bb481 ) api: add subagent token usage ( #4373 ) ( 1dc6f02 ) api: support cyber access programs on agent sessions ( #4378 ) ( 05bd7a3 ) websockets: add opt-in SDK errors on connect ( #4386 ) (…",
-      "publishedAt": "2026-12-07T20:09:43.000Z",
-      "firstSeen": "2026-12-08T01:59:36.330Z",
-      "source": "rel-openai-py",
-      "sourceName": "openai-python releases",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "engineering"
       ]
     },
     {
@@ -6423,20 +6684,6 @@
       ]
     },
     {
-      "id": "0065d752cf562300",
-      "url": "https://latent.space/p/aisys",
-      "title": "The Case for AI Systems Engineering",
-      "summary": "A systems thinking approach to AI Engineering",
-      "publishedAt": "2026-12-06T21:52:58.000Z",
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
       "id": "c0a99f31e4d22055",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
       "title": "v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
@@ -6479,20 +6726,6 @@
       "topics": [
         "interview",
         "video"
-      ]
-    },
-    {
-      "id": "4889ad4e5a3e7b34",
-      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
-      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-      "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
-      "publishedAt": "2026-12-06T05:37:01.000Z",
-      "firstSeen": "2026-12-06T20:30:58.021Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "class": "rss",
-      "topics": [
-        "engineering"
       ]
     },
     {
@@ -6551,21 +6784,6 @@
       "topics": [
         "anthropic",
         "alignment"
-      ]
-    },
-    {
-      "id": "943b3fb4bcc26ac0",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.65.0",
-      "title": "v3.65.0",
-      "summary": "3.65.0 (2026-12-05) Features api: group Completions usage and costs by completion window ( #4376 ) ( 0a8da2d )",
-      "publishedAt": "2026-12-05T04:19:10.000Z",
-      "firstSeen": "2026-12-05T07:45:33.150Z",
-      "source": "rel-openai-py",
-      "sourceName": "openai-python releases",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "engineering"
       ]
     },
     {
@@ -6869,20 +7087,6 @@
       "title": "The latest AI news we announced in November 2026",
       "summary": "Here are Google’s latest AI updates from November 2026",
       "publishedAt": "2026-12-03T17:00:00.000Z",
-      "firstSeen": "2026-12-04T07:55:56.464Z",
-      "source": "google-ai-blog",
-      "sourceName": "Google: The Keyword, AI",
-      "class": "rss",
-      "topics": [
-        "google"
-      ]
-    },
-    {
-      "id": "62820b412c1173c9",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-      "publishedAt": "2026-12-03T14:00:00.000Z",
       "firstSeen": "2026-12-04T07:55:56.464Z",
       "source": "google-ai-blog",
       "sourceName": "Google: The Keyword, AI",
@@ -7275,21 +7479,6 @@
       "class": "rss",
       "topics": [
         "career"
-      ]
-    },
-    {
-      "id": "d9ab4ea64b6041de",
-      "url": "https://www.youtube.com/watch?v=svGRZtwuUs4",
-      "title": "AI Agent Safety: Prompt Injection & Guardrails | Stanford CS329Z Lecture 14 with Diyi Yang",
-      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z What can go wrong when AI agents get access to your tools and data? In this Stanford CS329Z: Engineering AI Agents lecture, Stanford professor Diyi Yang covers the privacy risks of tool access, prompt…",
-      "publishedAt": "2026-12-01T16:00:33.000Z",
-      "firstSeen": "2026-12-02T02:28:40.604Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "class": "atom",
-      "topics": [
-        "fundamentals",
-        "video"
       ]
     },
     {
@@ -7884,36 +8073,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "33a235a91126265f",
-      "url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2",
-      "title": "Agents SDK v1.0.0-alpha.2",
-      "summary": "Agents SDK v1.0.0-alpha.2 Highlights Resume conversations and pending approvals across workers with Responses or Codex. Recover supported native Codex command and edit approvals. Configure tool execution hooks and filter available function tools. Opt into Runner text redaction…",
-      "publishedAt": "2026-11-23T20:11:07.000Z",
-      "firstSeen": "2026-11-23T23:53:31.205Z",
-      "source": "rel-openai-agents",
-      "sourceName": "openai-agents-python releases",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "engineering"
-      ]
-    },
-    {
-      "id": "cca0357f31d4baaf",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.13.0",
-      "title": "v2.13.0",
-      "summary": "Features api: add an error code to Message Batches creation api: add External Storage to the Admin API beta api: add webhook events for external storage failure and recovery Bug Fixes client: build the right class for tool results with unknown values Chores api: mark Claude Opus…",
-      "publishedAt": "2026-11-23T18:34:26.000Z",
-      "firstSeen": "2026-11-23T23:53:31.205Z",
-      "source": "rel-anthropic-sdk-py",
-      "sourceName": "anthropic-sdk-python releases",
-      "class": "atom",
-      "topics": [
-        "anthropic",
-        "engineering"
       ]
     },
     {
@@ -9039,21 +9198,6 @@
       "summary": "[Release][Tests] Give the #67296 warmup-gate test runner num_speculat…",
       "publishedAt": "2026-11-14T10:15:55.000Z",
       "firstSeen": "2026-11-14T18:01:24.942Z",
-      "source": "rel-vllm",
-      "sourceName": "vLLM releases",
-      "class": "atom",
-      "topics": [
-        "engineering",
-        "inference"
-      ]
-    },
-    {
-      "id": "3ad739e51bb4bdbb",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc3",
-      "title": "v0.34.0rc3",
-      "summary": "[KVConnector] Allocate the extensible KV cache exportable for EXPORTS…",
-      "publishedAt": "2026-11-13T22:52:29.000Z",
-      "firstSeen": "2026-11-14T06:22:46.572Z",
       "source": "rel-vllm",
       "sourceName": "vLLM releases",
       "class": "atom",
@@ -10247,94 +10391,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "fc206cd324a141b1",
-      "url": "https://www.youtube.com/shorts/rizhPxLuIlM",
-      "title": "The transactional outbox pattern in system design interviews",
-      "summary": "#systemdesign #swe #sweinterview #shorts",
-      "publishedAt": "2026-11-03T17:15:48.000Z",
-      "firstSeen": "2026-11-04T19:45:12.825Z",
-      "source": "yt-hello-interview",
-      "sourceName": "Hello Interview (YouTube)",
-      "class": "atom",
-      "topics": [
-        "interview",
-        "video"
-      ]
-    },
-    {
-      "id": "7f05432d1620715c",
-      "url": "https://www.microsoft.com/en-us/research/podcast/learn-the-rules-the-hacker-mindset",
-      "title": "Learn the rules: The hacker mindset",
-      "summary": "Research Manager Mike Walker reflects on a career spanning hacker culture, cybersecurity, and AI, sharing lessons about trust, teamwork, leadership, and why solving difficult problems requires curiosity, judgment, agility—and an understanding of the rules. The post Learn the…",
-      "publishedAt": "2026-11-03T17:14:38.000Z",
-      "firstSeen": "2026-11-03T23:23:29.284Z",
-      "source": "msr-blog",
-      "sourceName": "Microsoft Research blog",
-      "class": "rss",
-      "topics": [
-        "microsoft",
-        "research"
-      ]
-    },
-    {
-      "id": "2216c041a7b33d16",
-      "url": "https://www.youtube.com/watch?v=zColCgWc3NY",
-      "title": "Embeddings Explained for ML Engineering Interviews",
-      "summary": "📘 Full breakdown: https://www.hellointerview.com/youtube/to/learn/ml-system-design/core-concepts/embeddings How do embeddings learn what belongs together? We build an upsell recommender from simple product representations to matrix factorization, two-tower models, contrastive…",
-      "publishedAt": "2026-11-03T17:05:07.000Z",
-      "firstSeen": "2026-11-04T19:45:12.825Z",
-      "source": "yt-hello-interview",
-      "sourceName": "Hello Interview (YouTube)",
-      "class": "atom",
-      "topics": [
-        "interview",
-        "video"
-      ]
-    },
-    {
-      "id": "adafdd4764cb9dbb",
-      "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity",
-      "title": "Agentic cheminformatics with Google Antigravity",
-      "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
-      "publishedAt": "2026-11-03T17:01:49.000Z",
-      "firstSeen": "2026-11-03T23:23:29.284Z",
-      "source": "deepmind-blog",
-      "sourceName": "Google DeepMind blog",
-      "class": "rss",
-      "topics": [
-        "google"
-      ]
-    },
-    {
-      "id": "bc4177032a04e266",
-      "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
-      "title": "Palette: teaching a small model to build decks in your design language",
-      "summary": "",
-      "publishedAt": "2026-11-03T16:35:36.000Z",
-      "firstSeen": "2026-11-03T23:23:29.284Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "d94c9f77ddafc83a",
-      "url": "https://www.anthropic.com/research/provable-inference",
-      "title": "Progress on provable inference for large language models",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-11-03T14:14:49.128Z",
-      "source": "anthropic-research",
-      "sourceName": "Anthropic research",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "research"
       ]
     }
   ]

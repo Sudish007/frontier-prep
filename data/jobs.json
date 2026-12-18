@@ -1,6 +1,102 @@
 {
-  "generatedAt": "2026-12-18T12:45:17.996Z",
+  "generatedAt": "2026-12-18T21:59:03.422Z",
   "items": [
+    {
+      "id": "ashby-openai-70042d81-4db6-4c5c-bdb2-76c133ee2917",
+      "company": "OpenAI",
+      "title": "Machine Learning Engineer, Growth",
+      "location": "San Francisco; Remote",
+      "url": "https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917",
+      "postedAt": "2026-12-18T21:14:23.644Z",
+      "india": false,
+      "remote": true,
+      "board": "openai",
+      "firstSeen": "2026-12-18T21:59:03.422Z"
+    },
+    {
+      "id": "ashby-openai-47664555-5e33-4232-803d-db45dc10e7d1",
+      "company": "OpenAI",
+      "title": "Applied AI Delivery Lead (Spanish-Speaking) - US Remote",
+      "location": "US - Remote; Remote",
+      "url": "https://jobs.ashbyhq.com/openai/47664555-5e33-4232-803d-db45dc10e7d1",
+      "postedAt": "2026-12-18T20:36:48.344Z",
+      "india": false,
+      "remote": true,
+      "board": "openai",
+      "firstSeen": "2026-12-18T21:59:03.422Z"
+    },
+    {
+      "id": "ashby-openai-7e83adcc-3816-4ba2-8a9a-80f954b408c1",
+      "company": "OpenAI",
+      "title": "Applied AI Delivery Lead (Spanish-Speaking) - NYC",
+      "location": "New York City; Remote",
+      "url": "https://jobs.ashbyhq.com/openai/7e83adcc-3816-4ba2-8a9a-80f954b408c1",
+      "postedAt": "2026-12-18T20:35:33.358Z",
+      "india": false,
+      "remote": true,
+      "board": "openai",
+      "firstSeen": "2026-12-18T21:59:03.422Z"
+    },
+    {
+      "id": "ashby-openai-a2e1c212-4512-4261-a653-73c22e38eea9",
+      "company": "OpenAI",
+      "title": "Applied AI Delivery Lead (Spanish-Speaking) - San Francisco",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/a2e1c212-4512-4261-a653-73c22e38eea9",
+      "postedAt": "2026-12-18T19:59:50.936Z",
+      "india": false,
+      "remote": false,
+      "board": "openai",
+      "firstSeen": "2026-12-18T21:59:03.422Z"
+    },
+    {
+      "id": "gh-anthropic-5515203008",
+      "company": "Anthropic",
+      "title": "Applied AI Architect, Cyber Partnerships",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515203008",
+      "postedAt": "2026-12-18T18:26:54.000Z",
+      "india": false,
+      "remote": false,
+      "board": "anthropic",
+      "firstSeen": "2026-12-18T21:59:03.422Z"
+    },
+    {
+      "id": "gh-anthropic-5446014008",
+      "company": "Anthropic",
+      "title": "Associate Applied AI, Rotational Program",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+      "postedAt": "2026-12-18T17:47:41.000Z",
+      "india": false,
+      "remote": false,
+      "board": "anthropic",
+      "firstSeen": "2026-12-18T21:59:03.422Z"
+    },
+    {
+      "id": "ashby-openai-9bd42fb4-5017-410e-bb3f-7b1e4636cdfb",
+      "company": "OpenAI",
+      "title": "Applied AI Engineer, Plugins",
+      "location": "London, UK",
+      "url": "https://jobs.ashbyhq.com/openai/9bd42fb4-5017-410e-bb3f-7b1e4636cdfb",
+      "postedAt": "2026-12-18T15:52:41.403Z",
+      "india": false,
+      "remote": false,
+      "board": "openai",
+      "firstSeen": "2026-12-18T21:59:03.422Z"
+    },
+    {
+      "id": "ashby-openai-c0e5a9ff-f9ed-4809-a2d4-212f77d4f016",
+      "company": "OpenAI",
+      "title": "Solutions Engineer, Ads Solutions",
+      "location": "Dublin, Ireland; Remote",
+      "url": "https://jobs.ashbyhq.com/openai/c0e5a9ff-f9ed-4809-a2d4-212f77d4f016",
+      "postedAt": "2026-12-18T13:56:42.710Z",
+      "india": false,
+      "remote": true,
+      "board": "openai",
+      "firstSeen": "2026-12-18T21:59:03.422Z"
+    },
     {
       "id": "ashby-openai-e9a498f6-957c-4a46-921f-da7353baeef1",
       "company": "OpenAI",
@@ -36,6 +132,18 @@
       "remote": false,
       "board": "amazon-ml-india",
       "firstSeen": "2026-12-18T12:45:17.996Z"
+    },
+    {
+      "id": "amzn-10633235",
+      "company": "Amazon",
+      "title": "Machine Learning Engineer II, Amazon Freight",
+      "location": "Gurugram, Haryana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10633235/machine-learning-engineer-ii-amazon-freight",
+      "postedAt": "2026-12-18T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-ml-india",
+      "firstSeen": "2026-12-18T21:59:03.422Z"
     },
     {
       "id": "ashby-openai-33b634f9-b92c-4cc8-a632-c33011ea9a37",
@@ -184,7 +292,7 @@
     {
       "id": "ashby-openai-795dbbc9-998d-4c9e-885a-5598553a186c",
       "company": "OpenAI",
-      "title": "Data Scientist, Forward Deployed Engineering",
+      "title": "Founding Data Scientist Lead, Forward Deployed Engineering",
       "location": "San Francisco; Remote",
       "url": "https://jobs.ashbyhq.com/openai/795dbbc9-998d-4c9e-885a-5598553a186c",
       "postedAt": "2026-12-15T23:15:39.588Z",
@@ -2294,18 +2402,6 @@
       "firstSeen": "2026-10-29T22:45:38.259Z"
     },
     {
-      "id": "ashby-openai-b82699a2-5819-4276-a402-fd88f56f9246",
-      "company": "OpenAI",
-      "title": "Lead Data Scientist, Cloud Distribution & Growth",
-      "location": "San Francisco; Seattle; Remote",
-      "url": "https://jobs.ashbyhq.com/openai/b82699a2-5819-4276-a402-fd88f56f9246",
-      "postedAt": "2026-10-28T19:59:03.385Z",
-      "india": false,
-      "remote": true,
-      "board": "openai",
-      "firstSeen": "2026-10-28T22:35:25.817Z"
-    },
-    {
       "id": "ashby-openai-bc80a3ae-1e69-4a8d-8366-77fcdd56ff61",
       "company": "OpenAI",
       "title": "Deployment Lead, Forward Deployed Engineering (FDE) - Platform",
@@ -2531,30 +2627,6 @@
       "india": false,
       "remote": false,
       "board": "openai",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "ashby-openai-a5dd77a2-9ab1-4165-98aa-c7bb0260985b",
-      "company": "OpenAI",
-      "title": "Software Engineer, CI/CD & ML Infrastructure",
-      "location": "San Francisco; Remote",
-      "url": "https://jobs.ashbyhq.com/openai/a5dd77a2-9ab1-4165-98aa-c7bb0260985b",
-      "postedAt": "2026-10-19T15:52:31.558Z",
-      "india": false,
-      "remote": true,
-      "board": "openai",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "gh-anthropic-5456581008",
-      "company": "Anthropic",
-      "title": "Head of Southern Europe & MEA, Applied AI",
-      "location": "Paris, France",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456581008",
-      "postedAt": "2026-10-19T15:48:55.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
       "firstSeen": "2026-10-22T11:09:02.285Z"
     }
   ]
