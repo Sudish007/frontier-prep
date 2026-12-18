@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-17T22:04:43.715Z",
+  "generatedAt": "2026-12-18T05:22:40.878Z",
   "items": [
+    {
+      "id": "ashby-openai-e9a498f6-957c-4a46-921f-da7353baeef1",
+      "company": "OpenAI",
+      "title": "Principal Applied AI Engineer, ChatSRE",
+      "location": "Mountain View; Remote",
+      "url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+      "postedAt": "2026-12-18T00:26:54.446Z",
+      "india": false,
+      "remote": true,
+      "board": "openai",
+      "firstSeen": "2026-12-18T05:22:40.878Z"
+    },
     {
       "id": "ashby-openai-33b634f9-b92c-4cc8-a632-c33011ea9a37",
       "company": "OpenAI",
@@ -1176,18 +1188,6 @@
       "remote": true,
       "board": "openai",
       "firstSeen": "2026-11-24T09:54:09.400Z"
-    },
-    {
-      "id": "ashby-openai-aa22d0b6-38e9-4853-aff6-bc891ccc9747",
-      "company": "OpenAI",
-      "title": "Cyber Partner Applied AI Architect",
-      "location": "Washington, DC; US - Remote; Remote",
-      "url": "https://jobs.ashbyhq.com/openai/aa22d0b6-38e9-4853-aff6-bc891ccc9747",
-      "postedAt": "2026-11-23T23:10:45.050Z",
-      "india": false,
-      "remote": true,
-      "board": "openai",
-      "firstSeen": "2026-11-23T23:53:31.205Z"
     },
     {
       "id": "gh-anthropic-5491480008",
@@ -2519,18 +2519,6 @@
       "india": false,
       "remote": false,
       "board": "anthropic",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "ashby-openai-502fcf97-75b2-4e54-9957-a29cee8eb1ca",
-      "company": "OpenAI",
-      "title": "Applied AI Engineer, Startups (Mandarin-speaking)",
-      "location": "Singapore; Remote",
-      "url": "https://jobs.ashbyhq.com/openai/502fcf97-75b2-4e54-9957-a29cee8eb1ca",
-      "postedAt": "2026-10-19T04:30:59.906Z",
-      "india": false,
-      "remote": true,
-      "board": "openai",
       "firstSeen": "2026-10-22T11:09:02.285Z"
     }
   ]
