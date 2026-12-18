@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:22:40.878Z",
+  "generatedAt": "2026-12-18T12:45:17.996Z",
   "items": [
     {
       "id": "ashby-openai-e9a498f6-957c-4a46-921f-da7353baeef1",
@@ -12,6 +12,30 @@
       "remote": true,
       "board": "openai",
       "firstSeen": "2026-12-18T05:22:40.878Z"
+    },
+    {
+      "id": "amzn-10632946",
+      "company": "Amazon",
+      "title": "Data Scientist II, Risk and Compliance Solutions (RCS)",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10632946/data-scientist-ii-risk-and-compliance-solutions-rcs",
+      "postedAt": "2026-12-18T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-ml-india",
+      "firstSeen": "2026-12-18T12:45:17.996Z"
+    },
+    {
+      "id": "amzn-10633020",
+      "company": "Amazon",
+      "title": "Associate, ML Data Operations, GO-AI Operations",
+      "location": "Mumbai, Maharashtra, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10633020/associate-ml-data-operations-go-ai-operations",
+      "postedAt": "2026-12-18T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-ml-india",
+      "firstSeen": "2026-12-18T12:45:17.996Z"
     },
     {
       "id": "ashby-openai-33b634f9-b92c-4cc8-a632-c33011ea9a37",
@@ -588,6 +612,18 @@
       "remote": false,
       "board": "anthropic",
       "firstSeen": "2026-12-10T22:43:38.666Z"
+    },
+    {
+      "id": "amzn-10624110",
+      "company": "Amazon",
+      "title": "Applied Scientist I, Amazon Supply Chain Services",
+      "location": "Gurugram, Haryana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10624110/applied-scientist-i-amazon-supply-chain-services",
+      "postedAt": "2026-12-10T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-ml-india",
+      "firstSeen": "2026-12-18T12:45:17.996Z"
     },
     {
       "id": "gh-anthropic-5505956008",
