@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-19T05:12:10.313Z",
+  "generatedAt": "2026-12-19T12:06:43.322Z",
   "items": [
+    {
+      "id": "6ec7d4fe59984e00",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+      "publishedAt": "2026-12-19T06:17:33.000Z",
+      "firstSeen": "2026-12-19T12:06:43.322Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
     {
       "id": "1e81f7a864f175c4",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
@@ -5116,20 +5130,6 @@
       "firstSeen": "2026-12-08T18:25:42.606Z",
       "source": "hf-blog",
       "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "4292ab1b15c57bc5",
-      "url": "https://latent.space/p/multiply",
-      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
-      "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
-      "publishedAt": "2026-12-07T22:44:03.000Z",
-      "firstSeen": "2026-12-08T01:59:36.330Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
       "class": "rss",
       "topics": [
         "engineering"
@@ -10387,34 +10387,6 @@
       "title": "OpenAI to acquire Pierre Computer Company, Inc.",
       "summary": "OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code.",
       "publishedAt": "2026-11-04T14:30:00.000Z",
-      "firstSeen": "2026-11-04T19:45:12.825Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "a4f4c423c5426033",
-      "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
-      "title": "A thousand fewer paths to root",
-      "summary": "OpenAI built an autonomous pipeline that found, validated, and generated patches for 948 local privilege-escalation vulnerabilities in the Linux kernel.",
-      "publishedAt": "2026-11-04T08:00:00.000Z",
-      "firstSeen": "2026-11-05T06:45:55.733Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "75679f5aa60bfcf8",
-      "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-      "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-      "summary": "Daybreak Red brings GPT-5.6 Cyber to approved customers in AWS GovCloud (US-East) through Amazon Bedrock for authorized cybersecurity work.",
-      "publishedAt": "2026-11-04T07:00:00.000Z",
       "firstSeen": "2026-11-04T19:45:12.825Z",
       "source": "openai-news",
       "sourceName": "OpenAI news",
