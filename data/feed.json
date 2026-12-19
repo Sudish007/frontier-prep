@@ -1,6 +1,49 @@
 {
-  "generatedAt": "2026-12-19T12:06:43.322Z",
+  "generatedAt": "2026-12-19T17:04:22.087Z",
   "items": [
+    {
+      "id": "4a66925a02536798",
+      "url": "https://www.youtube.com/shorts/EwzbLgHGjj8",
+      "title": "What would you build inside ChatGPT in one day?",
+      "summary": "82 projects. One day at OpenAI HQ. Developers built ChatGPT plugins that can compare the cost of owning two cars, figure out whether a desk fits in your apartment and even turn MRI scans into interactive 3D models of the brain. Meet the builders behind the Built for ChatGPT…",
+      "publishedAt": "2026-12-19T15:00:35.000Z",
+      "firstSeen": "2026-12-19T17:04:22.087Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "33e277dfbecce901",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "summary": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+      "publishedAt": "2026-12-19T14:24:43.000Z",
+      "firstSeen": "2026-12-19T17:04:22.087Z",
+      "source": "interconnects",
+      "sourceName": "Interconnects (Nathan Lambert)",
+      "class": "rss",
+      "topics": [
+        "research"
+      ]
+    },
+    {
+      "id": "71eab9522006970f",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
+      "title": "v2.4.0 - New OAuth client, Skills, extensions API, and middleware",
+      "summary": "🔐 New OAuth client, Skills, extensions API, and middleware mcp 2.4.0 introduces a batteries-included OAuth client ( mcp.client.oauth ), provisional Agent Skills support, public extension points for custom protocol methods and middleware, and Python 3.15 support while dropping…",
+      "publishedAt": "2026-12-19T12:58:27.000Z",
+      "firstSeen": "2026-12-19T05:12:10.313Z",
+      "source": "rel-mcp-py",
+      "sourceName": "MCP python-sdk releases",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
     {
       "id": "6ec7d4fe59984e00",
       "url": "https://latent.space/p/ainews-gpt-live-1-2",
@@ -57,20 +100,6 @@
       "topics": [
         "openai",
         "video"
-      ]
-    },
-    {
-      "id": "71eab9522006970f",
-      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
-      "title": "v2.4.0",
-      "summary": "Version 2.4.0 adds four major features: A new OAuth client. Pass auth= to Client , and the SDK gets, stores and refreshes access tokens for you. It works in CLIs, background services and web applications with many users. Skills. A server can publish Agent Skills alongside its…",
-      "publishedAt": "2026-12-18T23:33:21.000Z",
-      "firstSeen": "2026-12-19T05:12:10.313Z",
-      "source": "rel-mcp-py",
-      "sourceName": "MCP python-sdk releases",
-      "class": "atom",
-      "topics": [
-        "engineering"
       ]
     },
     {
@@ -1027,21 +1056,6 @@
       "class": "atom",
       "topics": [
         "google",
-        "video"
-      ]
-    },
-    {
-      "id": "80626ec2ed07e34d",
-      "url": "https://www.youtube.com/watch?v=OdtnEOckO10",
-      "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
-      "summary": "CodeRabbit replayed thousands of pull requests from open-source projects to see how well GPT-6.3 Astra could catch bugs that span multiple files. In early testing, Astra generated roughly 20% more code review comments than the previous generation of Astra and Sol, with fewer…",
-      "publishedAt": "2026-12-17T18:00:11.000Z",
-      "firstSeen": "2026-12-17T22:04:43.715Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
         "video"
       ]
     },
@@ -10365,34 +10379,6 @@
       "class": "rss",
       "topics": [
         "engineering"
-      ]
-    },
-    {
-      "id": "c85e9d7dd64e1f57",
-      "url": "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
-      "title": "How big is the open model economy today?",
-      "summary": "Our first open model economy research note for paid subscribers.",
-      "publishedAt": "2026-11-04T16:35:44.000Z",
-      "firstSeen": "2026-11-04T19:45:12.825Z",
-      "source": "interconnects",
-      "sourceName": "Interconnects (Nathan Lambert)",
-      "class": "rss",
-      "topics": [
-        "research"
-      ]
-    },
-    {
-      "id": "3a06f84c0f51a102",
-      "url": "https://openai.com/index/openai-to-acquire-pierre",
-      "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-      "summary": "OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code.",
-      "publishedAt": "2026-11-04T14:30:00.000Z",
-      "firstSeen": "2026-11-04T19:45:12.825Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
       ]
     }
   ]
