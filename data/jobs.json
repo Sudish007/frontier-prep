@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:04:22.087Z",
+  "generatedAt": "2026-12-19T21:17:35.953Z",
   "items": [
     {
       "id": "ashby-openai-70042d81-4db6-4c5c-bdb2-76c133ee2917",
@@ -2591,18 +2591,6 @@
       "india": false,
       "remote": true,
       "board": "openai",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "gh-anthropic-5458794008",
-      "company": "Anthropic",
-      "title": "Staff+ Software Engineer, Platform Safety",
-      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5458794008",
-      "postedAt": "2026-10-20T18:30:27.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
       "firstSeen": "2026-10-22T11:09:02.285Z"
     }
   ]

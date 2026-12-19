@@ -1,6 +1,51 @@
 {
-  "generatedAt": "2026-12-19T17:04:22.087Z",
+  "generatedAt": "2026-12-19T21:17:35.953Z",
   "items": [
+    {
+      "id": "7c628780db7764d2",
+      "url": "https://www.youtube.com/watch?v=ge6OXZL09Ck",
+      "title": "Stanford CS547 HCI Seminar | Autumn 2026 | The Psychology of Engagement-Maximizing Technologies",
+      "summary": "For more information about Stanford’s graduate programs, visit: https://online.stanford.edu/graduate-education November 6, 2026 This lecture covers: • What drives engagement with social media, including how out-group animosity and other negative, high-arousal content boost it •…",
+      "publishedAt": "2026-12-19T21:00:36.000Z",
+      "firstSeen": "2026-12-19T21:17:35.953Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "class": "atom",
+      "topics": [
+        "fundamentals",
+        "video"
+      ]
+    },
+    {
+      "id": "356a939313df1403",
+      "url": "https://www.youtube.com/watch?v=EtQ5aZvzEew",
+      "title": "Depth vs. Width, Looped Transformers & MoE Routing | Stanford CS312 Quiz 5 Review with Suhas Kotha",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN About the speakers: Suhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when…",
+      "publishedAt": "2026-12-19T18:00:08.000Z",
+      "firstSeen": "2026-12-19T21:17:35.953Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "class": "atom",
+      "topics": [
+        "fundamentals",
+        "video"
+      ]
+    },
+    {
+      "id": "423b64b12c4e2e22",
+      "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+      "title": "GPT-6.3 Astra for Developers",
+      "summary": "Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API. See Astra’s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects…",
+      "publishedAt": "2026-12-19T17:04:35.000Z",
+      "firstSeen": "2026-12-19T21:17:35.953Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
     {
       "id": "4a66925a02536798",
       "url": "https://www.youtube.com/shorts/EwzbLgHGjj8",
@@ -756,21 +801,6 @@
       "class": "rss",
       "topics": [
         "amazon"
-      ]
-    },
-    {
-      "id": "21ad56452f5f5726",
-      "url": "https://www.youtube.com/watch?v=ATvEGA9jpeM",
-      "title": "Calling your dot from Apple CarPlay",
-      "summary": "On his drive home, Romain calls his dot, Croissant, through Apple CarPlay to get ready for a talk. Who’s in the audience, and what would they want to hear? Before they hang up, Croissant spots a demo and two developer docs that still use an older model. Romain asks it to update…",
-      "publishedAt": "2026-12-17T20:13:07.000Z",
-      "firstSeen": "2026-12-17T22:04:43.715Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
       ]
     },
     {
@@ -10350,35 +10380,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "d8fa341b96c36837",
-      "url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas",
-      "title": "Agile Deliberation: How AI helps humans define the gray areas",
-      "summary": "Data Mining & Modeling",
-      "publishedAt": "2026-11-04T18:07:05.000Z",
-      "firstSeen": "2026-11-04T19:45:12.825Z",
-      "source": "google-research",
-      "sourceName": "Google Research blog",
-      "class": "rss",
-      "topics": [
-        "google",
-        "research"
-      ]
-    },
-    {
-      "id": "5afc49da7bd40515",
-      "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-      "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
-      "summary": "",
-      "publishedAt": "2026-11-04T17:50:10.000Z",
-      "firstSeen": "2026-11-04T19:45:12.825Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
       ]
     }
   ]
