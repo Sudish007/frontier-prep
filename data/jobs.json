@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:59:03.422Z",
+  "generatedAt": "2026-12-19T05:12:10.313Z",
   "items": [
     {
       "id": "ashby-openai-70042d81-4db6-4c5c-bdb2-76c133ee2917",
@@ -2614,18 +2614,6 @@
       "postedAt": "2026-10-20T07:19:41.364Z",
       "india": false,
       "remote": true,
-      "board": "openai",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "ashby-openai-34c2ed3f-840f-4a68-9a00-0a0606660abf",
-      "company": "OpenAI",
-      "title": "Agent Post-Training, Computer Use Research",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/openai/34c2ed3f-840f-4a68-9a00-0a0606660abf",
-      "postedAt": "2026-10-19T23:03:01.965Z",
-      "india": false,
-      "remote": false,
       "board": "openai",
       "firstSeen": "2026-10-22T11:09:02.285Z"
     }

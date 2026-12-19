@@ -1,6 +1,79 @@
 {
-  "generatedAt": "2026-12-18T21:59:03.422Z",
+  "generatedAt": "2026-12-19T05:12:10.313Z",
   "items": [
+    {
+      "id": "1e81f7a864f175c4",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "title": "Expanding our safeguards on AI research",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-19T05:12:10.313Z",
+      "source": "anthropic-news",
+      "sourceName": "Anthropic news",
+      "class": "html-links",
+      "topics": [
+        "anthropic"
+      ]
+    },
+    {
+      "id": "d94c9f77ddafc83a",
+      "url": "https://www.anthropic.com/research/provable-inference",
+      "title": "Progress on provable inference for large language models",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-19T05:12:10.313Z",
+      "source": "anthropic-research",
+      "sourceName": "Anthropic research",
+      "class": "html-links",
+      "topics": [
+        "anthropic",
+        "research"
+      ]
+    },
+    {
+      "id": "8d2fc86b720f6a75",
+      "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+      "title": "What’s new with GPT-6.3 Astra?",
+      "summary": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video. GPT‑6.3 Astra is also better at designing interactive websites and coding advanced…",
+      "publishedAt": "2026-12-18T23:37:19.000Z",
+      "firstSeen": "2026-12-19T05:12:10.313Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "71eab9522006970f",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
+      "title": "v2.4.0",
+      "summary": "Version 2.4.0 adds four major features: A new OAuth client. Pass auth= to Client , and the SDK gets, stores and refreshes access tokens for you. It works in CLIs, background services and web applications with many users. Skills. A server can publish Agent Skills alongside its…",
+      "publishedAt": "2026-12-18T23:33:21.000Z",
+      "firstSeen": "2026-12-19T05:12:10.313Z",
+      "source": "rel-mcp-py",
+      "sourceName": "MCP python-sdk releases",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "d78bbcf7d262fa9b",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "summary": "Machine Intelligence",
+      "publishedAt": "2026-12-18T22:05:00.000Z",
+      "firstSeen": "2026-12-19T05:12:10.313Z",
+      "source": "google-research",
+      "sourceName": "Google Research blog",
+      "class": "rss",
+      "topics": [
+        "google",
+        "research"
+      ]
+    },
     {
       "id": "87379ad534d1d890",
       "url": "https://www.anthropic.com/research/progress-on-flashprove",
@@ -520,6 +593,48 @@
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "firstSeen": "2026-12-18T21:59:03.422Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
+    {
+      "id": "82e2ef08ecd121b5",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeen": "2026-12-19T05:12:10.313Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
+    {
+      "id": "d0c14dbf5a76a849",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeen": "2026-12-19T05:12:10.313Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
+    {
+      "id": "d89c0cd582d77935",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeen": "2026-12-19T05:12:10.313Z",
       "source": "openai-news",
       "sourceName": "OpenAI news",
       "class": "rss",
@@ -1700,21 +1815,6 @@
       "topics": [
         "papers",
         "engineering"
-      ]
-    },
-    {
-      "id": "78062b7fa413efa1",
-      "url": "https://www.youtube.com/watch?v=orzfno7-BBo",
-      "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
-      "summary": "Meet co-founder Marisa Poster and the team at PerfectTed, who are using ChatGPT to bring bigger ideas to life—from custom 3D-printed designs to nationwide campaigns. Discover how the growing matcha brand is helping people across the business build new skills, solve problems and…",
-      "publishedAt": "2026-12-17T09:09:39.000Z",
-      "firstSeen": "2026-12-17T13:04:13.377Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
       ]
     },
     {
@@ -3636,34 +3736,6 @@
       "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
       "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for…",
       "publishedAt": "2026-12-11T23:52:35.000Z",
-      "firstSeen": "2026-12-12T09:34:28.313Z",
-      "source": "simon-willison",
-      "sourceName": "Simon Willison's weblog",
-      "class": "atom",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "65d9fa73708de2a0",
-      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
-      "title": "GPT-6.3 Astra",
-      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per…",
-      "publishedAt": "2026-12-11T22:30:41.000Z",
-      "firstSeen": "2026-12-12T09:34:28.313Z",
-      "source": "simon-willison",
-      "sourceName": "Simon Willison's weblog",
-      "class": "atom",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "a23d0fd29f3078f1",
-      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
-      "title": "datasette-graphql 3.2a0",
-      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
-      "publishedAt": "2026-12-11T21:16:05.000Z",
       "firstSeen": "2026-12-12T09:34:28.313Z",
       "source": "simon-willison",
       "sourceName": "Simon Willison's weblog",
@@ -5930,20 +6002,6 @@
       "topics": [
         "anthropic",
         "alignment"
-      ]
-    },
-    {
-      "id": "7a238471d7092596",
-      "url": "https://www.anthropic.com/news/2026-usage-policy-update",
-      "title": "2026 Usage Policy update",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-news",
-      "sourceName": "Anthropic news",
-      "class": "html-links",
-      "topics": [
-        "anthropic"
       ]
     },
     {
@@ -10358,34 +10416,6 @@
       "summary": "Daybreak Red brings GPT-5.6 Cyber to approved customers in AWS GovCloud (US-East) through Amazon Bedrock for authorized cybersecurity work.",
       "publishedAt": "2026-11-04T07:00:00.000Z",
       "firstSeen": "2026-11-04T19:45:12.825Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "0a437d67f2effbc5",
-      "url": "https://openai.com/index/introducing-images-2-6",
-      "title": "Introducing Images 2.6",
-      "summary": "Images 2.6 brings faster image generation, GIF creation, more precise editing, and new API controls across ChatGPT, Codex, and the API.",
-      "publishedAt": "2026-11-04T00:00:00.000Z",
-      "firstSeen": "2026-11-05T06:45:55.733Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "bf25be8f87794d7d",
-      "url": "https://openai.com/index/devrev-enterprise-self-service",
-      "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-      "summary": "DevRev uses GPT-6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service.",
-      "publishedAt": "2026-11-04T00:00:00.000Z",
-      "firstSeen": "2026-11-05T06:45:55.733Z",
       "source": "openai-news",
       "sourceName": "OpenAI news",
       "class": "rss",
