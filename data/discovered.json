@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-20T17:23:09.168Z",
+  "generatedAt": "2026-12-20T21:36:41.806Z",
   "items": [
+    {
+      "id": "ca929f3e50ffa542",
+      "url": "https://www.youtube.com/watch?v=cCh44Igvlro",
+      "title": "Regularization & Fine-Tuning with Limited Data | Stanford CS312 Lecture 10 with Suhas Kotha",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN What should you do when compute keeps growing but your data does not? In this Stanford CS312: Deep Learning Alchemy lecture, PhD student Suhas Kotha covers generalization when pre-training is…",
+      "publishedAt": "2026-12-20T18:00:35.000Z",
+      "firstSeen": "2026-12-20T21:36:41.806Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "kind": "video",
+      "matched": [
+        "course"
+      ]
+    },
     {
       "id": "7c628780db7764d2",
       "url": "https://www.youtube.com/watch?v=ge6OXZL09Ck",
@@ -1777,21 +1791,6 @@
       "kind": "video",
       "matched": [
         "course"
-      ]
-    },
-    {
-      "id": "c7880be2a28d7592",
-      "url": "https://www.youtube.com/watch?v=QBcx9Zemeek",
-      "title": "Self-Improving AI Agents Explained | Stanford Online Q&A with Aakanksha Chowdhery",
-      "summary": "Explore Stanford Online's Agentic AI course: https://stanford.io/4zZCtmG What turns an AI agent from a tool that repeats its mistakes into one that improves itself? In this Stanford Online Q&A, Aakanksha Chowdhery, Adjunct Professor of Computer Science at Stanford and an…",
-      "publishedAt": "2026-12-04T15:00:34.000Z",
-      "firstSeen": "2026-12-04T20:50:49.418Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "kind": "video",
-      "matched": [
-        "course",
-        "tutorial"
       ]
     },
     {

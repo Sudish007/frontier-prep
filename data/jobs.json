@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:23:09.168Z",
+  "generatedAt": "2026-12-20T21:36:41.806Z",
   "items": [
     {
       "id": "ashby-openai-70042d81-4db6-4c5c-bdb2-76c133ee2917",
@@ -2520,54 +2520,6 @@
       "remote": false,
       "board": "amazon-genai-india",
       "firstSeen": "2026-10-22T21:36:11.880Z"
-    },
-    {
-      "id": "ashby-openai-5ef10e09-2b3f-41de-b77c-829787302101",
-      "company": "OpenAI",
-      "title": "Research Scientist / Research Engineer, Safety + Alignment, Search",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/openai/5ef10e09-2b3f-41de-b77c-829787302101",
-      "postedAt": "2026-10-21T21:05:30.865Z",
-      "india": false,
-      "remote": false,
-      "board": "openai",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "ashby-openai-1441816f-6429-426e-8f6d-8e5930a818f9",
-      "company": "OpenAI",
-      "title": "Research Scientist / Research Engineer - Web Understanding and Structured Retrieval, Search",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/openai/1441816f-6429-426e-8f6d-8e5930a818f9",
-      "postedAt": "2026-10-21T21:04:47.291Z",
-      "india": false,
-      "remote": false,
-      "board": "openai",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "gh-anthropic-5460216008",
-      "company": "Anthropic",
-      "title": "Technical Program Manager, Agent Safety & Security ",
-      "location": "San Francisco, CA | New York City, NY",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460216008",
-      "postedAt": "2026-10-21T20:14:58.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
-    },
-    {
-      "id": "ashby-openai-8ac9a248-4069-45cc-a00e-82f22f1e7ed2",
-      "company": "OpenAI",
-      "title": "Manager, Cyber - Applied AI Architect ",
-      "location": "San Francisco; Mountain View",
-      "url": "https://jobs.ashbyhq.com/openai/8ac9a248-4069-45cc-a00e-82f22f1e7ed2",
-      "postedAt": "2026-10-21T19:56:34.883Z",
-      "india": false,
-      "remote": false,
-      "board": "openai",
-      "firstSeen": "2026-10-22T11:09:02.285Z"
     }
   ]
 }

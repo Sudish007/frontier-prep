@@ -1,6 +1,36 @@
 {
-  "generatedAt": "2026-12-20T17:23:09.168Z",
+  "generatedAt": "2026-12-20T21:36:41.806Z",
   "items": [
+    {
+      "id": "11c191c78914c288",
+      "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
+      "title": "Introducing Skydive",
+      "summary": "Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you’re still talking, and you can change direction at any point. Watch Cova and Jason use Skydive to caption sign language, play games, and edit the video you’re watching.…",
+      "publishedAt": "2026-12-20T19:55:19.000Z",
+      "firstSeen": "2026-12-20T21:36:41.806Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "ca929f3e50ffa542",
+      "url": "https://www.youtube.com/watch?v=cCh44Igvlro",
+      "title": "Regularization & Fine-Tuning with Limited Data | Stanford CS312 Lecture 10 with Suhas Kotha",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN What should you do when compute keeps growing but your data does not? In this Stanford CS312: Deep Learning Alchemy lecture, PhD student Suhas Kotha covers generalization when pre-training is…",
+      "publishedAt": "2026-12-20T18:00:35.000Z",
+      "firstSeen": "2026-12-20T21:36:41.806Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "class": "atom",
+      "topics": [
+        "fundamentals",
+        "video"
+      ]
+    },
     {
       "id": "14329e9984c2ebe0",
       "url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
@@ -779,21 +809,6 @@
       "url": "https://www.youtube.com/watch?v=ag_WUtb08j8",
       "title": "Make a thought a thing | with ChatGPT",
       "summary": "Got a vision? ChatGPT can bring your idea to life in real time then browse sites to help you get it in front of the people who can help make it real.",
-      "publishedAt": "2026-12-17T22:32:30.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
-      "id": "dfffe87fe1f58775",
-      "url": "https://www.youtube.com/watch?v=vLfgtS5Kr7U",
-      "title": "Closing Day | Make a Day Do Anything with ChatGPT",
-      "summary": "When the corner store where they work goes up for sale, Trey and his co-workers have a wild idea: what if they buy it themselves? With ChatGPT, you can take on things you've never done before and use your dot to break down new concepts, handle the paperwork, and guide your next…",
       "publishedAt": "2026-12-17T22:32:30.000Z",
       "firstSeen": "2026-12-18T05:22:40.878Z",
       "source": "yt-openai",
@@ -7038,21 +7053,6 @@
       ]
     },
     {
-      "id": "c7880be2a28d7592",
-      "url": "https://www.youtube.com/watch?v=QBcx9Zemeek",
-      "title": "Self-Improving AI Agents Explained | Stanford Online Q&A with Aakanksha Chowdhery",
-      "summary": "Explore Stanford Online's Agentic AI course: https://stanford.io/4zZCtmG What turns an AI agent from a tool that repeats its mistakes into one that improves itself? In this Stanford Online Q&A, Aakanksha Chowdhery, Adjunct Professor of Computer Science at Stanford and an…",
-      "publishedAt": "2026-12-04T15:00:34.000Z",
-      "firstSeen": "2026-12-04T20:50:49.418Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "class": "atom",
-      "topics": [
-        "fundamentals",
-        "video"
-      ]
-    },
-    {
       "id": "d4d2789220556bd7",
       "url": "https://www.youtube.com/shorts/3fdXzARBH3s",
       "title": "How 1 photo can teach a robot a brand-new task",
@@ -10181,49 +10181,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "c88b52d0b21039c7",
-      "url": "https://openai.com/index/cultfit-builds-with-codex",
-      "title": "Cult.fit builds operational muscle with Codex",
-      "summary": "Cult.fit is using Codex to help teams across functions build tools, move faster, and change how work gets done.",
-      "publishedAt": "2026-11-05T20:00:00.000Z",
-      "firstSeen": "2026-11-06T06:45:29.995Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "1526cac721bee8c6",
-      "url": "https://interviewing.io/blog/how-to-discuss-latency-in-system-design-interviews",
-      "title": "How to discuss latency in system design interviews",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-11-05T19:57:00.667Z",
-      "source": "interviewing-io-blog",
-      "sourceName": "interviewing.io blog",
-      "class": "html-links",
-      "topics": [
-        "interview"
-      ]
-    },
-    {
-      "id": "3b78672d47e119ba",
-      "url": "https://www.anthropic.com/research/how-researchers-use-claude",
-      "title": "AI for scientific discovery: How researchers use Claude",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-11-05T19:57:00.667Z",
-      "source": "anthropic-research",
-      "sourceName": "Anthropic research",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "research"
       ]
     }
   ]
