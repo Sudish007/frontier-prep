@@ -1,6 +1,36 @@
 {
-  "generatedAt": "2026-12-20T12:16:26.507Z",
+  "generatedAt": "2026-12-20T17:23:09.168Z",
   "items": [
+    {
+      "id": "14329e9984c2ebe0",
+      "url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
+      "title": "Investigating vault particles with Claude",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-20T17:23:09.168Z",
+      "source": "anthropic-research",
+      "sourceName": "Anthropic research",
+      "class": "html-links",
+      "topics": [
+        "anthropic",
+        "research"
+      ]
+    },
+    {
+      "id": "53d13593928acf3e",
+      "url": "https://www.youtube.com/shorts/h66o8ydO_C0",
+      "title": "How Postgres handles massive concurrency",
+      "summary": "Two architectural decisions make PostgreSQL's concurrency model incredibly robust. First is PostgreSQL's MVCC (Multi-Version Concurrency Control), which lets readers never block writers and vice versa. The second is its sophisticated lock hierarchy that minimizes contention. By…",
+      "publishedAt": "2026-12-20T17:02:32.000Z",
+      "firstSeen": "2026-12-20T17:23:09.168Z",
+      "source": "yt-hello-interview",
+      "sourceName": "Hello Interview (YouTube)",
+      "class": "atom",
+      "topics": [
+        "interview",
+        "video"
+      ]
+    },
     {
       "id": "b34e890b7dde0a76",
       "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
@@ -10193,93 +10223,6 @@
       "class": "html-links",
       "topics": [
         "anthropic",
-        "research"
-      ]
-    },
-    {
-      "id": "003a6dd08e360129",
-      "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips",
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "summary": "",
-      "publishedAt": "2026-11-05T17:05:16.000Z",
-      "firstSeen": "2026-11-05T19:57:00.667Z",
-      "source": "deepmind-blog",
-      "sourceName": "Google DeepMind blog",
-      "class": "rss",
-      "topics": [
-        "google"
-      ]
-    },
-    {
-      "id": "b58fee4edbbb5f7a",
-      "url": "https://openai.com/index/australian-universities-ai-native-graduates",
-      "title": "Australian universities are creating AI-native graduates",
-      "summary": "Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce.",
-      "publishedAt": "2026-11-05T17:00:00.000Z",
-      "firstSeen": "2026-11-06T06:45:29.995Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "56a03da12c0bbf17",
-      "url": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors",
-      "title": "Detecting signs of hypertension using wearable sensors",
-      "summary": "Health & Bioscience",
-      "publishedAt": "2026-11-05T16:01:08.000Z",
-      "firstSeen": "2026-11-05T19:57:00.667Z",
-      "source": "google-research",
-      "sourceName": "Google Research blog",
-      "class": "rss",
-      "topics": [
-        "google",
-        "research"
-      ]
-    },
-    {
-      "id": "5c5c439c3a5adbf4",
-      "url": "https://www.microsoft.com/en-us/research/blog/formally-verifying-agent-written-full-stack-web-apps-with-pdd-kit",
-      "title": "Formally verifying agent-written full-stack web apps with PDD Kit",
-      "summary": "AI agents can generate code at a scale that’s hard for humans to review line-by-line. PDD Kit helps ensure the code is doing what the developer intended by creating formal specifications and testing against them. It converts developer intent into a Verus specification, proves…",
-      "publishedAt": "2026-11-05T16:00:00.000Z",
-      "firstSeen": "2026-11-05T19:57:00.667Z",
-      "source": "msr-blog",
-      "sourceName": "Microsoft Research blog",
-      "class": "rss",
-      "topics": [
-        "microsoft",
-        "research"
-      ]
-    },
-    {
-      "id": "7fb652c9ef37fd7e",
-      "url": "https://newsletter.pragmaticengineer.com/p/scaling-slack-and-github-with-maude",
-      "title": "Scaling Slack and GitHub with Maude Lemaire",
-      "summary": "Maude Lemaire shares lessons from scaling Slack and GitHub, improving performance at Cursor, and using AI while keeping engineering judgment in human hands.",
-      "publishedAt": "2026-11-05T15:58:00.000Z",
-      "firstSeen": "2026-11-05T19:57:00.667Z",
-      "source": "pragmatic-engineer",
-      "sourceName": "The Pragmatic Engineer",
-      "class": "rss",
-      "topics": [
-        "career"
-      ]
-    },
-    {
-      "id": "43feb53130539229",
-      "url": "https://www.amazon.science/blog/hamed-karimi-wins-ecml-pkdd-test-of-time-award",
-      "title": "Hamed Karimi wins ECML PKDD Test-of-Time Award",
-      "summary": "Amazon senior applied scientist and coauthors showed that an overlooked mathematical condition from 1963 proves why frequently used machine-learning optimization methods work well.",
-      "publishedAt": "2026-11-05T14:57:23.000Z",
-      "firstSeen": "2026-11-05T19:57:00.667Z",
-      "source": "amazon-science",
-      "sourceName": "Amazon Science",
-      "class": "rss",
-      "topics": [
-        "amazon",
         "research"
       ]
     }
