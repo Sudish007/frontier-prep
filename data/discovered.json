@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2026-12-21T05:40:06.320Z",
+  "generatedAt": "2026-12-21T15:20:08.929Z",
   "items": [
+    {
+      "id": "cf418f10f2c02070",
+      "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+      "title": "The future of game development",
+      "summary": "Learn more about how we built two games in two weeks with GPT-Ada, the first model in OpenAI Voyager. We worked with filmmakers at Native Foreign and Amersia to turn footage and concept art from CRITTERZ into a playable 3D world while the film was still in production. We also…",
+      "publishedAt": "2026-12-21T14:12:43.000Z",
+      "firstSeen": "2026-12-21T15:20:08.929Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "kind": "video",
+      "matched": [
+        "tutorial"
+      ]
+    },
+    {
+      "id": "f63c4d8b71c53fa6",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "title": "The next generation of game development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "firstSeen": "2026-12-21T15:20:08.929Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "kind": "tutorial",
+      "matched": [
+        "tutorial"
+      ]
+    },
     {
       "id": "ca929f3e50ffa542",
       "url": "https://www.youtube.com/watch?v=cCh44Igvlro",

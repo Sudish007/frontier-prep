@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-21T05:40:06.320Z",
+  "generatedAt": "2026-12-21T15:20:08.929Z",
   "items": [
+    {
+      "id": "amzn-10617654",
+      "company": "Amazon",
+      "title": "Software Development Engineer, Seller and AM GenAI Tools",
+      "location": "Hyderabad, Telangana, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10617654/software-development-engineer-seller-and-am-genai-tools",
+      "postedAt": "2026-12-21T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-genai-india",
+      "firstSeen": "2026-12-21T15:20:08.929Z"
+    },
     {
       "id": "ashby-openai-70042d81-4db6-4c5c-bdb2-76c133ee2917",
       "company": "OpenAI",
@@ -120,6 +132,18 @@
       "remote": false,
       "board": "amazon-ml-india",
       "firstSeen": "2026-12-18T12:45:17.996Z"
+    },
+    {
+      "id": "amzn-10632950",
+      "company": "Amazon",
+      "title": "Applied Scientist II, International Machine Learning",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10632950/applied-scientist-ii-international-machine-learning",
+      "postedAt": "2026-12-18T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-ml-india",
+      "firstSeen": "2026-12-21T15:20:08.929Z"
     },
     {
       "id": "amzn-10633020",

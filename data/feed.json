@@ -1,6 +1,121 @@
 {
-  "generatedAt": "2026-12-21T05:40:06.320Z",
+  "generatedAt": "2026-12-21T15:20:08.929Z",
   "items": [
+    {
+      "id": "cf418f10f2c02070",
+      "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+      "title": "The future of game development",
+      "summary": "Learn more about how we built two games in two weeks with GPT-Ada, the first model in OpenAI Voyager. We worked with filmmakers at Native Foreign and Amersia to turn footage and concept art from CRITTERZ into a playable 3D world while the film was still in production. We also…",
+      "publishedAt": "2026-12-21T14:12:43.000Z",
+      "firstSeen": "2026-12-21T15:20:08.929Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "9cae56e037da1778",
+      "url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
+      "title": "How physicists are using GPT-Ada",
+      "summary": "GPT-Ada is the first AI model available through OpenAI Voyager. In two new preprints, physicists describe how they used it to make progress on decades-old problems in cosmology and particle physics. Eva Silverstein and her collaborators explain how GPT-Ada helped them develop a…",
+      "publishedAt": "2026-12-21T14:12:19.000Z",
+      "firstSeen": "2026-12-21T15:20:08.929Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "0e0e9619427492c3",
+      "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results. We’ll work alongside partners to develop new capabilities across fields ranging from chip…",
+      "publishedAt": "2026-12-21T14:10:11.000Z",
+      "firstSeen": "2026-12-21T15:20:08.929Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "6c6bf9729b708b2e",
+      "url": "https://openai.com/index/voyager",
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "firstSeen": "2026-12-21T15:20:08.929Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
+    {
+      "id": "acb3eddd03099a7b",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1",
+      "title": "v2.4.1 - Bounded JSON decoding, elicitation lists, and Rich logging",
+      "summary": "⚡ Bounded JSON decoding, elicitation lists, and Rich logging mcp 2.4.1 tightens request parsing and logging bounds on the 2.x line and refreshes the getting-started documentation. pip install --upgrade mcp==2.4.1 Decode 2026-07-28 Streamable HTTP bodies with…",
+      "publishedAt": "2026-12-21T13:21:11.000Z",
+      "firstSeen": "2026-12-21T15:20:08.929Z",
+      "source": "rel-mcp-py",
+      "sourceName": "MCP python-sdk releases",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "637a4df3d97dd507",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.1",
+      "title": "v1.30.1 - Validation, OAuth, logging, and error handling fixes",
+      "summary": "⚡ Maintenance fixes for validation, OAuth, logging, and error handling mcp 1.30.1 is a maintenance release of the 1.x line ( 2.x is the current stable line; 1.x docs live at https://py.sdk.modelcontextprotocol.io/v1/ ). It speeds up Pydantic and OAuth scope validation, binds…",
+      "publishedAt": "2026-12-21T13:21:10.000Z",
+      "firstSeen": "2026-12-21T15:20:08.929Z",
+      "source": "rel-mcp-py",
+      "sourceName": "MCP python-sdk releases",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "161319e6b534ba7a",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "firstSeen": "2026-12-21T15:20:08.929Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
+    {
+      "id": "f63c4d8b71c53fa6",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "title": "The next generation of game development",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "firstSeen": "2026-12-21T15:20:08.929Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
     {
       "id": "1526cac721bee8c6",
       "url": "https://interviewing.io/blog/how-to-discuss-latency-in-system-design-interviews",
@@ -1714,21 +1829,6 @@
       ]
     },
     {
-      "id": "e386b4ec283e2dd9",
-      "url": "https://www.youtube.com/watch?v=bu_S9DR5cjs",
-      "title": "What’s new for ChatGPT plugin developers",
-      "summary": "Developers have built over 25,000 plugins for ChatGPT and Codex. In this video, Corey Ching from OpenAI walks through the latest updates to building, publishing, and growing your plugins. See how plugin extensions can access device capabilities like the camera and microphone,…",
-      "publishedAt": "2026-12-18T01:18:17.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
       "id": "2bce7c1a02278a90",
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -1796,36 +1896,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "dfe7d8050536db18",
-      "url": "https://www.youtube.com/watch?v=ag_WUtb08j8",
-      "title": "Make a thought a thing | with ChatGPT",
-      "summary": "Got a vision? ChatGPT can bring your idea to life in real time then browse sites to help you get it in front of the people who can help make it real.",
-      "publishedAt": "2026-12-17T22:32:30.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
-      "id": "fbab2927a803807c",
-      "url": "https://www.youtube.com/watch?v=G0-g_luTZMc",
-      "title": "Keep the day moving | with ChatGPT",
-      "summary": "ChatGPT can help you understand complex documents in real time on the go so you can move through your day and know your next move without missing a beat.",
-      "publishedAt": "2026-12-17T22:32:30.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
       ]
     },
     {
@@ -10153,35 +10223,6 @@
       "topics": [
         "anthropic",
         "research"
-      ]
-    },
-    {
-      "id": "bc8f9eac19663ff6",
-      "url": "https://openai.com/index/partnering-with-hacktron",
-      "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-      "summary": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI.",
-      "publishedAt": "2026-11-06T08:00:00.000Z",
-      "firstSeen": "2026-11-06T19:24:27.295Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "e1dfb287fd6cb778",
-      "url": "https://alignment.anthropic.com/2026/welfare-regard",
-      "title": "Welfare regard in multi-agent systems Anthropic Fellows Blog: We measure whether five frontier models act with regard for one another's welfare across seven multi-agent settings, and how that regard depends on the other ",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-11-06T06:45:29.995Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
       ]
     }
   ]
