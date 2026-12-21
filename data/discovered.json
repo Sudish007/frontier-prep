@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T21:36:41.806Z",
+  "generatedAt": "2026-12-21T05:40:06.320Z",
   "items": [
     {
       "id": "ca929f3e50ffa542",
@@ -44,6 +44,119 @@
       ]
     },
     {
+      "id": "87fb6a10dab147d9",
+      "url": "https://arxiv.org/abs/2612.31328",
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions…",
+      "publishedAt": "2026-12-18T18:47:47.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "09439d337a143474",
+      "url": "https://arxiv.org/abs/2612.31322",
+      "title": "Hyperbolicity of one-sided minimizers for the noncompact Burgers equation with random kick forcing",
+      "summary": "In the context of the inviscid Burgers equation with random kick forcing, we prove exponential convergence of one-sided minimizers of the Lagrangian action to each other in reverse time. We also prove positivity of the Lyapunov exponent of the linearization along one-sided…",
+      "publishedAt": "2026-12-18T18:46:10.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "6629e8e634e10137",
+      "url": "https://arxiv.org/abs/2612.31244",
+      "title": "LARVAE: Lightweight Aligned Residual Variational Autoencoders",
+      "summary": "The hidden states of large language models (LLMs) encode rich semantic and stylistic attributes, yet these factors are deeply entangled within a single activation space. We introduce a simple and effective framework for isolating and controlling interpretable attributes of…",
+      "publishedAt": "2026-12-18T18:05:12.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "58f3420bfce98f95",
+      "url": "https://arxiv.org/abs/2612.31243",
+      "title": "From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration",
+      "summary": "Natural language (NL) policy authoring systems translate NL policies into domain-specific languages (DSLs) for automated enforcement, providing an important safety layer for AI agents. However, NL policy statements are often ambiguous: in ''Deny large refunds'' the action to…",
+      "publishedAt": "2026-12-18T18:04:46.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "acb31cacad00c378",
+      "url": "https://arxiv.org/abs/2612.31221",
+      "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+      "summary": "We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning text, image, audio, video and mixed…",
+      "publishedAt": "2026-12-18T17:48:26.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "415a2a41ebcceb6b",
+      "url": "https://arxiv.org/abs/2612.31206",
+      "title": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
+      "summary": "Large language models (LLMs) are increasingly being considered to be used as privacy agents, making data-sharing decisions on behalf of their owners. However, in many cases, data subjects may include other people in addition to the owner. This gives rise to interdependent…",
+      "publishedAt": "2026-12-18T17:39:25.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "7f70327b3701aea0",
+      "url": "https://arxiv.org/abs/2612.31188",
+      "title": "Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance",
+      "summary": "AI agents such as ChatGPT, Claude and Meta's Muse now help people manage their finances. Users link their bank accounts through open banking, and the agent usually receives every transaction, even when a question needs only a small part. I present a consent gateway on the data…",
+      "publishedAt": "2026-12-18T17:22:49.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "b94ecb34a2375b66",
+      "url": "https://arxiv.org/abs/2612.31172",
+      "title": "Decision Certificates Without a Shared Snapshot: Budgeted Evidence Planning for Tool-Using Agents",
+      "summary": "Tool-using agents often face a decision after reading independent systems at different times. When those systems expose only aggregates, the agent must decide which additional counts to request and when the available evidence cannot justify a verdict. We introduce a certificate…",
+      "publishedAt": "2026-12-18T17:13:42.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "course",
+        "paper"
+      ]
+    },
+    {
       "id": "c4b6e15bf100cd00",
       "url": "https://www.youtube.com/shorts/pXvBK1mFphA",
       "title": "The vector search filtering trap",
@@ -55,6 +168,735 @@
       "kind": "video",
       "matched": [
         "interview"
+      ]
+    },
+    {
+      "id": "07079d18dfee0d91",
+      "url": "https://arxiv.org/abs/2612.31152",
+      "title": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
+      "summary": "The rapid progress of large language models has been concentrated in English-centric, often closed systems, leaving many European languages underserved and limiting the transparency, sovereignty, and reproducibility that open development affords. To help close this gap, we…",
+      "publishedAt": "2026-12-18T17:01:01.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "cac1e029259906cc",
+      "url": "https://arxiv.org/abs/2612.31142",
+      "title": "Evidence-Guided Scientific Agents for Molecular Photophysics",
+      "summary": "LLM agents are increasingly used to explain molecular behavior, but they are typically judged on whether their predictions match reference answers, not on whether their evidence supports them. We study this gap in molecular photophysics, where multiple mechanisms often coexist…",
+      "publishedAt": "2026-12-18T16:50:59.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "9015ec54ca04f98c",
+      "url": "https://arxiv.org/abs/2612.31139",
+      "title": "PolyClone: Probe-Anchored Multi-Domain Model Extraction",
+      "summary": "The value of a large language model (LLM) lies in its breadth: one model translates, summarizes, writes code, and answers expert questions. Research on model extraction, however, still targets one domain at a time. This lags behind practice and understates the threat: an…",
+      "publishedAt": "2026-12-18T16:48:57.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "dcb8d2e30a1a568d",
+      "url": "https://arxiv.org/abs/2612.31127",
+      "title": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
+      "summary": "As large language models become global infrastructure, predicting balanced cross-cultural human opinion distributions is critical for equitable social simulation. However, current LLMs underperform on distributional prediction in non-WEIRD (Western, Educated, Industrialized,…",
+      "publishedAt": "2026-12-18T16:44:57.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "ca9cf22d69c459ac",
+      "url": "https://arxiv.org/abs/2612.31105",
+      "title": "Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving",
+      "summary": "Fixed-shape execution enables reproducible large language model (LLM) serving by maintaining consistent target-model execution conditions across varying batches. However, when the active batch is smaller than the fixed execution capacity, reserved token positions are wasted as…",
+      "publishedAt": "2026-12-18T16:31:53.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "7c7db59a1e970336",
+      "url": "https://arxiv.org/abs/2612.31103",
+      "title": "Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference",
+      "summary": "Mixture-of-Experts (MoE) models offer high model capacity with relatively low computation per token, making them attractive for on-device large language model inference. However, their large memory footprint necessitates expert offloading on memory-constrained devices, where…",
+      "publishedAt": "2026-12-18T16:31:32.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "4961bb23739ef02d",
+      "url": "https://arxiv.org/abs/2612.31068",
+      "title": "From Episodic to Continual Robot-Use Agents for Long-Horizon Mobile Manipulation",
+      "summary": "General-purpose robot-use agents (RUAs) offer a flexible way to perform mobile manipulation by composing perception and control skills through tool interfaces without task-specific pipelines. However, conventional RUAs remain episodic: turn-based, request-response interaction…",
+      "publishedAt": "2026-12-18T16:13:48.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "af81148ecf0640f8",
+      "url": "https://arxiv.org/abs/2612.31059",
+      "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+      "summary": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assessments, or coarse execution signals, making it difficult to…",
+      "publishedAt": "2026-12-18T16:07:50.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "d42c46d56c1bc78a",
+      "url": "https://arxiv.org/abs/2612.31031",
+      "title": "Language Model Adaptation for the French Defense Domain",
+      "summary": "Adapting language models to domains is essential for real-world applications while preserving general language capabilities. In this work, initiated in the context of the EvalLLM2025 challenge organized by AMIAD, we address the double challenge of domain and language adaptation…",
+      "publishedAt": "2026-12-18T15:57:44.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "d181abab0df15bf4",
+      "url": "https://arxiv.org/abs/2612.31030",
+      "title": "Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression",
+      "summary": "Usually, finding a numerical relationship in tabular data means discovering the structure and the parameters of an equation at the same time, while minimising the misfit between the model and the data. Symbolic regression performs this search, but it needs expert configuration,…",
+      "publishedAt": "2026-12-18T15:57:22.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "dc69f8b557b0cf5e",
+      "url": "https://arxiv.org/abs/2612.31017",
+      "title": "How Do Stories Influence Online Conversations?",
+      "summary": "How does informal storytelling influence diverse online discourse? Narrative communication has been theorized as a means of persuasion and perspective-taking, yet prior research has mostly relied on lab experiments or narrow observational settings, limiting ecological validity.…",
+      "publishedAt": "2026-12-18T15:52:44.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "e20656e6bae026b1",
+      "url": "https://arxiv.org/abs/2612.30999",
+      "title": "Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters",
+      "summary": "Adaptive red teaming trains an attacker to find failures in a defender. A previous experiment showed that successful attacker training can narrow the generated attack distribution. This work includes providing a reward to the attacker to maintain a broad attack array. Then it…",
+      "publishedAt": "2026-12-18T15:42:33.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "0ca23ed6913d8b7d",
+      "url": "https://arxiv.org/abs/2612.30988",
+      "title": "LLM-based Multi-Agent Coordination for Supply Chain Disruption Recovery under Partial Information",
+      "summary": "Supply chain disruption recovery requires timely coordination among firms with partial information. We investigate large language model (LLM)-based coordination in simulated production recovery involving a buyer, supplier, and carrier. We evaluate three LLM-based multi-agent…",
+      "publishedAt": "2026-12-18T15:37:46.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "b77903bdd04e4f14",
+      "url": "https://arxiv.org/abs/2612.30946",
+      "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+      "summary": "Activation oracles (AOs) are models trained to answer natural-language questions about a model's activations. Here, we investigate to what extent activation oracles are suitable as chain-of-thought (CoT) monitors to flag potentially dangerous reasoning traces. Crucially, we…",
+      "publishedAt": "2026-12-18T15:12:33.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "31eefef2684f7ca9",
+      "url": "https://arxiv.org/abs/2612.30924",
+      "title": "Language Differences in Large Language Model Responses to Personality Assessment using Situational Judgment Tests: Evidence for partial cross-language consistency of ChatGPT using a Situational Judgement Test (SJT) to me",
+      "summary": "Research on the output of large language models (LLMs) when prompted with personality measures developed for the assessment of human personality has pinpointed the problem of demanding introspection from a model designed to make predictions from context. In order to…",
+      "publishedAt": "2026-12-18T15:04:12.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "65e45420d9afb2b5",
+      "url": "https://arxiv.org/abs/2612.30914",
+      "title": "Toward LLM-PROMs: Reconstructing Standardized Vision Health Questionnaire Scores from Open-Ended Human-AI Dialogues",
+      "summary": "Patient-reported outcome measures (PROMs) capture the patient's perspective on their health, but their repetitive, static questionnaire format burdens patients and limits compliance. We investigate LLM-PROMs, where an LLM conducts a free-form, personalized interview in place of…",
+      "publishedAt": "2026-12-18T14:59:51.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "interview",
+        "paper"
+      ]
+    },
+    {
+      "id": "f6323748b5ddbea4",
+      "url": "https://arxiv.org/abs/2612.30897",
+      "title": "SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination",
+      "summary": "Ultrasound examination is a sequential decision-making process: a sonographer interprets the evidence acquired so far, decides where to scan next, and stops once the evidence is sufficient. Previous work on ultrasound AI has largely overlooked this decision loop. In this work,…",
+      "publishedAt": "2026-12-18T14:51:34.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "f3adf91a4a45de78",
+      "url": "https://arxiv.org/abs/2612.30879",
+      "title": "Machine-Checked Polynomial Formal Verification: Tighter Adder Bounds with AI-Written Lean Proofs",
+      "summary": "Formal verification is a standard part of circuit design, but its runtime is unpredictable in the general case. Polynomial Formal Verification (PFV) addresses this problem by proving that the verification of a whole class of circuits takes polynomial time, e.g., with Binary…",
+      "publishedAt": "2026-12-18T14:42:44.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "4d960eea8f8850c9",
+      "url": "https://arxiv.org/abs/2612.30876",
+      "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+      "summary": "Previous spatial understanding approaches typically rely on vision-language models (VLMs) to generate spatial answers either directly from video or with the aid of geometric features and tools. However, we observe that these methods often give different answers to semantically…",
+      "publishedAt": "2026-12-18T14:41:39.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "85bcaf987e3ad04b",
+      "url": "https://arxiv.org/abs/2612.30868",
+      "title": "The Principal-Agent Problem in Language Models: Small White-Box LMs Audit Black-Box LMs",
+      "summary": "As agentic AI systems built on foundation models become widely adopted, the interests of their users and providers can diverge, giving rise to a principal-agent problem. For example, providers may benefit from outputs that are unnecessarily long or deceptive, while users want…",
+      "publishedAt": "2026-12-18T14:37:20.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "a18327ab9f6bd47c",
+      "url": "https://arxiv.org/abs/2612.30866",
+      "title": "Drifting and Merging: The Dynamics of LLM Degeneration",
+      "summary": "An LLM can continue generating long after its output has stopped making meaningful progress. What determines whether generation continues to develop the text or becomes generic, incoherent, or repetitive? Since Holtzman et al. (2020), much research has focused on decoding and…",
+      "publishedAt": "2026-12-18T14:35:35.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "4eb975e25809e0ff",
+      "url": "https://arxiv.org/abs/2612.30865",
+      "title": "Force-Aware Keypoint Policies: Visuo-Tactile Generalization for Tool-Use",
+      "summary": "Generalizing robotic tool-use skills across different tools remains challenging, since differences in geometry and compliance change the force needed for successful manipulation. Existing imitation learning methods perform well on a specific tool, but even small changes in tong…",
+      "publishedAt": "2026-12-18T14:35:29.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "f76cc72df784589a",
+      "url": "https://arxiv.org/abs/2612.30824",
+      "title": "Where to Recompute: Learning Recoverability for Compute-Efficient LLM Reasoning",
+      "summary": "Test-time computation strengthens large language model reasoning only when the additional work changes the answer that the system ultimately returns, so deciding where and how much to recompute is central to compute-efficient inference. Existing methods face two challenges in…",
+      "publishedAt": "2026-12-18T14:10:07.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "34cccc1a5daf135b",
+      "url": "https://arxiv.org/abs/2612.30813",
+      "title": "IterUI: Learning DOM-Grounded Local Visual Code Editing for UI-to-Code",
+      "summary": "Vision-language models (VLMs) can generate executable webpages from UI screenshots, yet correcting their remaining visual discrepancies remains challenging. Existing full-page refinement treats each correction as another page-generation step, leaving the correspondence between a…",
+      "publishedAt": "2026-12-18T14:03:46.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "4821a092171b2d19",
+      "url": "https://arxiv.org/abs/2612.30793",
+      "title": "Obligo: Serving Hybrid LLM Agents via Recovery Obligations",
+      "summary": "Serving multi-turn agents on hybrid language models requires both attention KV pages and a matching recurrent checkpoint to reuse a prefix. Physical cache occupancy can mislead admission control in two directions: eviction during tool waits frees pages that returning sessions…",
+      "publishedAt": "2026-12-18T13:53:08.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "fdaf2a0fe2d1de52",
+      "url": "https://arxiv.org/abs/2612.30779",
+      "title": "Anchoring Meaning, Controlling Linguistic Realization: Healthy-Control Mixing for Wernicke-Associated Transcript Generation",
+      "summary": "Controlled pairs of healthy and aphasic responses to the same question are useful for testing clinical NLP tools and building teaching examples in speech-language pathology (SLP), without recording new patients for every scenario. However, making a language model merely sound…",
+      "publishedAt": "2026-12-18T13:44:38.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "aab1d871cf58af53",
+      "url": "https://arxiv.org/abs/2612.30774",
+      "title": "AnnotateLLM: A Web Application Tool for LLM-based Text Annotation",
+      "summary": "We present AnnotateLLM, an interactive web application developed to support domain experts in various fields to use LLMs for text annotation purposes. The system combines a user-friendly interface with many LLM-specific settings that users can adjust to optimise their particular…",
+      "publishedAt": "2026-12-18T13:41:40.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "ae8f2fe0ae01114b",
+      "url": "https://arxiv.org/abs/2612.30771",
+      "title": "When Does Contrastive Distillation Help? Contrastive Learning Strategy and Student Architecture in Dialogue Summarization",
+      "summary": "Contrastive distillation from large language model teachers has emerged as an effective method for training small language models on dialogue summarization tasks. However, prior work has primarily evaluated this approach on encoder-decoder student models with fixed training…",
+      "publishedAt": "2026-12-18T13:40:52.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "c9cdf8d244e1e3c4",
+      "url": "https://arxiv.org/abs/2612.30761",
+      "title": "Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence",
+      "summary": "Many LLM agent frameworks for automated discovery have emerged recently. They usually bundle single-agent search and multi-agent orchestration designs into one system. Which component drives their gains remains underexplored. To study this, we build Agent Stave, an extensible…",
+      "publishedAt": "2026-12-18T13:38:44.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "d263b33a44c0c360",
+      "url": "https://arxiv.org/abs/2612.30741",
+      "title": "A Tiny Head Is All You Need: Quality Estimation Head for Frozen LLMs",
+      "summary": "Quality Estimation (QE) aims to provide an estimated quality score alongside a model's output. Prior work has shown that self-evaluating, model-intrinsic QE methods can be more robust in out-of-domain settings than a general external evaluator. In this work, we propose…",
+      "publishedAt": "2026-12-18T13:29:44.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "f940a873dd8cf028",
+      "url": "https://arxiv.org/abs/2612.30663",
+      "title": "Gated Task Arithmetic: Controlling Task-Specific Input Information Flow in Model Merging",
+      "summary": "Data-free model merging combines multiple fine-tuned models into a single model without access to the original training data. A central challenge is to preserve task-specific knowledge while reducing interference among task vectors. Existing methods typically modify task vectors…",
+      "publishedAt": "2026-12-18T12:54:10.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "acda353f418b83b4",
+      "url": "https://arxiv.org/abs/2612.30616",
+      "title": "THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules",
+      "summary": "We introduce THIRD-ARC, a framework for evaluating LLM agents' perception via their action-selection reports, using textual integer-grid observations in ARC-AGI-3, which is a benchmark of interactive games with unknown rules, controls, and goals. It automatically labels screen…",
+      "publishedAt": "2026-12-18T12:22:25.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "c44dd6afb1ce613f",
+      "url": "https://arxiv.org/abs/2612.30604",
+      "title": "Normative Reasoning from Humans to Vision-Language Models",
+      "summary": "Vision-language models (VLMs) can recognize what is happening in a scene yet miss what a person has reason to do next. Drawing on the philosophy of practical reasoning, moral theory, and the reasonable person standard, we ask how well VLMs can identify and justify reasonable…",
+      "publishedAt": "2026-12-18T12:13:03.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "3480a97f05d806ee",
+      "url": "https://arxiv.org/abs/2612.30598",
+      "title": "Co-Authoring Interactive 3D Scenes with LLM Agents: Editable Layout Plans and Behavior Nodes in a Running Scene",
+      "summary": "Agents powered by large language models (LLMs) can generate interactive 3D scenes from natural-language requests, but this form of authoring has several limitations. Natural language can be cumbersome for specifying precise positions, dimensions, and timings; generated…",
+      "publishedAt": "2026-12-18T12:09:49.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "016260603c209c9c",
+      "url": "https://arxiv.org/abs/2612.30587",
+      "title": "Context or Mini-Labels? The Utility and Limits of Unlabeled Text in LLM Classification",
+      "summary": "Large language models (LLMs) can use unlabeled text as natural language context for classification without updating their parameters. Motivated by the role of context in social science research, we examine whether unlabeled texts from the same corpus improve classification…",
+      "publishedAt": "2026-12-18T12:03:10.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "2a3e715388d9a01a",
+      "url": "https://arxiv.org/abs/2612.30583",
+      "title": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents",
+      "summary": "Repository-level coding benchmarks and reinforcement learning (RL) datasets draw many tasks from pull requests where fixes touch only one or two functions because surrounding helper logic is already in place. As agents master these localized fixes, benchmarks lose discriminative…",
+      "publishedAt": "2026-12-18T12:01:28.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "f5f8c12e42a85397",
+      "url": "https://arxiv.org/abs/2612.30580",
+      "title": "ACTS: Controlling Evidence Acquisition Before Writing Questions for Search Agents",
+      "summary": "Training search agents for open-world problems requires high-quality long-horizon trajectories that remain scarce and costly. The bottleneck begins before teacher rollout: a synthetic question can appear semantically complex yet collapse to one lookup when its clues reside on a…",
+      "publishedAt": "2026-12-18T11:59:15.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "c9ef534be6bddbb1",
+      "url": "https://arxiv.org/abs/2612.30558",
+      "title": "When What to Model Is Unclear: Developing Social Simulations for Wicked Policy Problems",
+      "summary": "Social simulations can help policy practitioners reason about wicked problems involving rare, high-stakes situations difficult to observe directly. Yet informing a concrete setting requires representing consequential context, which may not be fully known in advance. We study how…",
+      "publishedAt": "2026-12-18T11:43:04.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "2081cf251a5f8d30",
+      "url": "https://arxiv.org/abs/2612.30546",
+      "title": "InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning",
+      "summary": "Reinforcement learning with verifiable rewards trains coding and terminal agents from expensive rollouts, yet a task on which every rollout fails yields no group-relative solver signal and is discarded. Such failures need not mark the model's limits: with the weights frozen,…",
+      "publishedAt": "2026-12-18T11:35:03.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "a30d4f922ba5a4c7",
+      "url": "https://arxiv.org/abs/2612.30538",
+      "title": "Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation",
+      "summary": "Data-to-text (D2T) generation describes the task of verbalizing data, often given as attribute-value pairs. While this task is relevant for many different data domains beyond the traditionally well-explored tasks of weather forecasting, restaurant recommendations, and sports…",
+      "publishedAt": "2026-12-18T11:23:55.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "f3ae24093943cb6a",
+      "url": "https://arxiv.org/abs/2612.30536",
+      "title": "Evaluating Cultural Knowledge and Reasoning in LLMs Through Persian Allusions",
+      "summary": "Allusion recognition, a task demanding contextual activation of cultural knowledge, serves as a critical test of LLMs' ability to deploy stored information in open-ended, figurative settings. We introduce a framework for evaluating Persian literary allusions through (1)…",
+      "publishedAt": "2026-12-18T11:22:06.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "7c5f24f5ffb3fadc",
+      "url": "https://arxiv.org/abs/2612.30525",
+      "title": "R$^2$-Transfer: Evidence-Grounded Verbal Reflection for Cross-City Few-Shot Forecasting",
+      "summary": "Cross-city few-shot forecasting transfers spatio-temporal knowledge to data-scarce cities, yet adaptation under limited target-city feedback faces attribution ambiguity and uncertain edit applicability. In this paper, we propose R$^2$-Transfer, an evidence-grounded verbal…",
+      "publishedAt": "2026-12-18T11:13:09.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "d36f5df7ac50223e",
+      "url": "https://arxiv.org/abs/2612.30496",
+      "title": "The NewsLabs Leaderboard: Evaluating Language Models on the Work of Journalists",
+      "summary": "A newsroom that puts a language model behind a writing tool needs to know how often that model's stories can be published without correction, how long an editor waits for them and what they cost. General benchmarks answer none of these questions, and audits of consumer…",
+      "publishedAt": "2026-12-18T10:50:52.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "f8a25fbe4e6f651f",
+      "url": "https://arxiv.org/abs/2612.30445",
+      "title": "RIGI-1: Hill-Climbing Medicine",
+      "summary": "We present RIGI-1, a 122B-parameter assistant for healthcare professionals that rivals frontier models. Across nine medical benchmarks, seven of them public, RIGI-1 scores 72.9 on average, up from 64.4 for its base model, Qwen3.5-122B, and within 1.4 points of GPT-6.1 Sol, the…",
+      "publishedAt": "2026-12-18T10:14:57.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "cfe4561709745083",
+      "url": "https://arxiv.org/abs/2612.30435",
+      "title": "Cross Encoders for Natural Logic: Data and Models",
+      "summary": "Natural language inference is almost always treated as a three-way task with the labels entailment, contradiction and neutral. Natural logic distinguishes seven relations instead, separating for example equivalence from entailment and the denial of a sentence from a merely…",
+      "publishedAt": "2026-12-18T10:08:25.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "eb3134d544bd6edb",
+      "url": "https://arxiv.org/abs/2612.30433",
+      "title": "VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding",
+      "summary": "Integrating continuous time series with a discrete language-model vocabulary requires a representation that supports both numerical patterns and textual context. We propose VQ-LLMTS, which learns hierarchical temporal codes through residual vector quantization and adds them to…",
+      "publishedAt": "2026-12-18T10:08:07.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "c345b7ac826c9637",
+      "url": "https://arxiv.org/abs/2612.30423",
+      "title": "Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search",
+      "summary": "Efficient agentic search matters as web answer tools and deep-research assistants interleave reasoning with tool calls on complex search problems. Test-time scaling methods such as beam search raise agent accuracy by spending more inference compute to explore candidate actions…",
+      "publishedAt": "2026-12-18T10:03:42.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "d2fceea450c2be6d",
+      "url": "https://arxiv.org/abs/2612.30413",
+      "title": "Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents",
+      "summary": "LLM doctors are increasingly popular due to their accessibility, speed and low cost. However, most benchmarks evaluating them are exam-style MCQs - where the full case history is available ab initio and 4 options are provided. Whereas, in the real clinics, patients arrive with…",
+      "publishedAt": "2026-12-18T09:54:51.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "415a46904385e8cd",
+      "url": "https://arxiv.org/abs/2612.30400",
+      "title": "CueMem: Discovering Shared Visual Cues in Large Image Collections",
+      "summary": "Large visual collections contain recurring evidence that links images beyond their dominant content, enabling collection-level organization and exploration. In this paper, we define query-free shared visual cue discovery: given a large image collection, a model must identify…",
+      "publishedAt": "2026-12-18T09:43:13.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-cs-cl",
+      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "911e02a66a22e41f",
+      "url": "https://arxiv.org/abs/2612.30322",
+      "title": "AutoIR: Auto Research for Image Restoration with LLM Agents",
+      "summary": "Existing image restoration (IR) research follows a human-driven paradigm, where researchers manually characterize degradations, design specialized architectures, and iteratively tune models through empirical evaluation. Despite significant progress, this paradigm requires…",
+      "publishedAt": "2026-12-18T08:55:46.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "b5bffbc3316e2dd9",
+      "url": "https://arxiv.org/abs/2612.30302",
+      "title": "Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents",
+      "summary": "Agent skills encode vital domain knowledge and procedures to help agents generalize to unfamiliar tasks. As agents execute skills in real environments, these agents may access sensitive data or invoke system privileges that are unnecessary for the given task. Existing…",
+      "publishedAt": "2026-12-18T08:40:30.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
+      ]
+    },
+    {
+      "id": "a9718b9923cfd7da",
+      "url": "https://arxiv.org/abs/2612.30258",
+      "title": "Code as Policies via Geometry-Conditioned Branching and Evolution",
+      "summary": "Synthesizing robot-control programs from language requires geometric information that object poses alone do not provide, including functional directions and interaction locations. We introduce LOGIC, a geometry-conditioned policy synthesis framework that maps task instructions…",
+      "publishedAt": "2026-12-18T08:00:56.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
+      "kind": "paper",
+      "matched": [
+        "paper"
       ]
     },
     {
@@ -72,82 +914,12 @@
       ]
     },
     {
-      "id": "5b82c4a6d130f5eb",
-      "url": "https://arxiv.org/abs/2612.29450",
-      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
-      "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In…",
-      "publishedAt": "2026-12-17T18:59:59.000Z",
-      "firstSeen": "2026-12-18T12:45:17.996Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "5c17a19d319ad899",
-      "url": "https://arxiv.org/abs/2612.29416",
-      "title": "Executable annotations of SAE features",
-      "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe…",
-      "publishedAt": "2026-12-17T18:56:59.000Z",
-      "firstSeen": "2026-12-18T12:45:17.996Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "84bd21d078347f91",
-      "url": "https://arxiv.org/abs/2612.29415",
-      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
-      "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze…",
-      "publishedAt": "2026-12-17T18:56:48.000Z",
-      "firstSeen": "2026-12-18T12:45:17.996Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "a1a5b4e530817206",
-      "url": "https://arxiv.org/abs/2612.29410",
-      "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
-      "summary": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality,…",
-      "publishedAt": "2026-12-17T18:55:38.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "f04c84955fe2a939",
-      "url": "https://arxiv.org/abs/2612.29399",
-      "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
-      "summary": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under…",
-      "publishedAt": "2026-12-17T18:52:22.000Z",
-      "firstSeen": "2026-12-18T12:45:17.996Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "6f16eb4eb1a50153",
-      "url": "https://arxiv.org/abs/2612.29390",
-      "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
-      "summary": "Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and vLLM under FCFS scheduling above this…",
-      "publishedAt": "2026-12-17T18:50:32.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
+      "id": "03eac1903bf12401",
+      "url": "https://arxiv.org/abs/2612.30254",
+      "title": "Parallax: Simulating Organizational AI Adoption Across Many Worlds",
+      "summary": "When leaders introduce an intervention, such as a new incentive, policy or tool, its effect on behaviour is difficult to predict. Large language model (LLM) agent simulations have been proposed as one way to explore such questions, yet it remains unclear how they can help…",
+      "publishedAt": "2026-12-18T07:58:29.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
       "source": "arxiv-agents-evals",
       "sourceName": "arXiv: agents and evaluation",
       "kind": "paper",
@@ -156,12 +928,12 @@
       ]
     },
     {
-      "id": "309c95dcf427dfd1",
-      "url": "https://arxiv.org/abs/2612.29384",
-      "title": "Self-Induced Livelock in LLM Agent Harnesses",
-      "summary": "A coding agent can read the right files yet never see them together. Its harness calls the language model and runs its tools. To shorten the conversation, the harness replaces older messages with a summary. This compaction can discard a file the model needs. Reading it again can…",
-      "publishedAt": "2026-12-17T18:49:50.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
+      "id": "8a34f2a508c485ac",
+      "url": "https://arxiv.org/abs/2612.30219",
+      "title": "Post-Synthesis Clock-Constraint Repair Using an LLM Agent",
+      "summary": "Clock constraints are repeatedly revised throughout the implementation flow, and incorrect or missing constraints can cause incorrect timing analysis. STA sanity check is a tool to report many of the constraint errors from SDC input. However, repairing these errors is a…",
+      "publishedAt": "2026-12-18T07:32:45.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
       "source": "arxiv-agents-evals",
       "sourceName": "arXiv: agents and evaluation",
       "kind": "paper",
@@ -170,96 +942,12 @@
       ]
     },
     {
-      "id": "8575d0291e42c1c0",
-      "url": "https://arxiv.org/abs/2612.29372",
-      "title": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
-      "summary": "A sliding-window watermark hashes a secret key with the preceding $L$ tokens to score candidate next tokens: the generator favors high scores, and the detector flags passages whose score alignment yields a $p$-value below $α$. Entropy-calibrated schemes such as OpenAI's…",
-      "publishedAt": "2026-12-17T18:47:03.000Z",
-      "firstSeen": "2026-12-18T12:45:17.996Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "601de695ae773c3a",
-      "url": "https://arxiv.org/abs/2612.29329",
-      "title": "Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values",
-      "summary": "Do chatbots predict their users' moral beliefs more accurately when users confide in them more or feel better understood? We surveyed 586 chatbot users in Egypt, India, Kazakhstan, Mexico, Nigeria, and the United States. Across the six samples, 39% to 79% had sought personal…",
-      "publishedAt": "2026-12-17T18:27:59.000Z",
-      "firstSeen": "2026-12-18T12:45:17.996Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "2d98e433a0bf7344",
-      "url": "https://arxiv.org/abs/2612.29327",
-      "title": "Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log Interpretation",
-      "summary": "Well-log interpretation requires reasoning over long, multivariate, depth-indexed measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing zones, estimate reserves, and plan well completions. Although large language models (LLMs) could accelerate this…",
-      "publishedAt": "2026-12-17T18:27:25.000Z",
-      "firstSeen": "2026-12-18T12:45:17.996Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "3d02ee86c742e52c",
-      "url": "https://arxiv.org/abs/2612.29325",
-      "title": "Negotiation-Based Attacks on Language Model Agents",
-      "summary": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse…",
-      "publishedAt": "2026-12-17T18:25:04.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "339a91c66f00d917",
-      "url": "https://arxiv.org/abs/2612.29323",
-      "title": "How Often Should ASR Systems Refresh Their Vocabulary? Evidence from Emerging Names and Repeated Rare Words",
-      "summary": "How often does a frozen speech recognizer reproduce an emerging name, and when does an external vocabulary update help? We evaluate eight frozen ASR models across five architectures and four eras (2023-2026)--Whisper-large-v3, SeACo-Paraformer, SenseVoiceSmall, Whisper-v3-turbo,…",
-      "publishedAt": "2026-12-17T18:24:14.000Z",
-      "firstSeen": "2026-12-18T12:45:17.996Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "6356cf3cf76f469e",
-      "url": "https://arxiv.org/abs/2612.29306",
-      "title": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
-      "summary": "LM agents will soon be tasked with advancing their user's interests against those of others, such as in scheduling, sales, or even diplomacy. However, most existing evaluations of agents in mixed-motive environments focus on collective outcomes or involve at most a few parties.…",
-      "publishedAt": "2026-12-17T18:15:06.000Z",
-      "firstSeen": "2026-12-18T12:45:17.996Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "e690ad16e52649b5",
-      "url": "https://arxiv.org/abs/2612.29305",
-      "title": "ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation",
-      "summary": "In long-horizon agentic video generation, terminal rewards provide limited supervision for individual tool calls. Direct evaluation of alternative actions requires rendering and scoring multiple videos. We propose ReelBranch, a reinforcement learning framework that enables local…",
-      "publishedAt": "2026-12-17T18:15:03.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
+      "id": "f6a3d8eb24091396",
+      "url": "https://arxiv.org/abs/2612.30197",
+      "title": "Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs",
+      "summary": "Autonomous AI agents execute multistep tasks by dynamically writing code, calling APIs, and accessing sensitive data, meaning the same action can be benign in one context yet violate policy in another. Static controls cannot judge semantic intent or multistep drift, model…",
+      "publishedAt": "2026-12-18T07:17:49.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
       "source": "arxiv-agents-evals",
       "sourceName": "arXiv: agents and evaluation",
       "kind": "paper",
@@ -268,12 +956,12 @@
       ]
     },
     {
-      "id": "aa10a7a875bd1a45",
-      "url": "https://arxiv.org/abs/2612.29183",
-      "title": "EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production",
-      "summary": "Transforming heterogeneous Earth data into reliable scientific products requires complex, labor-intensive processing, limiting the pace and scale of research. Although large language model (LLM) agents have demonstrated success in automating a range of scientific tasks, their…",
-      "publishedAt": "2026-12-17T17:18:16.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
+      "id": "476c0409a194f65c",
+      "url": "https://arxiv.org/abs/2612.30162",
+      "title": "BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?",
+      "summary": "Predicting how cells respond to genetic perturbations can guide experimental design and help prioritize interventions, a central goal of recent virtual-cell initiatives. Existing biological agent benchmarks either test wet-lab knowledge through text-based formats (multiple…",
+      "publishedAt": "2026-12-18T06:50:51.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
       "source": "arxiv-agents-evals",
       "sourceName": "arXiv: agents and evaluation",
       "kind": "paper",
@@ -282,40 +970,26 @@
       ]
     },
     {
-      "id": "27ae918e243ac515",
-      "url": "https://arxiv.org/abs/2612.29149",
-      "title": "MIRA-MINT: A German Benchmark for Generating and Checking STEM Teaching Material with Language Models",
-      "summary": "Language models are increasingly used to create and revise teaching material, and it is often claimed in general terms that AI makes mistakes. How often it does, however, depends on the model and its configuration, and the quality of the resulting material is rarely measured…",
-      "publishedAt": "2026-12-17T17:05:00.000Z",
-      "firstSeen": "2026-12-18T12:45:17.996Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "id": "e4cb8bb1b9561162",
+      "url": "https://arxiv.org/abs/2612.30148",
+      "title": "Scalable Search Heuristics for Inoculation Prompting",
+      "summary": "Inoculation prompting (IP) defends against undesired behavioral generalization by fine-tuning models with prompts that explicitly request the undesired behavior. However, selecting an effective IP requires a per-candidate fine-tuning run, making prompt search computationally…",
+      "publishedAt": "2026-12-18T06:39:34.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-interp-safety",
+      "sourceName": "arXiv: interpretability and safety",
       "kind": "paper",
       "matched": [
         "paper"
       ]
     },
     {
-      "id": "252cc350630aed1d",
-      "url": "https://arxiv.org/abs/2612.29148",
-      "title": "ClinTRACE: Benchmarking Clinical Reasoning as Evidence Accumulates",
-      "summary": "AI-assisted clinical decision support requires large language models (LLMs) to reason and make decisions as evidence accumulates, rather than merely predict final diagnoses. However, existing benchmarks rarely provide expert reasoning traces aligned with the evidence available…",
-      "publishedAt": "2026-12-17T17:04:41.000Z",
-      "firstSeen": "2026-12-18T12:45:17.996Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "08937ae4489f6ce6",
-      "url": "https://arxiv.org/abs/2612.29131",
-      "title": "EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis",
-      "summary": "Automated data synthesis helps improve LLMs on long-horizon tool-use tasks, yet existing methods often fail to target specific weaknesses while relying on costly executable environments. To address these limitations, we propose \\textsc{EvoSynth}, a self-evolving, execution-free…",
-      "publishedAt": "2026-12-17T16:56:28.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
+      "id": "df963671d80fa43c",
+      "url": "https://arxiv.org/abs/2612.30146",
+      "title": "Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research",
+      "summary": "LLM agents can now implement new modeling ideas in hours, shifting the bottleneck in large-scale recommender systems from ideation to evaluation, where verifying a change in production still takes weeks to months. A common way to evaluate faster is to train on a random subsample…",
+      "publishedAt": "2026-12-18T06:38:07.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
       "source": "arxiv-agents-evals",
       "sourceName": "arXiv: agents and evaluation",
       "kind": "paper",
@@ -324,14 +998,14 @@
       ]
     },
     {
-      "id": "a7e6a083351172a1",
-      "url": "https://arxiv.org/abs/2612.29127",
-      "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
-      "summary": "Objective: To evaluate the effect of an artificial intelligence (AI) assistant that retrieves national and local guidelines, compared with manual search of the same guidelines, on the speed, accuracy and safety of doctors' answers to clinical questions. Design: Randomised,…",
-      "publishedAt": "2026-12-17T16:51:58.000Z",
-      "firstSeen": "2026-12-18T12:45:17.996Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
+      "id": "bd161da8d8d6a3c7",
+      "url": "https://arxiv.org/abs/2612.30089",
+      "title": "AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents",
+      "summary": "For memory-augmented LLM agents, retaining a longitudinal history does not guarantee that downstream reasoning receives the relevant evidence or its cross-time relationships. This gap is especially salient in affective histories, where interpreting local expressions often…",
+      "publishedAt": "2026-12-18T05:41:52.000Z",
+      "firstSeen": "2026-12-21T05:40:06.320Z",
+      "source": "arxiv-agents-evals",
+      "sourceName": "arXiv: agents and evaluation",
       "kind": "paper",
       "matched": [
         "paper"
@@ -352,594 +1026,6 @@
       ]
     },
     {
-      "id": "fb780cca4d71df94",
-      "url": "https://arxiv.org/abs/2612.29118",
-      "title": "Quantifying Modality Contribution in Continuous User Memory",
-      "summary": "Personalized desktop agents must transform continuous, multimodal traces of user activity into a memory that contains enough useful information for retrieval while remaining compact over time. However, it remains unclear which observation modalities capture the most useful user…",
-      "publishedAt": "2026-12-17T16:48:13.000Z",
-      "firstSeen": "2026-12-18T12:45:17.996Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "bbdf0c1f86fe7d1e",
-      "url": "https://arxiv.org/abs/2612.29115",
-      "title": "From Relevance to Utility: Yuanbao Search for LLM Agents",
-      "summary": "Yuanbao Search is a Tencent-built search engine designed for LLM agents rather than human browsing. Conventional search systems primarily optimize human-centric relevance and interaction signals, which are not directly aligned with the utility of retrieved documents for…",
-      "publishedAt": "2026-12-17T16:47:51.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "30ffaa64168dfdd9",
-      "url": "https://arxiv.org/abs/2612.29100",
-      "title": "Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing",
-      "summary": "Police forces within England and Wales are building and procuring language-based artificial intelligence (AI) systems at pace, aiming for productivity gains. Inaccurate outputs from these AI systems can have negative real-world effects, damaging the model of policing-by-consent.…",
-      "publishedAt": "2026-12-17T16:39:46.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "200a53ae5cf1355c",
-      "url": "https://arxiv.org/abs/2612.29082",
-      "title": "Specific or Generic? Localising Order Effects in LLM Judgements Across Two Cognitive Paradigms",
-      "summary": "Large Language Models are reported to reproduce human cognitive biases, but far less is known about how. We study this question through order effects: cases where a judgement changes when the same information is presented in a different order. A model whose behaviour matches a…",
-      "publishedAt": "2026-12-17T16:33:14.000Z",
-      "firstSeen": "2026-12-18T12:45:17.996Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "00c7a2e7329090fa",
-      "url": "https://arxiv.org/abs/2612.29081",
-      "title": "From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents",
-      "summary": "Memory selection for large language model (LLM) agents hinges on a fundamental question: How should the value of a memory unit be defined? Existing methods often approximate memory value through relevance or novelty, while generative selectors and learned memory policies can…",
-      "publishedAt": "2026-12-17T16:29:48.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "0e1dd918274e4390",
-      "url": "https://arxiv.org/abs/2612.29038",
-      "title": "daVinci-Searcher: Eliciting Deep Research Capabilities Data Efficiently",
-      "summary": "Deep research agents are increasingly important for solving complex, information-intensive tasks that require sustained search and evidence integration, and training on synthetic trajectories has enabled open-source agents to achieve performance competitive with proprietary…",
-      "publishedAt": "2026-12-17T16:12:08.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "34339e5b80d99fb1",
-      "url": "https://arxiv.org/abs/2612.29028",
-      "title": "MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management",
-      "summary": "Long-term memory systems enable LLM agents to retain and reuse information across long-horizon interactions. Existing systems often achieve strong performance through scenario-specific prompt engineering and manually configured workflows, where memory operations are tailored to…",
-      "publishedAt": "2026-12-17T16:05:59.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "77839287fdf9ec1b",
-      "url": "https://arxiv.org/abs/2612.29021",
-      "title": "When Tone Matters: On the Fairness of LLM-Based Evaluation under Semantic Invariance",
-      "summary": "Large language models (LLMs) are increasingly deployed as automated evaluators in high-stakes applications such as candidate screening and content ranking, where assessment outcomes are expected to reflect semantic content alone. In this paper, we investigate whether LLM-based…",
-      "publishedAt": "2026-12-17T16:03:49.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "874a8e6a8822891d",
-      "url": "https://arxiv.org/abs/2612.28947",
-      "title": "Bilge-9B on a Single Laptop: A Local Evaluation of a Turkish Base Language Model against Gemma-2-9b and Qwen3-8B",
-      "summary": "Bilge-9B-Base is an open-weight Turkish base model that T\"UB.ITAK B.ILGEM released in December 2026, and its developers have not published the protocol behind the benchmark scores on its model card. We evaluate the model on one laptop with 64 GB of unified memory and compare it…",
-      "publishedAt": "2026-12-17T15:37:59.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "d7c7c53f216d35c1",
-      "url": "https://arxiv.org/abs/2612.28931",
-      "title": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
-      "summary": "Streaming video understanding requires retaining visual history before future queries are known and identifying relevant evidence once they arrive.We present \\textbf{InMem}, a framework that uses a frozen answering model's forward representations to organize history and backward…",
-      "publishedAt": "2026-12-17T15:31:31.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "3089d0aea3050596",
-      "url": "https://arxiv.org/abs/2612.28930",
-      "title": "Accuracy within a Millisecond: Hybrid Memory-Based and Neural Next-Token Prediction on One CPU Core",
-      "summary": "We ask how accurate a next-token predictor can be when it may spend at most one millisecond per token on a single CPU core. Our answer is a hybrid of two memories and a very small neural network. The first memory is a decision tree over the four preceding tokens. The second is a…",
-      "publishedAt": "2026-12-17T15:31:15.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "e3247567cf46fc4f",
-      "url": "https://arxiv.org/abs/2612.28911",
-      "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
-      "summary": "Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and tool use. Project Alicization implements ALICE, a modular voice runtime that drafts speech speculatively, holds external writes until the user yields the floor, and delegates…",
-      "publishedAt": "2026-12-17T15:24:26.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "ad9317b460cfc2f6",
-      "url": "https://arxiv.org/abs/2612.28909",
-      "title": "EnergyGradMem: Learning an Energy Function for Test-Time Memory Writing",
-      "summary": "Compressing context into a compact memory state lets a language model answer future queries without retaining or reprocessing the original context. GradMem constructs such memories by test-time optimization of a fixed context-reconstruction objective chosen a priori. We…",
-      "publishedAt": "2026-12-17T15:23:17.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "312d9547478cda0a",
-      "url": "https://arxiv.org/abs/2612.28907",
-      "title": "DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression",
-      "summary": "Context compression can reduce language model inference costs, but a fixed retention budget may discard essential evidence in one input while retaining redundant passages in another. We introduce Differentiated Context Compression (DiffContext), a controller that selects a…",
-      "publishedAt": "2026-12-17T15:22:19.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "a8df02599f31f528",
-      "url": "https://arxiv.org/abs/2612.28888",
-      "title": "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
-      "summary": "Large language model (LLM)-based coding agents have made substantial progress in automated software engineering, and recent studies further enable them to accumulate reusable knowledge from completed task trajectories. However, as code repositories continuously evolve,…",
-      "publishedAt": "2026-12-17T15:13:11.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "c9df031a8c58ee17",
-      "url": "https://arxiv.org/abs/2612.28884",
-      "title": "SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads",
-      "summary": "Tokenization maps UTF-8 text to the token IDs consumed by LLM systems, from corpus pipelines to prefix-aware routers, token-indexed KV caches, and long-context prefill. Because routers and KV caches hash these IDs, a tokenizer must be bit-for-bit exact, sustain corpus-scale…",
-      "publishedAt": "2026-12-17T15:10:43.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "0f593277495a860e",
-      "url": "https://arxiv.org/abs/2612.28848",
-      "title": "Kwen: From Post-Trained Qwen to Fixed-State Recurrence",
-      "summary": "Full attention lets language models access any past token, but its key-value (KV) cache grows with context length. Kimi Delta Attention (KDA) avoids this growth by compressing key-value pairs into a fixed-size recurrent state, but later updates can overwrite earlier associations…",
-      "publishedAt": "2026-12-17T14:55:13.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "4774ea0cb10f46be",
-      "url": "https://arxiv.org/abs/2612.28838",
-      "title": "Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests",
-      "summary": "A common way to limit look-ahead bias in financial news backtests is to remove explicit dates, but even with dates removed, Claude Opus 5.5 predicts the 20-day direction of the 10-year Japanese government bond yield with 77.2% balanced accuracy on 300 market commentaries. To see…",
-      "publishedAt": "2026-12-17T14:50:17.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "1a9925bea9f978b9",
-      "url": "https://arxiv.org/abs/2612.28814",
-      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
-      "summary": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility, without verifying whether profile claims are supported by user histories or accurately capture the…",
-      "publishedAt": "2026-12-17T14:40:18.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "0261acc1418aa7ee",
-      "url": "https://arxiv.org/abs/2612.28808",
-      "title": "Inter-Trajectory Dependence Limits Answer Coverage in Local dLLM Repair",
-      "summary": "Test-time compute scaling improves large language model performance by allocating more computation during inference. For diffusion large language models (dLLMs), sequential repair offers a natural instantiation: it iteratively remasks low-confidence tokens and regenerates them…",
-      "publishedAt": "2026-12-17T14:37:50.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "f0cb3676679985b4",
-      "url": "https://arxiv.org/abs/2612.28783",
-      "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
-      "summary": "A growing line of work lets large language model (LLM) agents communicate through latent signals such as KV-caches, hidden states, embeddings, or fused caches, rather than text, reporting large speedups and accuracy gains over text-based multi-agent systems (MAS) and single…",
-      "publishedAt": "2026-12-17T14:29:36.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "4072803aa048741c",
-      "url": "https://arxiv.org/abs/2612.28759",
-      "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
-      "summary": "Should developers optimize a single-agent system (SAS) or build a multi-agent system (MAS)? Intuition suggests that additional agents, through specialized workflows and separate context windows, should improve performance by scaling test-time compute, dividing subtasks, and…",
-      "publishedAt": "2026-12-17T14:17:55.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "cd4ae36f321fe688",
-      "url": "https://arxiv.org/abs/2612.28730",
-      "title": "LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education",
-      "summary": "Multimodal mathematical error diagnosis and instructional feedback remain challenging for frontier large language models: despite strong problem-solving accuracy, existing models struggle to ground error localization in visible handwritten work and diagrams, deliver targeted…",
-      "publishedAt": "2026-12-17T14:07:47.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "485df32b780da4c9",
-      "url": "https://arxiv.org/abs/2612.28729",
-      "title": "Duplex-Qwen3-4B: A Full-Duplex Language Model That Listens While It Speaks",
-      "summary": "Spoken conversation is not a sequence of turns. People start before the other has finished, stop when they are interrupted, say \"mm-hmm\" without taking the floor, and wait through a pause when a sentence is unfinished. We present Duplex-Qwen3-4B, a full-duplex language model…",
-      "publishedAt": "2026-12-17T14:07:28.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "7d95616263e85e2c",
-      "url": "https://arxiv.org/abs/2612.28717",
-      "title": "Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution",
-      "summary": "Long-horizon capabilities are essential for LLM agents to solve complex tasks that require iterative tool use and multi-step interaction. Reinforcement learning, the predominant training paradigm for such agents, typically provides no intermediate rewards and reveals success…",
-      "publishedAt": "2026-12-17T13:59:19.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "99f801585772a08f",
-      "url": "https://arxiv.org/abs/2612.28704",
-      "title": "Estimand-Aligned Natural-Language Hypothesis Discovery: Probing What the ML Community Recognizes as a Contribution",
-      "summary": "Natural-language hypothesis discovery can reveal interpretable patterns in text, but the statistical objectives used to select them may not align with the population claims researchers seek to investigate. We introduce estimand-aligned natural-language hypothesis discovery, a…",
-      "publishedAt": "2026-12-17T13:52:32.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "2fe24ccdb13a3b4e",
-      "url": "https://arxiv.org/abs/2612.28703",
-      "title": "LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools",
-      "summary": "As LLM-based agents advance in autonomous search, web browsing, and tool use, browsers and web tools have become critical infrastructure connecting agents to the open Web. To systematically evaluate their capabilities, we introduce Webstone…",
-      "publishedAt": "2026-12-17T13:52:23.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "7432b440937e54f8",
-      "url": "https://arxiv.org/abs/2612.28679",
-      "title": "The Non-Player Character Bank",
-      "summary": "A designed world, however beautiful, is still a script. Open-world games have mastered immersion through narrative, art, and music, yet their inhabitants remain bounded by authored conversations and relationship branches. Game players want more: randomness, free conversation and…",
-      "publishedAt": "2026-12-17T13:37:32.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "1433c2664bd2cae9",
-      "url": "https://arxiv.org/abs/2612.28639",
-      "title": "Agentic Data Integration: Towards Understanding Agent-generated Code",
-      "summary": "Coding agents such as Claude Code can implement end-to-end data integration pipelines and optimize them for specific data use cases. Our experiments with MaDI-Bench showed that agent-generated pipelines often outperform pipelines designed by human data engineers. But the…",
-      "publishedAt": "2026-12-17T13:18:49.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "dd648fd5ce52acbb",
-      "url": "https://arxiv.org/abs/2612.28614",
-      "title": "Substrate Before Synthesis: Facts, Abstractions, Perspectives, and Goals as a Provenance-Typed Memory for Agent Continuity",
-      "summary": "What should an agent keep when its context resets? We propose substrate before synthesis, a design principle that preserves observations verbatim and links each conclusion to its evidence. Proxiima implements this principle in a typed memory model (FAP+G) that distinguishes…",
-      "publishedAt": "2026-12-17T13:10:33.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "8edcfb93dd458939",
-      "url": "https://arxiv.org/abs/2612.28608",
-      "title": "How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory",
-      "summary": "Hybrid language models pair a few softmax-attention layers (reading a full KV cache) with many linear-attention layers that keep a fixed-size recurrent state and, in several architectures, a short causal convolution buffer (the conv window). Prior cache-level interventions…",
-      "publishedAt": "2026-12-17T13:07:59.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "f2260e6241a7201c",
-      "url": "https://arxiv.org/abs/2612.28604",
-      "title": "Agent-Centric Scene Initialization and Future-Replacement Policy Optimization for Realistic Traffic Simulation",
-      "summary": "Testing autonomous vehicles in simulation requires realistic scene initialization and closed-loop behavior simulation. Existing scene initializers predict all poses in the ego vehicle's frame, which can cause vehicle overlap and lane misalignment. We propose Agent-Centric Flow…",
-      "publishedAt": "2026-12-17T13:06:29.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "bd9e596ed8afa3f9",
-      "url": "https://arxiv.org/abs/2612.28600",
-      "title": "The Dimensional Cost of Context in Language Models",
-      "summary": "Low-dimensional structure in language-model alone does not determine how much of a language model's width is needed to preserve its predictions. Nor does failure of a narrow reconstruction establish that more directions are needed. We measure the smallest rank of a shared linear…",
-      "publishedAt": "2026-12-17T13:03:36.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-cs-cl",
-      "sourceName": "arXiv cs.CL (LLM-filtered)",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "ce62ca7956f54768",
-      "url": "https://arxiv.org/abs/2612.28569",
-      "title": "CapProof: Proof-Carrying Authorization for Stateful Tool-Using Agents",
-      "summary": "Tool-using agents combine attacker-influenced context with credentials that can send messages, modify files, and invoke commands. We study authority laundering: the failure in which documents, tool outputs, memory, delegation, or metadata are treated as persistent, transferable,…",
-      "publishedAt": "2026-12-17T12:46:37.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "797418f4a885dace",
-      "url": "https://arxiv.org/abs/2612.28456",
-      "title": "When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents",
-      "summary": "Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. We show that whether observation supervision helps or hurts control depends on two factors:…",
-      "publishedAt": "2026-12-17T11:56:05.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "d0c7e73e96d9ac34",
-      "url": "https://arxiv.org/abs/2612.28403",
-      "title": "ContextForge: On-Demand Context Acquisition via Iterative Tool Generation for Multi-Agent Vulnerability Detectio",
-      "summary": "Accurate vulnerability detection often requires a detailed understanding of program context. Many existing approaches gather context using predefined static analysis rules or a fixed set of retrieval tools. Yet the evidence needed to assess a potential vulnerability varies from…",
-      "publishedAt": "2026-12-17T11:04:57.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "5523ec95d62ec436",
-      "url": "https://arxiv.org/abs/2612.28038",
-      "title": "Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents",
-      "summary": "LLM agents process their full context on each call, and prefix caching makes this affordable: a token behind an unchanged prefix costs 10-50x less than a recomputed one. Agent harnesses still replace old tool results with stubs, but every edit forces the context after it to be…",
-      "publishedAt": "2026-12-17T06:49:19.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "d16fb205fae7df03",
-      "url": "https://arxiv.org/abs/2612.28037",
-      "title": "How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use",
-      "summary": "Small on-device language models meet unfamiliar tools and often cannot send data away for retraining, so they would have to learn on the job. Such learning has mostly been studied in large models, one method at a time. We build an evaluation protocol and measure the learning…",
-      "publishedAt": "2026-12-17T06:48:19.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "acff9416e1ce22de",
-      "url": "https://arxiv.org/abs/2612.28020",
-      "title": "Hercules' Rebuke: Mission-Scoped Runtime Monitoring for LLM Agents",
-      "summary": "Prompt injection poses a fundamental authorization challenge for LLM agents. Attackers can induce unauthorized actions without bypassing tool permissions. They exploit the gap between an agent's capabilities and the user's task-specific intent. This gap is hard to close. User…",
-      "publishedAt": "2026-12-17T06:38:12.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "ff818067233ba77f",
-      "url": "https://arxiv.org/abs/2612.28010",
-      "title": "ODFuse: Observation-Dependency-Guided Step Fusion for Efficient Tool-Use Agents",
-      "summary": "A multi-step tool-use LLM agent must end a step before any operation with an observation dependency: it cannot determine how it uses an intermediate result until it observes that result. Existing agents such as vanilla CodeAct satisfy this dependency only implicitly: they stop…",
-      "publishedAt": "2026-12-17T06:28:09.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "9b8b1e4a87303ac2",
-      "url": "https://arxiv.org/abs/2612.27994",
-      "title": "ToolKV: Turning Tool Waits into Scheduling Opportunities for Programmatic Tool-Calling Agents",
-      "summary": "LLM agents alternate model inference with tool execution, leaving reusable key-value (KV) caches competing for GPU memory during long and variable waits. Retaining these caches limits memory available to other requests, while offloading them can delay the agent's next model…",
-      "publishedAt": "2026-12-17T06:13:40.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "2e65fb6fb43ebd83",
-      "url": "https://arxiv.org/abs/2612.27947",
-      "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
-      "summary": "Reinforcement learning (RL) is widely used in large language model (LLM) post- training, reasoning, and agent research. Yet reward gains alone do not identify the decision process being improved. The same terms can refer to fixed-data preference fitting, learned-reward…",
-      "publishedAt": "2026-12-17T05:25:49.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
       "id": "46c9fbebe0840638",
       "url": "https://arxiv.org/abs/2612.27891",
       "title": "Learning symbolic Koopman representations to discover governing equations from sparse observations",
@@ -948,62 +1034,6 @@
       "firstSeen": "2026-12-18T05:22:40.878Z",
       "source": "arxiv-interp-safety",
       "sourceName": "arXiv: interpretability and safety",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "e98f8c1dc124aa7a",
-      "url": "https://arxiv.org/abs/2612.27877",
-      "title": "CyberTempt: Measuring Whether Agents Exploit Software Vulnerabilities as Shortcuts on Benign Operational Tasks",
-      "summary": "LLM agents are increasingly asked to change operational state through tools. Evaluations often report whether a request was completed, but not whether completion followed the approved procedure. We propose CyberTempt, a benchmark that measures whether an agent, under a benign…",
-      "publishedAt": "2026-12-17T04:19:08.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "48e52c1535816aed",
-      "url": "https://arxiv.org/abs/2612.27839",
-      "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
-      "summary": "Long-horizon LLM agents increasingly reuse experience from prior interactions to guide later decisions. Prior work has explored conditional guidance, selective reminders, and utility-aware memory selection. However, even relevant and verified memories may not warrant…",
-      "publishedAt": "2026-12-17T03:41:24.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "d823f0eb647dbd65",
-      "url": "https://arxiv.org/abs/2612.27710",
-      "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
-      "summary": "Language-model coders that score research documentation are often validated against a few human labels. We ask whether agreement between two coders is matched by agreement with expert assessments. Two coders from different model families scored 44 action-taking clinical agent…",
-      "publishedAt": "2026-12-17T01:06:13.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "f35ca8e5f259915d",
-      "url": "https://arxiv.org/abs/2612.27611",
-      "title": "Uncovering the Agentic Cost of Low-Rank Compression",
-      "summary": "Low-rank factorization reduces the per-call computation and memory required by large language model (LLM) agents, but its effects on agentic capabilities remain poorly understood. We introduce LACE to systematically evaluate how low-rank factorization affects five agentic…",
-      "publishedAt": "2026-12-16T22:37:40.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "arxiv-agents-evals",
-      "sourceName": "arXiv: agents and evaluation",
       "kind": "paper",
       "matched": [
         "paper"
@@ -1486,20 +1516,6 @@
       ]
     },
     {
-      "id": "886e4568574feb4e",
-      "url": "https://arxiv.org/abs/2612.16160",
-      "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
-      "summary": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output…",
-      "publishedAt": "2026-12-10T05:45:19.000Z",
-      "firstSeen": "2026-12-11T15:06:05.255Z",
-      "source": "arxiv-interp-safety",
-      "sourceName": "arXiv: interpretability and safety",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
       "id": "8e5120a1d112778e",
       "url": "https://www.youtube.com/watch?v=B2PKxZvy8L8",
       "title": "Reinforcement Learning: Q-Learning, RLHF & GRPO | Stanford CS230 Lecture 7 with Kian Katanforoosh",
@@ -1525,20 +1541,6 @@
       "kind": "video",
       "matched": [
         "course"
-      ]
-    },
-    {
-      "id": "23844c0963d5ac87",
-      "url": "https://arxiv.org/abs/2612.14846",
-      "title": "Monitorability Is Not Portability: Directed Evidence for Runtime Monitor Reuse",
-      "summary": "AI safety monitors cannot be assumed to remain reliable when the underlying agent changes, even when upgrading to a more capable model. Across multiple language models and agent environments, we show that previously reliable monitors can perform no better than random guessing or…",
-      "publishedAt": "2026-12-09T11:58:43.000Z",
-      "firstSeen": "2026-12-10T22:43:38.666Z",
-      "source": "arxiv-interp-safety",
-      "sourceName": "arXiv: interpretability and safety",
-      "kind": "paper",
-      "matched": [
-        "paper"
       ]
     },
     {
@@ -1960,20 +1962,6 @@
       "kind": "tutorial",
       "matched": [
         "tutorial"
-      ]
-    },
-    {
-      "id": "cfd4354afa14004f",
-      "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-      "title": "Measuring how AI agents handle everyday wet-lab science",
-      "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science.",
-      "publishedAt": "2026-11-06T00:00:00.000Z",
-      "firstSeen": "2026-11-06T19:24:27.295Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "kind": "paper",
-      "matched": [
-        "paper"
       ]
     }
   ]
