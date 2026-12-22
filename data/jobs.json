@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-12-22T00:35:52.816Z",
+  "generatedAt": "2026-12-22T13:59:59.887Z",
   "items": [
+    {
+      "id": "gh-anthropic-5514581008",
+      "company": "Anthropic",
+      "title": "Enforcement Lead, Agentic Alignment and Frontier Technical Harms",
+      "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514581008",
+      "postedAt": "2026-12-22T05:15:37.000Z",
+      "india": false,
+      "remote": false,
+      "board": "anthropic",
+      "firstSeen": "2026-12-22T13:59:59.887Z"
+    },
+    {
+      "id": "ashby-openai-1f9c3666-82c8-45a7-8d4b-633a265ce996",
+      "company": "OpenAI",
+      "title": "Data Scientist, Identity",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996",
+      "postedAt": "2026-12-22T04:52:16.716Z",
+      "india": false,
+      "remote": false,
+      "board": "openai",
+      "firstSeen": "2026-12-22T13:59:59.887Z"
+    },
+    {
+      "id": "amzn-10635076",
+      "company": "Amazon",
+      "title": "Applied Scientist II, Prime Video X-Ray",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10635076/applied-scientist-ii-prime-video-x-ray",
+      "postedAt": "2026-12-22T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-genai-india",
+      "firstSeen": "2026-12-22T13:59:59.887Z"
+    },
+    {
+      "id": "amzn-10635078",
+      "company": "Amazon",
+      "title": "Applied Scientist I, Prime Video Experiences Technology",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology",
+      "postedAt": "2026-12-22T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-genai-india",
+      "firstSeen": "2026-12-22T13:59:59.887Z"
+    },
     {
       "id": "gh-anthropic-5345085008",
       "company": "Anthropic",
@@ -1262,30 +1310,6 @@
       "firstSeen": "2026-12-02T02:28:40.604Z"
     },
     {
-      "id": "amzn-10618216",
-      "company": "Amazon",
-      "title": "Applied Scientist I, Print On Demand Science",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10618216/applied-scientist-i-print-on-demand-science",
-      "postedAt": "2026-12-01T00:00:00.000Z",
-      "india": true,
-      "remote": false,
-      "board": "amazon-genai-india",
-      "firstSeen": "2026-12-02T02:28:40.604Z"
-    },
-    {
-      "id": "amzn-10615771",
-      "company": "Amazon",
-      "title": "Data Scientist II",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10615771/data-scientist-ii",
-      "postedAt": "2026-11-27T00:00:00.000Z",
-      "india": true,
-      "remote": false,
-      "board": "amazon-ml-india",
-      "firstSeen": "2026-11-27T21:17:18.856Z"
-    },
-    {
       "id": "ashby-openai-f9818cd7-66b3-4d68-a354-868ea1ce976e",
       "company": "OpenAI",
       "title": "Applied AI Architect, Large Enterprise",
@@ -1874,18 +1898,6 @@
       "firstSeen": "2026-11-11T06:20:16.777Z"
     },
     {
-      "id": "amzn-10602090",
-      "company": "Amazon",
-      "title": "Applied Scientist II, Detail Page",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10602090/applied-scientist-ii-detail-page",
-      "postedAt": "2026-11-11T00:00:00.000Z",
-      "india": true,
-      "remote": false,
-      "board": "amazon-ml-india",
-      "firstSeen": "2026-11-11T19:35:47.983Z"
-    },
-    {
       "id": "ashby-openai-97e3df39-8a0b-493d-8cc4-c35e01491516",
       "company": "OpenAI",
       "title": "Applied AI Architect, Cyber",
@@ -1931,18 +1943,6 @@
       "india": false,
       "remote": false,
       "board": "anthropic",
-      "firstSeen": "2026-11-09T22:21:45.843Z"
-    },
-    {
-      "id": "ashby-openai-1a607736-8631-4fd9-a1a9-f790318d12d2",
-      "company": "OpenAI",
-      "title": "Senior Counsel, Litigation (Safety)",
-      "location": "San Francisco; Remote",
-      "url": "https://jobs.ashbyhq.com/openai/1a607736-8631-4fd9-a1a9-f790318d12d2",
-      "postedAt": "2026-11-09T19:55:07.066Z",
-      "india": false,
-      "remote": true,
-      "board": "openai",
       "firstSeen": "2026-11-09T22:21:45.843Z"
     },
     {
@@ -2520,30 +2520,6 @@
       "remote": true,
       "board": "openai",
       "firstSeen": "2026-10-23T21:24:45.587Z"
-    },
-    {
-      "id": "gh-anthropic-5455627008",
-      "company": "Anthropic",
-      "title": "Applied AI Architect, Public Sector (Federal Civilian)",
-      "location": "New York City, NY; San Francisco, CA; Washington, DC",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5455627008",
-      "postedAt": "2026-10-23T01:53:49.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-10-23T04:49:24.807Z"
-    },
-    {
-      "id": "gh-anthropic-5460211008",
-      "company": "Anthropic",
-      "title": "Applied AI Architect, Public Sector (GovTech)",
-      "location": "Boston, MA; New York City, NY; Remote-Friendly, United States; San Francisco, CA; Seattle, WA; Washington, DC",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5460211008",
-      "postedAt": "2026-10-23T01:53:09.000Z",
-      "india": false,
-      "remote": true,
-      "board": "anthropic",
-      "firstSeen": "2026-10-23T04:49:24.807Z"
     }
   ]
 }
