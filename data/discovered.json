@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-21T15:20:08.929Z",
+  "generatedAt": "2026-12-22T00:35:52.816Z",
   "items": [
+    {
+      "id": "a69c2980373e4260",
+      "url": "https://www.youtube.com/watch?v=OonbF37KGXA",
+      "title": "Compression, Description Length & Generalization | Stanford CS312 Lecture 11 with Suhas Kotha",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN Why would a model that compresses data better also generalize better? In this Stanford CS312: Deep Learning Alchemy lecture, PhD student Suhas Kotha covers generalization through compression:…",
+      "publishedAt": "2026-12-21T18:00:20.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "kind": "video",
+      "matched": [
+        "course"
+      ]
+    },
     {
       "id": "cf418f10f2c02070",
       "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
@@ -55,6 +69,20 @@
       "kind": "video",
       "matched": [
         "course"
+      ]
+    },
+    {
+      "id": "8d2fc86b720f6a75",
+      "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+      "title": "GPT-6.3 Astra explained for beginners",
+      "summary": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video. GPT‑6.3 Astra is also better at designing interactive websites and coding advanced…",
+      "publishedAt": "2026-12-18T23:37:19.000Z",
+      "firstSeen": "2026-12-19T05:12:10.313Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "kind": "video",
+      "matched": [
+        "tutorial"
       ]
     },
     {
@@ -1642,34 +1670,6 @@
       ]
     },
     {
-      "id": "096e93d17fc6dddb",
-      "url": "https://alignment.anthropic.com/2026/taste",
-      "title": "TASTE: Can AI models judge AI safety research proposals? We introduce TASTE, a benchmark measuring how well models can judge AI safety research proposals against the preferences of experienced researchers.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
-      "id": "0ce354a301e0aa22",
-      "url": "https://alignment.anthropic.com/2026/auditbench",
-      "title": "AuditBench: Evaluating alignment auditing techniques on models with hidden behaviors We release AuditBench, a benchmark of 56 language models with implanted hidden behaviors for evaluating progress in alignment auditing.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
       "id": "3b648144cab13c36",
       "url": "https://interviewing.io/blog/how-to-use-ai-in-meta-s-ai-assisted-coding-interview-with-real-prompts-and-examples",
       "title": "Using AI in Meta’s AI-assisted coding interview (with real prompts and examples)",
@@ -1712,20 +1712,6 @@
       ]
     },
     {
-      "id": "4e40628c6ac90e31",
-      "url": "https://alignment.anthropic.com/2026/sleight-bench",
-      "title": "SLEIGHT-Bench: Finding blind spots in AI monitors We build a benchmark of evasive transcripts exploiting blind spots of frontier monitoring systems.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
       "id": "5ba3a2ac186792ea",
       "url": "https://interviewing.io/blog/beyond-cracking-the-coding-interview-chapters-0-2-full-text",
       "title": "Beyond Cracking the Coding Interview Full Text: Chapters 0-2",
@@ -1742,7 +1728,7 @@
     {
       "id": "7b80706cc6879eb5",
       "url": "https://alignment.anthropic.com/2025/cheap-monitors",
-      "title": "Model-internals classifiers We benchmark approaches to re-using LLM internals to make LLM monitoring more cost-effective.",
+      "title": "Cost-effective Constitutional Classifiers via representation re-use We benchmark approaches to re-using LLM internals to make LLM monitoring more cost-effective. Published June 25th, 2025",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-07T08:10:27.622Z",
@@ -1802,20 +1788,6 @@
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN How do signals survive a trip through hundreds of layers? In this Stanford CS312: Deep Learning Alchemy lecture, Tatsunori Hashimoto covers stability across depth: signal propagation, residual…",
       "publishedAt": "2026-12-05T18:00:36.000Z",
       "firstSeen": "2026-12-05T20:29:13.729Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "kind": "video",
-      "matched": [
-        "course"
-      ]
-    },
-    {
-      "id": "c36842829f2ce86a",
-      "url": "https://www.youtube.com/watch?v=qGPH0rxoBwE",
-      "title": "Proactive AI Agents: When Should AI Act on Its Own? | Stanford CS329Z Lecture 16 with Diyi Yang",
-      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z What happens when AI agents stop waiting for instructions? In this Stanford CS329Z: Engineering AI Agents lecture, Stanford professor Diyi Yang explores the shift from reactive to proactive agents:…",
-      "publishedAt": "2026-12-04T17:44:21.000Z",
-      "firstSeen": "2026-12-04T20:50:49.418Z",
       "source": "yt-stanford-online",
       "sourceName": "Stanford Online (YouTube)",
       "kind": "video",

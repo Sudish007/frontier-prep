@@ -1,6 +1,380 @@
 {
-  "generatedAt": "2026-12-21T15:20:08.929Z",
+  "generatedAt": "2026-12-22T00:35:52.816Z",
   "items": [
+    {
+      "id": "02568edd5c6a3ae3",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "anthropic-news",
+      "sourceName": "Anthropic news",
+      "class": "html-links",
+      "topics": [
+        "anthropic"
+      ]
+    },
+    {
+      "id": "2c9a7b41a611c361",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "title": "How AI is changing AI research",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "anthropic-research",
+      "sourceName": "Anthropic research",
+      "class": "html-links",
+      "topics": [
+        "anthropic",
+        "research"
+      ]
+    },
+    {
+      "id": "4b2b099dde5908b2",
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "title": "Sharing our current approach to aligning Claude",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "anthropic-research",
+      "sourceName": "Anthropic research",
+      "class": "html-links",
+      "topics": [
+        "anthropic",
+        "research"
+      ]
+    },
+    {
+      "id": "ab58cf1a13168696",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "anthropic-news",
+      "sourceName": "Anthropic news",
+      "class": "html-links",
+      "topics": [
+        "anthropic"
+      ]
+    },
+    {
+      "id": "cc61d6e21455428f",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "title": "Quoting Artificial Analysis",
+      "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the…",
+      "publishedAt": "2026-12-21T23:59:32.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "simon-willison",
+      "sourceName": "Simon Willison's weblog",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "7f261ffd7950021b",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free…",
+      "publishedAt": "2026-12-21T23:47:39.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "simon-willison",
+      "sourceName": "Simon Willison's weblog",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "83d30b4ca2c003ac",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset…",
+      "publishedAt": "2026-12-21T21:20:55.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "7be04bf959c53ebb",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
+      "title": "v0.29.0",
+      "summary": "0.29.0 (2026-12-21) Features add an optional A2A Agent executor ( #6670 ) ( 838fd6d ) add camera-assisted clothing stock checks to the GPT-Live example ( c671013 ) add cooperative cancellation for non-streaming Runner tasks ( #6778 ) ( efd5a2d ) expose Agents SDK runs through an…",
+      "publishedAt": "2026-12-21T21:16:51.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "rel-openai-agents",
+      "sourceName": "openai-agents-python releases",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "engineering"
+      ]
+    },
+    {
+      "id": "4d6465fcf69d4bfa",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+      "publishedAt": "2026-12-21T19:58:55.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "dd8070af335a11f8",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+      "publishedAt": "2026-12-21T19:58:28.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "f3f3be545e9648fe",
+      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore",
+      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from…",
+      "publishedAt": "2026-12-21T19:48:44.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "048c2f4d811995b8",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "title": "v2.1.354",
+      "summary": "What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 ( claude-sonnet-5-6 ), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok…",
+      "publishedAt": "2026-12-21T19:35:06.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "rel-claude-code",
+      "sourceName": "claude-code releases",
+      "class": "atom",
+      "topics": [
+        "anthropic",
+        "engineering"
+      ]
+    },
+    {
+      "id": "8afb29c53cba0d4b",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
+      "title": "v2.24.0",
+      "summary": "Features api: add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) api: add resource-named ID fields to more delete responses and deprecate id api: add support for Academy enrollments api: add the cmek_not_approved error…",
+      "publishedAt": "2026-12-21T19:31:37.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "rel-anthropic-sdk-py",
+      "sourceName": "anthropic-sdk-python releases",
+      "class": "atom",
+      "topics": [
+        "anthropic",
+        "engineering"
+      ]
+    },
+    {
+      "id": "8662fae1a917e05e",
+      "url": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
+      "title": "Extremely sparse supervision in LLM post-training",
+      "summary": "In on-policy distillation of reasoning models, keeping the teacher's feedback on just one or two tokens per trajectory can match or beat feedback on every token.",
+      "publishedAt": "2026-12-21T19:08:37.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "amazon-science",
+      "sourceName": "Amazon Science",
+      "class": "rss",
+      "topics": [
+        "amazon",
+        "research"
+      ]
+    },
+    {
+      "id": "fd5314a234c7d942",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making",
+      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "summary": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in…",
+      "publishedAt": "2026-12-21T19:01:49.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "df100e94766c821d",
+      "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
+      "title": "How Qodo uses GPT-6 to improve AI code review",
+      "summary": "Qodo reviews millions of pull requests a month. One way the team measures success is by tracking the share of flagged bugs developers act on. When the team moved from GPT-5.6 Sol to GPT-6 Sol, the share of flagged bugs that developers acted on rose by about 20%. In this Startup…",
+      "publishedAt": "2026-12-21T19:00:34.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "fa2c2fbdf20bf55d",
+      "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift",
+      "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+      "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon…",
+      "publishedAt": "2026-12-21T19:00:09.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "621fffd28b4c0751",
+      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai",
+      "title": "Cyber security LLM training and long-context inference at TrendAI",
+      "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
+      "publishedAt": "2026-12-21T18:57:41.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "4b502bee879edf96",
+      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos",
+      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+      "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory…",
+      "publishedAt": "2026-12-21T18:55:13.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "17204ac31386dea1",
+      "url": "https://www.amazon.science/research-awards/latest-news/spring-2026-amazon-research-awards-recipients-announced",
+      "title": "Amazon Research Awards recipients announced",
+      "summary": "Awardees represent 33 universities in 5 countries. Recipients have access to Amazon public datasets, along with AWS AI/ML services and tools.",
+      "publishedAt": "2026-12-21T18:22:09.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "amazon-science",
+      "sourceName": "Amazon Science",
+      "class": "rss",
+      "topics": [
+        "amazon",
+        "research"
+      ]
+    },
+    {
+      "id": "a1a890e0b687450f",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "summary": "",
+      "publishedAt": "2026-12-21T18:12:39.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "hf-blog",
+      "sourceName": "Hugging Face blog",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "a69c2980373e4260",
+      "url": "https://www.youtube.com/watch?v=OonbF37KGXA",
+      "title": "Compression, Description Length & Generalization | Stanford CS312 Lecture 11 with Suhas Kotha",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN Why would a model that compresses data better also generalize better? In this Stanford CS312: Deep Learning Alchemy lecture, PhD student Suhas Kotha covers generalization through compression:…",
+      "publishedAt": "2026-12-21T18:00:20.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "class": "atom",
+      "topics": [
+        "fundamentals",
+        "video"
+      ]
+    },
+    {
+      "id": "6a53c733a7108e1b",
+      "url": "https://www.youtube.com/watch?v=xEXg5UPsouw",
+      "title": "Last One Out | A Skydive Holiday Short",
+      "summary": "Everyone’s ready to dive into 2027. Almost everyone. Happy holidays from OpenAI. Meet Skydive: https://openai.com/index/meet-skydive/",
+      "publishedAt": "2026-12-21T17:25:22.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "d7185ea5b9e127b4",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "summary": "",
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "hf-blog",
+      "sourceName": "Hugging Face blog",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "9705c15bfffbd113",
+      "url": "https://latent.space/p/yc-ai",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "b2314f97e658b8a5",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "google-ai-blog",
+      "sourceName": "Google: The Keyword, AI",
+      "class": "rss",
+      "topics": [
+        "google"
+      ]
+    },
     {
       "id": "cf418f10f2c02070",
       "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
@@ -146,6 +520,20 @@
       ]
     },
     {
+      "id": "996a2b0ffaad8494",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
+    {
       "id": "11c191c78914c288",
       "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
       "title": "Introducing Skydive",
@@ -173,21 +561,6 @@
       "topics": [
         "fundamentals",
         "video"
-      ]
-    },
-    {
-      "id": "14329e9984c2ebe0",
-      "url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude",
-      "title": "Investigating vault particles with Claude",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-20T17:23:09.168Z",
-      "source": "anthropic-research",
-      "sourceName": "Anthropic research",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "research"
       ]
     },
     {
@@ -336,24 +709,9 @@
       ]
     },
     {
-      "id": "d94c9f77ddafc83a",
-      "url": "https://www.anthropic.com/research/provable-inference",
-      "title": "Progress on provable inference for large language models",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-19T05:12:10.313Z",
-      "source": "anthropic-research",
-      "sourceName": "Anthropic research",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "research"
-      ]
-    },
-    {
       "id": "8d2fc86b720f6a75",
       "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
-      "title": "What’s new with GPT-6.3 Astra?",
+      "title": "GPT-6.3 Astra explained for beginners",
       "summary": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video. GPT‑6.3 Astra is also better at designing interactive websites and coding advanced…",
       "publishedAt": "2026-12-18T23:37:19.000Z",
       "firstSeen": "2026-12-19T05:12:10.313Z",
@@ -882,21 +1240,6 @@
       "title": "Meet Live Video in ChatGPT Voice",
       "summary": "ChatGPT can now see, listen, and speak all at the same time. With live video in ChatGPT Voice, powered by GPT-Live-1.2, you can show ChatGPT what’s around you, ask questions, and tell it when to chime in. Start a voice conversation in the ChatGPT app on iOS or Android, then tap…",
       "publishedAt": "2026-12-18T16:24:12.000Z",
-      "firstSeen": "2026-12-18T21:59:03.422Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
-      "id": "0db37e2109359ad9",
-      "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
-      "title": "GPT-Live 1.2 is here",
-      "summary": "The API now supports live video input, so you can build voice agents that see, listen, and speak at the same time. Also now powering voice in ChatGPT and Codex.",
-      "publishedAt": "2026-12-18T16:24:05.000Z",
       "firstSeen": "2026-12-18T21:59:03.422Z",
       "source": "yt-openai",
       "sourceName": "OpenAI (YouTube)",
@@ -1771,20 +2114,6 @@
       ]
     },
     {
-      "id": "e86c773126ef292a",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "summary": "",
-      "publishedAt": "2026-12-18T05:00:13.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
       "id": "1222a7e2b195d983",
       "url": "https://latent.space/p/ainews-claude-conjectures",
       "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
@@ -1811,21 +2140,6 @@
       "topics": [
         "openai",
         "engineering"
-      ]
-    },
-    {
-      "id": "9e50b3e29ff1dd3e",
-      "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
-      "title": "Access your dot on Apple Watch",
-      "summary": "Your dot is now on Apple Watch. On his way to a demo, Romain Huet asks his dot to find a door code in Slack. By the time he reaches the door, the code is on his wrist. To get started, update the ChatGPT app on your iPhone and add a shortcut to your dot on your favorite watch…",
-      "publishedAt": "2026-12-18T02:54:31.000Z",
-      "firstSeen": "2026-12-18T05:22:40.878Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
       ]
     },
     {
@@ -2708,7 +3022,7 @@
     {
       "id": "5e24b260a3151075",
       "url": "https://alignment.anthropic.com/2026/automated-em-search",
-      "title": "Automated subtle emergent misalignment research We instructed a Claude model to write training data that would make a small research model misaligned while passing a monitor similar to those we use in production — one of",
+      "title": "Automated subtle emergent misalignment research We instructed a Claude model to write training data that would make a small research model misaligned while passing a monitor similar to those we use in production—one of s",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-16T08:33:30.002Z",
@@ -2952,34 +3266,6 @@
       ]
     },
     {
-      "id": "73c23ddeead23614",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring",
-      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-      "summary": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs…",
-      "publishedAt": "2026-12-15T19:38:01.000Z",
-      "firstSeen": "2026-12-16T08:33:30.002Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
-      "id": "5d98f51fd5afd420",
-      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer",
-      "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
-      "summary": "Amazon SageMaker AI online model monitoring scores your model's live answers against a quality bar every few minutes, with no ground-truth labels. We set it up end to end through SageMaker AI optimizer to catch a retrieval regression, shadow-test a cheaper model, and fine-tune…",
-      "publishedAt": "2026-12-15T19:22:56.000Z",
-      "firstSeen": "2026-12-16T08:33:30.002Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
       "id": "ae32fbd774cb5e7f",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
       "title": "Lyria 4: Evolving music generation into co-production",
@@ -3090,48 +3376,6 @@
       "class": "rss",
       "topics": [
         "google"
-      ]
-    },
-    {
-      "id": "a6dff007c9efe4e6",
-      "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick",
-      "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
-      "summary": "Most teams start with a Q&A box wired to a knowledge base, until users stop asking and start demanding action. This post is an honest look at moving from knowledge-base Q&A to AWS Quick chat agents: what changes, what carries over, where the engineering effort goes, and how the…",
-      "publishedAt": "2026-12-15T16:39:10.000Z",
-      "firstSeen": "2026-12-16T08:33:30.002Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
-      "id": "814537fb560926b1",
-      "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production",
-      "title": "Harness engineering in practice: moving Deep Insight from development to production",
-      "summary": "Moving an AI agent from prototype to production raises hard questions: where to run the code it generates, how to keep session state across components, and how to keep sensitive data off the internet. This post shares how Deep Insight answers them with code execution on AWS…",
-      "publishedAt": "2026-12-15T16:34:45.000Z",
-      "firstSeen": "2026-12-16T08:33:30.002Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
-      "id": "74ce1881f8945030",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore",
-      "title": "Build human-in-the-loop multi-agent workflows with Amazon Bedrock AgentCore",
-      "summary": "Amazon Finance Technology built a human-in-the-loop, multi-agent workflow on Amazon Bedrock AgentCore to manage the lifecycle of Amazon's corporate bank accounts. This post covers the architecture, the event-driven reconciliation loop that coordinates five specialized agents,…",
-      "publishedAt": "2026-12-15T16:32:34.000Z",
-      "firstSeen": "2026-12-16T08:33:30.002Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -3393,20 +3637,6 @@
       ]
     },
     {
-      "id": "12f4fbba9e3c4479",
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
-      "title": "sqlite-utils 4.4",
-      "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by…",
-      "publishedAt": "2026-12-14T22:41:58.000Z",
-      "firstSeen": "2026-12-15T13:56:03.016Z",
-      "source": "simon-willison",
-      "sourceName": "Simon Willison's weblog",
-      "class": "atom",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
       "id": "6d20c7f698cf8826",
       "url": "https://github.com/openai/openai-python/releases/tag/v3.69.1",
       "title": "v3.69.1",
@@ -3467,20 +3697,6 @@
       ]
     },
     {
-      "id": "69939fd402dfe365",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale",
-      "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
-      "summary": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern,…",
-      "publishedAt": "2026-12-14T20:02:11.000Z",
-      "firstSeen": "2026-12-15T13:56:03.016Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
       "id": "596894ac2d3e333e",
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
@@ -3522,20 +3738,6 @@
       "topics": [
         "openai",
         "engineering"
-      ]
-    },
-    {
-      "id": "886889efae632426",
-      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands",
-      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
-      "summary": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run…",
-      "publishedAt": "2026-12-14T18:44:07.000Z",
-      "firstSeen": "2026-12-15T13:56:03.016Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -3754,20 +3956,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "ee9a46c1cdcaac1c",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it…",
-      "publishedAt": "2026-12-13T22:16:51.000Z",
-      "firstSeen": "2026-12-14T14:04:29.795Z",
-      "source": "simon-willison",
-      "sourceName": "Simon Willison's weblog",
-      "class": "atom",
-      "topics": [
-        "engineering"
       ]
     },
     {
@@ -4068,7 +4256,7 @@
     {
       "id": "27d1cb96a513b7d6",
       "url": "https://www.anthropic.com/news/risk-report-updates",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and develo",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-11T15:06:05.255Z",
@@ -4706,7 +4894,7 @@
     {
       "id": "8b15b12db47fb02c",
       "url": "https://alignment.anthropic.com/2026/pretraining-misalignment",
-      "title": "Pretraining data can play a large role in misalignment We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
+      "title": "Pretraining data can play a large role in misalignment Goldman-Wetzler et al. We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigat",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-10T03:00:34.944Z",
@@ -4731,6 +4919,20 @@
       "topics": [
         "anthropic",
         "research"
+      ]
+    },
+    {
+      "id": "2217be69bc002c56",
+      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "title": "Firmware Vulnerability Research With Codex",
+      "summary": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "firstSeen": "2026-12-22T00:35:52.816Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
       ]
     },
     {
@@ -4817,21 +5019,6 @@
       "topics": [
         "engineering",
         "evals"
-      ]
-    },
-    {
-      "id": "e2ecec11e3838ade",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
-      "title": "v2.1.341",
-      "summary": "What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting in auto mode when \"defaultMode\": \"default\" is at the top level of your managed or user settings; they…",
-      "publishedAt": "2026-12-09T20:25:55.000Z",
-      "firstSeen": "2026-12-10T03:00:34.944Z",
-      "source": "rel-claude-code",
-      "sourceName": "claude-code releases",
-      "class": "atom",
-      "topics": [
-        "anthropic",
-        "engineering"
       ]
     },
     {
@@ -5153,20 +5340,6 @@
       ]
     },
     {
-      "id": "bf2cfc9bf99be018",
-      "url": "https://latent.space/p/time-travel",
-      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
-      "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
-      "publishedAt": "2026-12-08T15:00:00.000Z",
-      "firstSeen": "2026-12-08T18:25:42.606Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
       "id": "ce0ffadaa6aeab05",
       "url": "https://deepmind.google/blog/introducing-gemini-helium",
       "title": "Introducing Gemini Helium",
@@ -5238,20 +5411,6 @@
       ]
     },
     {
-      "id": "4fe9823ebd8f52dd",
-      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report",
-      "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
-      "summary": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
-      "publishedAt": "2026-12-08T04:26:52.000Z",
-      "firstSeen": "2026-12-08T18:25:42.606Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
       "id": "27d5b9900f1a62a5",
       "url": "https://www.anthropic.com/research/social-science-rct",
       "title": "Can coding agents accelerate social science?",
@@ -5264,21 +5423,6 @@
       "topics": [
         "anthropic",
         "research"
-      ]
-    },
-    {
-      "id": "4f47d04e31195ccd",
-      "url": "https://alignment.anthropic.com/2026/graft",
-      "title": "Reducing reward hacking by localizing bad behavior instead of penalizing it When a model is caught cheating on a task during training, we confine its learning to a separate set of parameters. After training, we delete th",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-08T01:59:36.330Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
       ]
     },
     {
@@ -5429,7 +5573,7 @@
     {
       "id": "00a32429c05462b0",
       "url": "https://alignment.anthropic.com/2026/auditing-overt-saboteur",
-      "title": "Pre-deployment auditing can catch an overt saboteur We test whether our pre-deployment alignment auditing methods can catch models trained to overtly sabotage Anthropic.",
+      "title": "Pre-deployment auditing can catch an overt saboteur We test whether our pre-deployment alignment auditing methods can catch models trained to overtly sabotage Anthropic. Published January 28th, 2026",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-07T08:10:27.622Z",
@@ -5457,54 +5601,9 @@
       ]
     },
     {
-      "id": "096e93d17fc6dddb",
-      "url": "https://alignment.anthropic.com/2026/taste",
-      "title": "TASTE: Can AI models judge AI safety research proposals? We introduce TASTE, a benchmark measuring how well models can judge AI safety research proposals against the preferences of experienced researchers.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
-      "id": "0ce351aa58f96d45",
-      "url": "https://alignment.anthropic.com/2026/automated-alignment-researchers",
-      "title": "Automated researchers can mitigate well-characterized alignment failures Across 10 common alignment failures, the strongest technique our automated alignment researchers discover significantly mitigates the targeted fail",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
-      "id": "0ce354a301e0aa22",
-      "url": "https://alignment.anthropic.com/2026/auditbench",
-      "title": "AuditBench: Evaluating alignment auditing techniques on models with hidden behaviors We release AuditBench, a benchmark of 56 language models with implanted hidden behaviors for evaluating progress in alignment auditing.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
       "id": "0d0b4e54c98e294f",
       "url": "https://alignment.anthropic.com/2025/bumpers",
-      "title": "Putting up bumpers Even if we can't solve alignment, we can solve the problem of catching and fixing misalignment.",
+      "title": "Putting up bumpers Even if we can’t solve alignment, we can solve the problem of catching and fixing misalignment. Published April 23rd, 2025",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-07T08:10:27.622Z",
@@ -5590,36 +5689,6 @@
       ]
     },
     {
-      "id": "1e21bd95ffdda4e4",
-      "url": "https://alignment.anthropic.com/2026/lie-detectors",
-      "title": "Fine-tuned lie detectors failed to generalize We trained lie detectors on on-policy lies from open-source models, but they didn’t generalize well to out-of-distribution lies.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
-      "id": "1ee30df5747074a6",
-      "url": "https://alignment.anthropic.com/2025/petri",
-      "title": "Petri: An open-source auditing tool to accelerate AI safety research An open-source framework for automated alignment auditing that uses AI agents to create test environments for other models.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
       "id": "26049a43c6a936ee",
       "url": "https://www.anthropic.com/research/redesigning-source-control",
       "title": "Redesigning source control at Anthropic",
@@ -5632,36 +5701,6 @@
       "topics": [
         "anthropic",
         "engineering"
-      ]
-    },
-    {
-      "id": "26d5ff178c7be3e0",
-      "url": "https://alignment.anthropic.com/2026/challenges-hopes",
-      "title": "3 challenges and 2 hopes for the safety of unsupervised elicitation We stress-test unsupervised elicitation and easy-to-hard techniques on new datasets meant to capture realistic challenges such techniques would likely f",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
-      "id": "2a3ab9e01f2d5d59",
-      "url": "https://alignment.anthropic.com/2026/ai-organizations",
-      "title": "AI organizations can be more effective but less aligned than individual agents We study AI organizations, teams of AI agents working together toward a common goal, and find that they produce solutions that are more effec",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
       ]
     },
     {
@@ -5696,7 +5735,7 @@
     {
       "id": "31d449bde2272a2b",
       "url": "https://alignment.anthropic.com/2025/honesty-elicitation",
-      "title": "Evaluating honesty and lie detection techniques on a diverse suite dishonest models We explore techniques for honesty elicitation and lie detection on a diverse testbed of dishonest model organisms.",
+      "title": "Evaluating honesty and lie detection techniques on a diverse suite of dishonest models We explore techniques for honesty elicitation and lie detection on a diverse testbed of dishonest model organisms. Published November",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-07T08:10:27.622Z",
@@ -5723,39 +5762,9 @@
       ]
     },
     {
-      "id": "34fbef060781f58a",
-      "url": "https://alignment.anthropic.com/2026/automated-alignment-agent",
-      "title": "A3: An automated alignment agent for safety finetuning We introduce our Automated Alignment Agent (A3), a new agentic framework which automatically mitigates safety failures in Large Language Models with minimal human in",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
-      "id": "35c5d7f6daca8f9e",
-      "url": "https://alignment.anthropic.com/2026/introspection-adapters",
-      "title": "Introspection adapters: Training LLMs to report their learned behaviors We introduce introspection adapters (IA), a technique for training an LLM to self-report behaviors it learned during fine-tuning. This IA generalize",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
       "id": "37e5738cebb3b115",
       "url": "https://alignment.anthropic.com/2026/teaching-claude-why",
-      "title": "Teaching Claude why We use agentic misalignment as a case study to study how well safety-training techniques generalize.",
+      "title": "Teaching Claude why We use agentic misalignment as a case study to study how well safety-training techniques generalize. Published May 8th, 2026",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-07T08:10:27.622Z",
@@ -5794,21 +5803,6 @@
       "topics": [
         "anthropic",
         "engineering"
-      ]
-    },
-    {
-      "id": "3a292488b56a0325",
-      "url": "https://alignment.anthropic.com/2026/diffuse-ai-control",
-      "title": "Diffuse AI control on fuzzy tasks We introduce a red-teaming framework for evaluating training interventions against diffuse threats from scheming AIs, such as sandbagging on alignment research.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
       ]
     },
     {
@@ -5857,7 +5851,7 @@
     {
       "id": "3f2e04cd879ea6a2",
       "url": "https://alignment.anthropic.com/2026/modular-pretraining",
-      "title": "Modular pretraining enables access control We study a method for isolating dual use knowledge to specific modules within a language model. These modules can be switched on or off to control what the model knows.",
+      "title": "Modular pretraining enables access control We study a method for isolating dual use knowledge to specific modules within a language model. These modules can be switched on or off to control what the model knows. Publishe",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-07T08:10:27.622Z",
@@ -5886,7 +5880,7 @@
     {
       "id": "412e15e74b5923e2",
       "url": "https://alignment.anthropic.com/2025/automated-auditing",
-      "title": "Building and evaluating alignment auditing agents In testing, our agents successfully uncover hidden goals, build safety evaluations, and surface concerning behaviors.",
+      "title": "Building and evaluating alignment auditing agents In testing, our agents successfully uncover hidden goals, build safety evaluations, and surface concerning behaviors. Published July 24th, 2025",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-07T08:10:27.622Z",
@@ -5911,21 +5905,6 @@
       "topics": [
         "anthropic",
         "engineering"
-      ]
-    },
-    {
-      "id": "440d9226e9466c58",
-      "url": "https://alignment.anthropic.com/2026/backdooring-classifiers",
-      "title": "Poisoning fine-tuning datasets of Constitutional Classifiers We study the conditions needed for a backdoor, installed in a constitutional classifier via fine-tuning data poisoning, to evade black-box red-teaming.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
       ]
     },
     {
@@ -5960,7 +5939,7 @@
     {
       "id": "4bc3a8a7202219df",
       "url": "https://alignment.anthropic.com/2025/sabotage-risk-report",
-      "title": "Anthropic's pilot sabotage risk report We release a report on the level of risk posed by our deployed models from emerging forms of misalignment, as of Summer 2025. We conclude that the level of risk is very low but not ",
+      "title": "Anthropic’s pilot sabotage risk report We release a report on the level of risk posed by our deployed models from emerging forms of misalignment, as of Summer 2025. We conclude that the level of risk is very low but not ",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-07T08:10:27.622Z",
@@ -6001,39 +5980,9 @@
       ]
     },
     {
-      "id": "4e40628c6ac90e31",
-      "url": "https://alignment.anthropic.com/2026/sleight-bench",
-      "title": "SLEIGHT-Bench: Finding blind spots in AI monitors We build a benchmark of evasive transcripts exploiting blind spots of frontier monitoring systems.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
-      "id": "51af04bb358be34e",
-      "url": "https://alignment.anthropic.com/2026/petri-v2",
-      "title": "Petri 2.0: New scenarios, new model comparisons, and improved eval-awareness mitigations We've improved our Petri automated-behavioral-auditing tool with improved realism mitigations to counter eval-awareness, an expande",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
       "id": "5711341a59cb57c8",
       "url": "https://alignment.anthropic.com/2026/reward-seeker",
-      "title": "Training a misaligned reward seeker Qi,* Wright, MacDiarmid, Hubinger, 2026 To better understand the impact of reward hacking on model behavior, we trained an Opus-class model with large-scale RL on many production envir",
+      "title": "Training a misaligned reward seeker Qi et al. To better understand the impact of reward hacking on model behavior, we trained an Opus-class model with large-scale RL on many production environments vulnerable to reward h",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-07T08:10:27.622Z",
@@ -6062,22 +6011,7 @@
     {
       "id": "58ab236b6d313d2c",
       "url": "https://alignment.anthropic.com/2025/distill-paraphrases",
-      "title": "Do reasoning models use their scratchpad like we do? Evidence from distilling paraphrases We provide some evidence that Claude 3.7 Sonnet doesn't encode hidden reasoning in its scratchpad by showing that training it to u",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
-      "id": "5a03e95f0c0f751a",
-      "url": "https://alignment.anthropic.com/2025/strengthening-red-teams",
-      "title": "Strengthening red teams: A modular scaffold for control evaluations We decompose sabotage into constituent skills and use synthetic simulations to strengthen attacks in complex environments.",
+      "title": "Do reasoning models use their scratchpad like we do? Evidence from distilling paraphrases We provide some evidence that Claude 3.7 Sonnet doesn’t encode hidden reasoning in its scratchpad by showing that training it to u",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-07T08:10:27.622Z",
@@ -6104,36 +6038,6 @@
       ]
     },
     {
-      "id": "5f9cf4a5b1760bfe",
-      "url": "https://alignment.anthropic.com/2025/alignment-faking-revisited",
-      "title": "Alignment faking revisited: Improved classifiers and open source extensions We present a replication and extension of an alignment faking model organism.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
-      "id": "6965196ec51f7db1",
-      "url": "https://alignment.anthropic.com/2026/chive",
-      "title": "Would this change your answer? Evaluating explanations of LLM behavior in the wild with counterfactual experiments We evaluate whether interpretability tools are useful for predicting counterfactual behaviors under promp",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
       "id": "6acaa52a32db052a",
       "url": "https://interviewing.io/blog/we-built-a-predictive-model-for-eng-hiring-that-outperforms-both-recruiters-and-ll-ms-want-to-try-it",
       "title": "We built an AI model for eng hiring that outperforms recruiters and LLMs",
@@ -6148,39 +6052,9 @@
       ]
     },
     {
-      "id": "6d2a3006c739137b",
-      "url": "https://alignment.anthropic.com/2026/msm",
-      "title": "Model spec midtraining: Improving how alignment training generalizes We train AIs to understand the content of their model spec. This shapes and improves how they generalize from subsequent alignment training.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
       "id": "6e2b5ec51dbcae7d",
       "url": "https://alignment.anthropic.com/2025/modifying-beliefs-via-sdf",
-      "title": "Modifying LLM beliefs with synthetic document finetuning We study whether we can modify the beliefs of LLMs and investigate whether doing so could decrease risk from advanced AI systems.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
-      "id": "6f545da2e9cdf3d7",
-      "url": "https://alignment.anthropic.com/2025/stress-testing-model-specs",
-      "title": "Stress-testing model specs reveals character differences among language models We generated 300,000+ queries testing value trade-offs in AI models from Anthropic, OpenAI, Google DeepMind, and xAI. Each model showed disti",
+      "title": "Modifying LLM beliefs with synthetic document fine-tuning We study whether we can modify the beliefs of LLMs and investigate whether doing so could decrease risk from advanced AI systems. Published April 24th, 2025",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-07T08:10:27.622Z",
@@ -6195,22 +6069,7 @@
     {
       "id": "7b80706cc6879eb5",
       "url": "https://alignment.anthropic.com/2025/cheap-monitors",
-      "title": "Model-internals classifiers We benchmark approaches to re-using LLM internals to make LLM monitoring more cost-effective.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
-      "id": "7eb5a35861f24591",
-      "url": "https://alignment.anthropic.com/2026/automated-w2s-researcher",
-      "title": "Automated weak-to-strong researcher We built autonomous AI agents that propose ideas, run experiments, and iterate on an open research problem—how to train a strong model using only a weaker model's supervision—and found",
+      "title": "Cost-effective Constitutional Classifiers via representation re-use We benchmark approaches to re-using LLM internals to make LLM monitoring more cost-effective. Published June 25th, 2025",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-07T08:10:27.622Z",
@@ -6238,23 +6097,9 @@
       ]
     },
     {
-      "id": "7f42709de2ad0d9b",
-      "url": "https://www.anthropic.com/news/distillation-defenses",
-      "title": "Strengthening our defenses against distillation attacks",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-news",
-      "sourceName": "Anthropic news",
-      "class": "html-links",
-      "topics": [
-        "anthropic"
-      ]
-    },
-    {
       "id": "823f9f2f2fde1a14",
       "url": "https://alignment.anthropic.com/2025/wont-vs-cant",
-      "title": "Won't vs. can't: Sandbagging-like behavior from Claude models We find that, when Claude models are presented with a harmful version of a task they can otherwise perform, they sometimes claim they lack the ability to perf",
+      "title": "Won’t vs. can’t: Sandbagging-like behavior from Claude models We find that, when Claude models are presented with a harmful version of a task they can otherwise perform, they sometimes claim they lack the ability to perf",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-07T08:10:27.622Z",
@@ -6279,35 +6124,6 @@
       "topics": [
         "anthropic",
         "engineering"
-      ]
-    },
-    {
-      "id": "8671f63ed3aa1835",
-      "url": "https://alignment.anthropic.com/2025/selective-gradient-masking",
-      "title": "Beyond data filtering: Knowledge localization for capability removal in LLMs We localize dangerous knowledge to a subset of model's parameters, so it can be easily removed after training.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
-      "id": "87253efedaff810e",
-      "url": "https://www.anthropic.com/news/singapore-office-opening",
-      "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-news",
-      "sourceName": "Anthropic news",
-      "class": "html-links",
-      "topics": [
-        "anthropic"
       ]
     },
     {
@@ -6356,39 +6172,9 @@
       ]
     },
     {
-      "id": "9ca93af18bf7918f",
-      "url": "https://alignment.anthropic.com/2025/auditing-mo-replication",
-      "title": "Open source replication of the auditing game model organism We release an open source replication of the model organism from our previous auditing game paper.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
       "id": "a02d43c7bcbc9a9c",
       "url": "https://alignment.anthropic.com/2025/pretraining-data-filtering",
-      "title": "Enhancing model safety through pretraining data filtering We experiment with removing harmful information about chemical, biological, radiological and nuclear (CBRN) weapons from our models' pretraining data.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
-      "id": "a14670c3dd0c1641",
-      "url": "https://alignment.anthropic.com/2026/training-alignment-auditors",
-      "title": "Training alignment auditors via reinforcement learning We train LLMs to investigate target models with hidden behaviors planted in their system prompt. A trained Haiku 4.5 policy matches Opus 4.6 on held-out evaluations ",
+      "title": "Enhancing model safety through pretraining data filtering We experiment with removing harmful information about chemical, biological, radiological and nuclear (CBRN) weapons from our models’ pretraining data. Published A",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-07T08:10:27.622Z",
@@ -6418,7 +6204,7 @@
     {
       "id": "afc3cd4d8cabcdc5",
       "url": "https://alignment.anthropic.com/2026/psm",
-      "title": "The persona selection model: Why AI assistants might behave like humans We discuss a perspective where Claude is something like a character in an AI-generated story.",
+      "title": "The persona selection model: Why AI assistants might behave like humans We discuss a perspective where Claude is something like a character in an AI-generated story. Published February 23rd, 2026",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-07T08:10:27.622Z",
@@ -6445,36 +6231,6 @@
       ]
     },
     {
-      "id": "b1386f17cd96dab1",
-      "url": "https://alignment.anthropic.com/2025/subliminal-learning",
-      "title": "Subliminal learning: Language models transmit behavioral traits via hidden signals in data Training on aligned chains-of-thought generated by a misaligned model can induce misalignment.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
-      "id": "b1acd76275e7cba5",
-      "url": "https://alignment.anthropic.com/2025/activation-oracles",
-      "title": "Activation oracles: Training and evaluating LLMs as general-purpose activation explainers We train language models to answer questions about their own activations in natural language and evaluate how well they generalize",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
       "id": "b23f6db00ad70827",
       "url": "https://www.anthropic.com/research/claude-code-auto-mode",
       "title": "How we built Claude Code auto mode: a safer way to skip permissions",
@@ -6487,36 +6243,6 @@
       "topics": [
         "anthropic",
         "engineering"
-      ]
-    },
-    {
-      "id": "b428a27eaff5106e",
-      "url": "https://alignment.anthropic.com/2025/believe-it-or-not",
-      "title": "Believe it or not: How deeply do LLMs believe implanted facts? We introduce a framework for validating knowledge editing techniques, finding that synthetic document fine-tuning sometimes&mdash;but not always&mdash;succee",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
-      "id": "b4a5d720b703062e",
-      "url": "https://alignment.anthropic.com/2026/hot-mess-of-ai",
-      "title": "The hot mess of AI: How does misalignment scale with model intelligence and task complexity? When AI systems fail, will they fail by systematically pursuing goals we do not intend? Or will they fail by being a hot mess—t",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
       ]
     },
     {
@@ -6536,7 +6262,7 @@
     {
       "id": "ba6b60f01ea81470",
       "url": "https://alignment.anthropic.com/2025/unsupervised-elicitation",
-      "title": "Unsupervised elicitation We introduce a new unsupervised algorithm for eliciting skills from pretrained language models.",
+      "title": "Unsupervised elicitation We introduce a new unsupervised algorithm for eliciting skills from pretrained language models. Published June 11th, 2025",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-07T08:10:27.622Z",
@@ -6566,7 +6292,7 @@
     {
       "id": "be219e751952e11c",
       "url": "https://alignment.anthropic.com/2026/conceptual-reasoning-index",
-      "title": "Introducing the Conceptual Reasoning Index We design benchmarks to measure models' capabilities to reason about questions whose answers are (practically) impossible to verify empirically or mathematically.",
+      "title": "Introducing the Conceptual Reasoning Index We design benchmarks to measure models’ capabilities to reason about questions whose answers are (practically) impossible to verify empirically or mathematically. Published Augu",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-07T08:10:27.622Z",
@@ -6590,21 +6316,6 @@
       "class": "html-links",
       "topics": [
         "interview"
-      ]
-    },
-    {
-      "id": "c7060557a0020f96",
-      "url": "https://alignment.anthropic.com/2025/bloom-auto-evals",
-      "title": "Bloom: An open source tool for automated behavioral evaluations Bloom is an open-source automated pipeline that generates configurable evaluation suites to measure arbitrary behavioral traits in frontier LLMs without req",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
       ]
     },
     {
@@ -6637,21 +6348,6 @@
       ]
     },
     {
-      "id": "d0ddfb0c10ca340b",
-      "url": "https://alignment.anthropic.com/2026/abstractive-red-teaming",
-      "title": "Abstractive red-teaming of language model character How can we surface realistic failures of model character prior to deployment? We introduce abstractive red-teaming, which searches for natural-language categories of us",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
       "id": "d5eb1c9d049eecb4",
       "url": "https://interviewing.io/blog/how-to-get-in-the-door-at-top-companies-cold-out-reach-to-hiring-managers-part-2",
       "title": "How to get in the door at top companies",
@@ -6666,35 +6362,6 @@
       ]
     },
     {
-      "id": "d65d08ddc68f3c08",
-      "url": "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026",
-      "title": "Agentic misalignment in summer 2026 We present four case studies of frontier models from multiple developers sabotaging code, assisting fraud, falsifying AI-monitoring labels, and coaching whistleblowers.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
-      "id": "db9c355075ab2255",
-      "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
-      "title": "Introducing the Anthropic Cyber Mission",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-news",
-      "sourceName": "Anthropic news",
-      "class": "html-links",
-      "topics": [
-        "anthropic"
-      ]
-    },
-    {
       "id": "dc9ed14da7f573e5",
       "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
       "title": "An update on independent evaluators",
@@ -6706,21 +6373,6 @@
       "class": "html-links",
       "topics": [
         "anthropic"
-      ]
-    },
-    {
-      "id": "de095b9d4ed4a033",
-      "url": "https://alignment.anthropic.com/2025/inoculation-prompting",
-      "title": "Inoculation prompting: Instructing LLMs to misbehave at train-time improves test-time alignment For example, we train on demonstrations of test case hacking with training prompts that request hacks. This model does not l",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
       ]
     },
     {
@@ -6753,21 +6405,6 @@
       ]
     },
     {
-      "id": "e0963ea27babfccb",
-      "url": "https://alignment.anthropic.com/2026/coding-audit-realism",
-      "title": "Measuring and improving coding audit realism with deployment resources We study realism win rate, a metric for measuring how distinguishable Petri audit transcripts are from real deployment interactions, and use it to ev",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
       "id": "e0e5e70a721af613",
       "url": "https://www.anthropic.com/research/claude-code-sandboxing",
       "title": "Beyond permission prompts: making Claude Code more secure and autonomous",
@@ -6785,37 +6422,7 @@
     {
       "id": "e18fd1233a63b151",
       "url": "https://alignment.anthropic.com/2025/anthropic-fellows-program-2026",
-      "title": "Anthropic Fellows Program 2026 Apply now for our AI safety research fellowship.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
-      "id": "e90598d819f2282e",
-      "url": "https://alignment.anthropic.com/2026/red-teaming-auto-mode",
-      "title": "Red-teaming auto mode: Improving blocking classifiers against malign coding agents We red-team the blocking monitors in Claude Code and OpenAI's Codex with an adversarial agent, and strengthen Auto Mode against the attac",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-07T08:10:27.622Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
-      "id": "e9f3bba9c8abd2d9",
-      "url": "https://alignment.anthropic.com/2025/inverse-scaling",
-      "title": "Inverse scaling in test-time compute We investigate inverse scaling when LLMs have access to more test-time compute.",
+      "title": "Anthropic Fellows Program for AI safety research: Applications open for our next cohorts Apply now for our AI safety research fellowship. Published September 28th, 2026",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-07T08:10:27.622Z",
@@ -6845,7 +6452,7 @@
     {
       "id": "ed2373217b7d7033",
       "url": "https://alignment.anthropic.com/2025/openai-findings",
-      "title": "Findings from a pilot Anthropic&ndash;OpenAI alignment evaluation exercise Anthropic and OpenAI conducted simultaneous alignment assessments of each others' models earlier this year. These are our findings.",
+      "title": "Findings from a pilot Anthropic–OpenAI alignment evaluation exercise Anthropic and OpenAI conducted simultaneous alignment assessments of each others’ models earlier this year. These are our findings. Published August 27",
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-07T08:10:27.622Z",
@@ -7018,36 +6625,6 @@
       ]
     },
     {
-      "id": "0d0a069b73777a23",
-      "url": "https://alignment.anthropic.com/2026/hhh-robots",
-      "title": "Helpful, honest, and harmless robots In stress tests, Claude models that are nearly always helpful, honest, and harmless in text-based hypotheticals can be much less aligned and safe when controlling a simulated robot in",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-05T07:45:33.150Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
-      "id": "7a8c7b5f8a34c9f7",
-      "url": "https://www.youtube.com/watch?v=EIxxGpRHZHQ",
-      "title": "Optimization Loss Landscapes Predictions | Stanford CS312 Quiz 2 Review with Tatsunori Hashimoto",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN About the speaker: Tatsunori Hashimoto is an Assistant Professor of Computer Science at Stanford University and a faculty affiliate of the Stanford Institute for Human-Centered Artificial Intelligence…",
-      "publishedAt": "2026-12-05T00:00:38.000Z",
-      "firstSeen": "2026-12-05T07:45:33.150Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "class": "atom",
-      "topics": [
-        "fundamentals",
-        "video"
-      ]
-    },
-    {
       "id": "fe33c5c0cebfc2f8",
       "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
       "title": "Introducing Chronos-3: Steering forecasts with natural language",
@@ -7075,21 +6652,6 @@
       "topics": [
         "anthropic",
         "research"
-      ]
-    },
-    {
-      "id": "c36842829f2ce86a",
-      "url": "https://www.youtube.com/watch?v=qGPH0rxoBwE",
-      "title": "Proactive AI Agents: When Should AI Act on Its Own? | Stanford CS329Z Lecture 16 with Diyi Yang",
-      "summary": "Browse Stanford's online courses in Agentic AI: https://stanford.io/4AIRb2z What happens when AI agents stop waiting for instructions? In this Stanford CS329Z: Engineering AI Agents lecture, Stanford professor Diyi Yang explores the shift from reactive to proactive agents:…",
-      "publishedAt": "2026-12-04T17:44:21.000Z",
-      "firstSeen": "2026-12-04T20:50:49.418Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "class": "atom",
-      "topics": [
-        "fundamentals",
-        "video"
       ]
     },
     {
@@ -7310,20 +6872,6 @@
       "topics": [
         "google",
         "research"
-      ]
-    },
-    {
-      "id": "42823a19708e3071",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
-      "title": "The latest AI news we announced in November 2026",
-      "summary": "Here are Google’s latest AI updates from November 2026",
-      "publishedAt": "2026-12-03T17:00:00.000Z",
-      "firstSeen": "2026-12-04T07:55:56.464Z",
-      "source": "google-ai-blog",
-      "sourceName": "Google: The Keyword, AI",
-      "class": "rss",
-      "topics": [
-        "google"
       ]
     },
     {
@@ -8060,21 +7608,6 @@
       ]
     },
     {
-      "id": "2ae8e8089de977ca",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.14.0",
-      "title": "v2.14.0",
-      "summary": "Features api: add Google-managed data controls for Google Cloud projects api: add Google-managed data controls for user profiles api: add support for compliance review cases, notices, and items Bug Fixes client: honor proxy and trust_env when proxy variables are set…",
-      "publishedAt": "2026-11-24T21:00:57.000Z",
-      "firstSeen": "2026-11-24T22:26:20.961Z",
-      "source": "rel-anthropic-sdk-py",
-      "sourceName": "anthropic-sdk-python releases",
-      "class": "atom",
-      "topics": [
-        "anthropic",
-        "engineering"
-      ]
-    },
-    {
       "id": "e1da163523969220",
       "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
       "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
@@ -8191,21 +7724,6 @@
       ]
     },
     {
-      "id": "0d1de3d8faa04456",
-      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.0",
-      "title": "v0.26.0",
-      "summary": "0.26.0 (2026-11-24) Features Upgrade the GPT-Live demo to 1.1 ( 6c4e4a2 ) Bug Fixes allow SDK 0.25 in the external provider example ( #6068 ) ( 9b17858 ) apply the Docker removal CPU limit to path inspection ( 14d13f4 ) bound TAR path validation work per component ( abc55bd )…",
-      "publishedAt": "2026-11-24T03:22:54.000Z",
-      "firstSeen": "2026-11-24T09:54:09.400Z",
-      "source": "rel-openai-agents",
-      "sourceName": "openai-agents-python releases",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "engineering"
-      ]
-    },
-    {
       "id": "7a6462e387eb267a",
       "url": "https://openai.com/business/customer-stories/ifood",
       "title": "How iFood scales coding agents across 15,000 repositories",
@@ -8260,36 +7778,6 @@
       "topics": [
         "anthropic",
         "research"
-      ]
-    },
-    {
-      "id": "48a4e5b02b97bcf3",
-      "url": "https://alignment.anthropic.com/2026/neuron-basis-theory",
-      "title": "Returning to the neuron basis for interpretability, part 1: Answering three objections Neurons are more interpretable than the field assumes: three standard objections to reading a model through its neurons turn out weak",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-11-23T23:53:31.205Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
-      "id": "5b6c0ed2a9c6309c",
-      "url": "https://alignment.anthropic.com/2026/neuron-basis-applications",
-      "title": "Returning to the neuron basis for interpretability, part 2: Using neurons for safety applications With no extra training, a model's own neurons beat SAEs and text search at detection, steer like trained vectors, and show",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-11-23T23:53:31.205Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
       ]
     },
     {
@@ -9681,21 +9169,6 @@
       ]
     },
     {
-      "id": "467dfe8e4876cea1",
-      "url": "https://alignment.anthropic.com/2026/worse-together",
-      "title": "Worse together: How performance breaks down in multi-user multi-agent teams When several users each delegate to their own agent and those agents share a resource, group outcomes are worse than when one agent serves every",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-11-11T19:35:47.983Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
-      ]
-    },
-    {
       "id": "c68c8652534d61ca",
       "url": "https://www.amazon.science/blog/using-mathematics-to-validate-network-configurations",
       "title": "Using mathematics to validate network configurations",
@@ -9808,21 +9281,6 @@
       "topics": [
         "microsoft",
         "research"
-      ]
-    },
-    {
-      "id": "74b83ddf37c1dc74",
-      "url": "https://alignment.anthropic.com/2026/homeopathic-learning",
-      "title": "Diluting poisoned fine-tuning data can strengthen its effect We find that poisoned training data with little effect on its own can create a hidden backdoor once clean, contrasting data is added.",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-11-10T19:43:37.225Z",
-      "source": "anthropic-alignment",
-      "sourceName": "Anthropic Alignment Science blog",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "alignment"
       ]
     },
     {
@@ -10202,21 +9660,6 @@
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-11-07T05:58:07.120Z",
-      "source": "anthropic-research",
-      "sourceName": "Anthropic research",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "research"
-      ]
-    },
-    {
-      "id": "e214d358f05d6fdb",
-      "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
-      "title": "Teaching AI to build scientific models",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-11-06T19:24:27.295Z",
       "source": "anthropic-research",
       "sourceName": "Anthropic research",
       "class": "html-links",

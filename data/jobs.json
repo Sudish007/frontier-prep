@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-21T15:20:08.929Z",
+  "generatedAt": "2026-12-22T00:35:52.816Z",
   "items": [
+    {
+      "id": "gh-anthropic-5345085008",
+      "company": "Anthropic",
+      "title": "Applied AI Architect, Healthcare & Life Sciences",
+      "location": "Boston, MA; New York City, NY; San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5345085008",
+      "postedAt": "2026-12-21T21:10:49.000Z",
+      "india": false,
+      "remote": false,
+      "board": "anthropic",
+      "firstSeen": "2026-12-22T00:35:52.816Z"
+    },
+    {
+      "id": "gh-anthropic-5468890008",
+      "company": "Anthropic",
+      "title": "Manager of Applied AI Architecture, FSI",
+      "location": "San Francisco, CA | New York City, NY",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468890008",
+      "postedAt": "2026-12-21T20:04:26.000Z",
+      "india": false,
+      "remote": false,
+      "board": "anthropic",
+      "firstSeen": "2026-12-22T00:35:52.816Z"
+    },
+    {
+      "id": "gh-anthropic-5515594008",
+      "company": "Anthropic",
+      "title": "Applied AI Architect, Public Sector (National Laboratories)",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515594008",
+      "postedAt": "2026-12-21T18:31:28.000Z",
+      "india": false,
+      "remote": false,
+      "board": "anthropic",
+      "firstSeen": "2026-12-22T00:35:52.816Z"
+    },
     {
       "id": "amzn-10617654",
       "company": "Amazon",
@@ -2488,7 +2524,7 @@
     {
       "id": "gh-anthropic-5455627008",
       "company": "Anthropic",
-      "title": "Applied AI Architect, Public Sector (Federal Civilan)",
+      "title": "Applied AI Architect, Public Sector (Federal Civilian)",
       "location": "New York City, NY; San Francisco, CA; Washington, DC",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5455627008",
       "postedAt": "2026-10-23T01:53:49.000Z",
