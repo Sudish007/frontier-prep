@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-22T13:59:59.887Z",
+  "generatedAt": "2026-12-22T23:06:10.414Z",
   "items": [
+    {
+      "id": "208739b0e703af19",
+      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+      "summary": "https://arxiv.org/abs/2611.37952 Abstract: Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence…",
+      "publishedAt": "2026-12-22T20:26:15.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "yt-yannic",
+      "sourceName": "Yannic Kilcher (YouTube)",
+      "kind": "video",
+      "matched": [
+        "paper"
+      ]
+    },
     {
       "id": "cbc5e1e3f895e804",
       "url": "https://arxiv.org/abs/2612.35527",
@@ -1759,20 +1773,6 @@
       "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN How do sequence models stay stable over long time horizons? In this Stanford CS312: Deep Learning Alchemy lecture, Tatsunori Hashimoto covers time mixing across LSTMs, attention, and state space…",
       "publishedAt": "2026-12-06T18:00:30.000Z",
       "firstSeen": "2026-12-06T20:30:58.021Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "kind": "video",
-      "matched": [
-        "course"
-      ]
-    },
-    {
-      "id": "eb7c618b0c50098f",
-      "url": "https://www.youtube.com/watch?v=QLb1KU19C0Y",
-      "title": "Signal Propagation & Residual Connections | Stanford CS312 Lecture 7 with Tatsunori Hashimoto",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN How do signals survive a trip through hundreds of layers? In this Stanford CS312: Deep Learning Alchemy lecture, Tatsunori Hashimoto covers stability across depth: signal propagation, residual…",
-      "publishedAt": "2026-12-05T18:00:36.000Z",
-      "firstSeen": "2026-12-05T20:29:13.729Z",
       "source": "yt-stanford-online",
       "sourceName": "Stanford Online (YouTube)",
       "kind": "video",

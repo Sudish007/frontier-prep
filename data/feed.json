@@ -1,6 +1,298 @@
 {
-  "generatedAt": "2026-12-22T13:59:59.887Z",
+  "generatedAt": "2026-12-22T23:06:10.414Z",
   "items": [
+    {
+      "id": "594105e3c51985ed",
+      "url": "https://www.anthropic.com/research/components-of-agent-memory",
+      "title": "The components of agent memory",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "anthropic-research",
+      "sourceName": "Anthropic research",
+      "class": "html-links",
+      "topics": [
+        "anthropic",
+        "research"
+      ]
+    },
+    {
+      "id": "fc4ec8457aa96033",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "anthropic-research",
+      "sourceName": "Anthropic research",
+      "class": "html-links",
+      "topics": [
+        "anthropic",
+        "research"
+      ]
+    },
+    {
+      "id": "ea938a8a6c71a6a1",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
+      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they…",
+      "publishedAt": "2026-12-22T23:03:22.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "ef059b55ee808069",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
+      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes…",
+      "publishedAt": "2026-12-22T22:45:37.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "d1de6f71c32c5bac",
+      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore",
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "summary": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the…",
+      "publishedAt": "2026-12-22T21:40:14.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "67118c98804b1f18",
+      "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
+      "title": "Create live music videos with Skydive",
+      "summary": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
+      "publishedAt": "2026-12-22T21:00:18.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "208739b0e703af19",
+      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+      "summary": "https://arxiv.org/abs/2611.37952 Abstract: Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence…",
+      "publishedAt": "2026-12-22T20:26:15.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "yt-yannic",
+      "sourceName": "Yannic Kilcher (YouTube)",
+      "class": "atom",
+      "topics": [
+        "papers",
+        "video"
+      ]
+    },
+    {
+      "id": "7aadc31d67a4f6dd",
+      "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
+      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+      "summary": "Andoni Tsougarakis, Head of GTM Strategy at Hebbia, shares how his team tests AI agents that help deal teams work across financial filings, credit agreements, and data rooms. On the financial analysis tasks Hebbia tested, GPT-6.3 Astra reached the same answers in about five…",
+      "publishedAt": "2026-12-22T19:48:07.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "1d9fa19a60a107e3",
+      "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
+      "title": "What's new in ChatGPT for Financial Services",
+      "summary": "The next generation of ChatGPT for Financial Services is here, powered by GPT-6.3 Astra. With stronger financial reasoning, more precise search, and expanded financial data, investment teams can discover opportunities, understand what’s driving performance, and bring their…",
+      "publishedAt": "2026-12-22T19:47:14.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "ea0a5cfaebe23fe3",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "summary": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning…",
+      "publishedAt": "2026-12-22T19:42:53.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "2861dbab71dff3fa",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey",
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "summary": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review…",
+      "publishedAt": "2026-12-22T19:38:45.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "a10f482df0b7f7ed",
+      "url": "https://github.com/openai/openai-python/releases/tag/v3.75.0",
+      "title": "v3.75.0",
+      "summary": "3.75.0 (2026-12-22) Features api: add model family and API source cost filters ( #4434 ) ( 0f1856b ) api: support image edits by saved request ID or image reference ( #4543 ) ( 309c255 ) embeddings: share verified billing pauses across async workers ( #4528 ) ( 16c8f48 )…",
+      "publishedAt": "2026-12-22T19:29:29.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "rel-openai-py",
+      "sourceName": "openai-python releases",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "engineering"
+      ]
+    },
+    {
+      "id": "75f3e8c313dcd26a",
+      "url": "https://www.youtube.com/shorts/XBz1yGo2NH4",
+      "title": "What happens when writing code gets easy?",
+      "summary": "Before ChatGPT launched, the founders of Qodo were already asking what would happen when AI wrote most of our software. Co-founder and CPO Dedy Kredo shares why they bet on code quality becoming one of the biggest challenges in software development.",
+      "publishedAt": "2026-12-22T19:00:30.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "aeb6ccc70b9b6bc6",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
+    {
+      "id": "7d1b345beea8cc2b",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "title": "v2.1.356",
+      "summary": "What's changed Bug fixes and reliability improvements",
+      "publishedAt": "2026-12-22T18:45:18.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "rel-claude-code",
+      "sourceName": "claude-code releases",
+      "class": "atom",
+      "topics": [
+        "anthropic",
+        "engineering"
+      ]
+    },
+    {
+      "id": "984859558f5386af",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+      "title": "v2.25.0",
+      "summary": "Features api: add schema_enforcement_failed to the beta stop_details types api: add support for Claude Tag Bundle credentials and domains api: add support for creating and renaming Claude Tag Bundles api: add support for resumption and server timeouts Send the…",
+      "publishedAt": "2026-12-22T18:33:11.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "rel-anthropic-sdk-py",
+      "sourceName": "anthropic-sdk-python releases",
+      "class": "atom",
+      "topics": [
+        "anthropic",
+        "engineering"
+      ]
+    },
+    {
+      "id": "8efdc2d685ce351d",
+      "url": "https://www.youtube.com/watch?v=PNyhoHuoVSo",
+      "title": "Dropout, Learning Rate Schedules & EMA Predictions | Stanford CS312 Quiz 6 Review with Suhas Kotha",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN About the speaker: Suhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when…",
+      "publishedAt": "2026-12-22T18:00:17.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "class": "atom",
+      "topics": [
+        "fundamentals",
+        "video"
+      ]
+    },
+    {
+      "id": "ef7d4dbb02720c08",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
+      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "summary": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against…",
+      "publishedAt": "2026-12-22T16:48:34.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "42986ca7bf65b985",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping",
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "summary": "Machine Intelligence",
+      "publishedAt": "2026-12-22T15:57:40.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "google-research",
+      "sourceName": "Google Research blog",
+      "class": "rss",
+      "topics": [
+        "google",
+        "research"
+      ]
+    },
+    {
+      "id": "05b4320b4b5f3f7d",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "deepmind-blog",
+      "sourceName": "Google DeepMind blog",
+      "class": "rss",
+      "topics": [
+        "google"
+      ]
+    },
     {
       "id": "e214d358f05d6fdb",
       "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
@@ -14,6 +306,20 @@
       "topics": [
         "anthropic",
         "research"
+      ]
+    },
+    {
+      "id": "c0efd3bb69fc754a",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
       ]
     },
     {
@@ -101,6 +407,20 @@
       "class": "html-links",
       "topics": [
         "anthropic"
+      ]
+    },
+    {
+      "id": "28d968d7b7b008c0",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "firstSeen": "2026-12-22T23:06:10.414Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
       ]
     },
     {
@@ -1469,21 +1789,6 @@
       ]
     },
     {
-      "id": "3b78672d47e119ba",
-      "url": "https://www.anthropic.com/research/how-researchers-use-claude",
-      "title": "AI for scientific discovery: How researchers use Claude",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-12-21T05:40:06.320Z",
-      "source": "anthropic-research",
-      "sourceName": "Anthropic research",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "research"
-      ]
-    },
-    {
       "id": "e4215a3783bfc104",
       "url": "https://arxiv.org/abs/2612.34056",
       "title": "Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents",
@@ -1941,21 +2246,6 @@
       ]
     },
     {
-      "id": "55dc07f142762c51",
-      "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
-      "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
-      "summary": "What would you build if your product could live inside ChatGPT? We brought founders and developers together at OpenAI HQ in San Francisco for the Built for ChatGPT Hackathon. By the end of the day, teams had submitted 82 projects. Meet five of the builders and see what they…",
-      "publishedAt": "2026-12-18T19:00:27.000Z",
-      "firstSeen": "2026-12-18T21:59:03.422Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
       "id": "f297deb1ca68aec8",
       "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
       "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
@@ -2014,21 +2304,6 @@
       ]
     },
     {
-      "id": "c6611ab657630129",
-      "url": "https://www.youtube.com/shorts/-R7LTOhCTrg",
-      "title": "How GPT-6.3 Astra catches bugs across files",
-      "summary": "A seemingly harmless change in one file can break something in another. CodeRabbit co-founder and CEO Harjot Gill shares how GPT-6.3 Astra handled one of the hardest parts of AI code review, spotting connections across files that other models often miss.",
-      "publishedAt": "2026-12-18T18:00:34.000Z",
-      "firstSeen": "2026-12-18T21:59:03.422Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
       "id": "b060433a3bc04a57",
       "url": "https://latent.space/p/databricks-unity-ontology",
       "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
@@ -2040,21 +2315,6 @@
       "class": "rss",
       "topics": [
         "engineering"
-      ]
-    },
-    {
-      "id": "a8267de170ff57db",
-      "url": "https://www.youtube.com/watch?v=3ZQbp3FMCyA",
-      "title": "ChatGPT for Marketing | Market beyond your means",
-      "summary": "This was going to be an email. With ChatGPT for Marketing, teams of any size can turn a single idea into an entire campaign. Our new Marketing plugin draws on your customer research and brand guidelines, while partner plugins connect the tools you already use to create ads,…",
-      "publishedAt": "2026-12-18T17:11:39.000Z",
-      "firstSeen": "2026-12-18T21:59:03.422Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
       ]
     },
     {
@@ -2115,21 +2375,6 @@
       "topics": [
         "google",
         "research"
-      ]
-    },
-    {
-      "id": "63b9fcb70722dd1b",
-      "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw",
-      "title": "Meet Live Video in ChatGPT Voice",
-      "summary": "ChatGPT can now see, listen, and speak all at the same time. With live video in ChatGPT Voice, powered by GPT-Live-1.2, you can show ChatGPT what’s around you, ask questions, and tell it when to chime in. Start a voice conversation in the ChatGPT app on iOS or Android, then tap…",
-      "publishedAt": "2026-12-18T16:24:12.000Z",
-      "firstSeen": "2026-12-18T21:59:03.422Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
       ]
     },
     {
@@ -2591,34 +2836,6 @@
       ]
     },
     {
-      "id": "e875584a2c413c3b",
-      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference",
-      "title": "Where to split large models across GPU nodes, Part 2: Inference",
-      "summary": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts…",
-      "publishedAt": "2026-12-17T16:07:06.000Z",
-      "firstSeen": "2026-12-17T22:04:43.715Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
-      "id": "8cf416be3e8ff06a",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer",
-      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
-      "summary": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its…",
-      "publishedAt": "2026-12-17T16:02:12.000Z",
-      "firstSeen": "2026-12-17T22:04:43.715Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
       "id": "606349267fad2b65",
       "url": "https://latent.space/p/top-5-ai-dev-trends-2026",
       "title": "Top 5 AI Software Development Trends of 2026",
@@ -2878,20 +3095,6 @@
       ]
     },
     {
-      "id": "57752613ef62bb56",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
-      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
-      "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and…",
-      "publishedAt": "2026-12-16T20:36:31.000Z",
-      "firstSeen": "2026-12-16T21:03:54.090Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
       "id": "057414f2b5dcbfa7",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -2903,20 +3106,6 @@
       "class": "rss",
       "topics": [
         "google"
-      ]
-    },
-    {
-      "id": "691e64a24bee194f",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
-      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
-      "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the…",
-      "publishedAt": "2026-12-16T19:53:32.000Z",
-      "firstSeen": "2026-12-16T21:03:54.090Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -3006,20 +3195,6 @@
       "topics": [
         "papers",
         "alignment"
-      ]
-    },
-    {
-      "id": "dab79a89e42d507a",
-      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms",
-      "title": "Trust in Depth at work: Let agents do more, on your terms",
-      "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside…",
-      "publishedAt": "2026-12-16T16:43:51.000Z",
-      "firstSeen": "2026-12-16T21:03:54.090Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -3382,20 +3557,6 @@
       "topics": [
         "google",
         "research"
-      ]
-    },
-    {
-      "id": "37677f219d8a8b3d",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock",
-      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-      "summary": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock…",
-      "publishedAt": "2026-12-15T20:43:18.000Z",
-      "firstSeen": "2026-12-16T08:33:30.002Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -4325,36 +4486,6 @@
       "topics": [
         "papers",
         "alignment"
-      ]
-    },
-    {
-      "id": "53ea7966c36b1dd8",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-      "title": "v2.1.346",
-      "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with…",
-      "publishedAt": "2026-12-11T19:54:56.000Z",
-      "firstSeen": "2026-12-12T09:34:28.313Z",
-      "source": "rel-claude-code",
-      "sourceName": "claude-code releases",
-      "class": "atom",
-      "topics": [
-        "anthropic",
-        "engineering"
-      ]
-    },
-    {
-      "id": "f695382f50007219",
-      "url": "https://github.com/openai/openai-python/releases/tag/v3.67.0",
-      "title": "v3.67.0",
-      "summary": "3.67.0 (2026-12-11) Features api: add GPT-6.3 Astra to Responses and Chat Completions ( ecdc740 ) api: add hosted and client-side video reads ( ecdc740 ) api: add organization and project text watermarking settings ( #4398 ) ( 9a64cf7 ) api: add persistent reasoning and clock…",
-      "publishedAt": "2026-12-11T19:46:27.000Z",
-      "firstSeen": "2026-12-12T09:34:28.313Z",
-      "source": "rel-openai-py",
-      "sourceName": "openai-python releases",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "engineering"
       ]
     },
     {
@@ -6610,21 +6741,6 @@
       ]
     },
     {
-      "id": "eb7c618b0c50098f",
-      "url": "https://www.youtube.com/watch?v=QLb1KU19C0Y",
-      "title": "Signal Propagation & Residual Connections | Stanford CS312 Lecture 7 with Tatsunori Hashimoto",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN How do signals survive a trip through hundreds of layers? In this Stanford CS312: Deep Learning Alchemy lecture, Tatsunori Hashimoto covers stability across depth: signal propagation, residual…",
-      "publishedAt": "2026-12-05T18:00:36.000Z",
-      "firstSeen": "2026-12-05T20:29:13.729Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "class": "atom",
-      "topics": [
-        "fundamentals",
-        "video"
-      ]
-    },
-    {
       "id": "819f28e69b8a52d5",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -7316,21 +7432,6 @@
       "topics": [
         "amazon",
         "research"
-      ]
-    },
-    {
-      "id": "83090a315c090177",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.15.0",
-      "title": "v2.15.0",
-      "summary": "Features api: add api_key_requester_unconfirmed error code to the Admin API api: add error codes for cost report size limits api: add the user_profile_cleared error code to workspace updates Bug Fixes client: tighten argument checks in structured output helpers credentials:…",
-      "publishedAt": "2026-11-30T19:30:21.000Z",
-      "firstSeen": "2026-12-01T02:02:52.812Z",
-      "source": "rel-anthropic-sdk-py",
-      "sourceName": "anthropic-sdk-python releases",
-      "class": "atom",
-      "topics": [
-        "anthropic",
-        "engineering"
       ]
     },
     {
