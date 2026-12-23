@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:48:17.532Z",
+  "generatedAt": "2026-12-23T22:56:01.794Z",
   "items": [
     {
       "id": "gh-anthropic-5518018008",
@@ -344,18 +344,6 @@
       "location": "Abu Dhabi, UAE; Remote",
       "url": "https://jobs.ashbyhq.com/openai/a5d7531f-2440-49c4-90dd-6dd4039910de",
       "postedAt": "2026-12-16T10:40:54.050Z",
-      "india": false,
-      "remote": true,
-      "board": "openai",
-      "firstSeen": "2026-12-16T21:03:54.090Z"
-    },
-    {
-      "id": "ashby-openai-435a8ae6-a435-488f-9a48-c160a00a3b2d",
-      "company": "OpenAI",
-      "title": "Child Safety Manager",
-      "location": "San Francisco; New York City; Washington, DC; US - Remote; Remote",
-      "url": "https://jobs.ashbyhq.com/openai/435a8ae6-a435-488f-9a48-c160a00a3b2d",
-      "postedAt": "2026-12-16T08:33:39.809Z",
       "india": false,
       "remote": true,
       "board": "openai",
@@ -1656,18 +1644,6 @@
       "remote": true,
       "board": "openai",
       "firstSeen": "2026-11-20T07:15:47.619Z"
-    },
-    {
-      "id": "amzn-10609718",
-      "company": "Amazon",
-      "title": "Applied Scientist II, Detail Page",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10609718/applied-scientist-ii-detail-page",
-      "postedAt": "2026-11-20T00:00:00.000Z",
-      "india": true,
-      "remote": false,
-      "board": "amazon-ml-india",
-      "firstSeen": "2026-12-23T13:48:17.532Z"
     },
     {
       "id": "amzn-10609719",

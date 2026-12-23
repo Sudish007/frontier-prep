@@ -1,6 +1,138 @@
 {
-  "generatedAt": "2026-12-23T13:48:17.532Z",
+  "generatedAt": "2026-12-23T22:56:01.794Z",
   "items": [
+    {
+      "id": "5152183af65d5a63",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "title": "Tools for building a golden library for all of mathematics",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-23T22:56:01.794Z",
+      "source": "anthropic-research",
+      "sourceName": "Anthropic research",
+      "class": "html-links",
+      "topics": [
+        "anthropic",
+        "research"
+      ]
+    },
+    {
+      "id": "921e8d36035be3c1",
+      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai",
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
+      "publishedAt": "2026-12-23T21:52:19.000Z",
+      "firstSeen": "2026-12-23T22:56:01.794Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "54c66e3af4362a1e",
+      "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
+      "title": "Holiday Fireplace with dots",
+      "summary": "A little company for your last few tasks of the year. Meet your dot in ChatGPT. https://chatgpt.com/get-dot/",
+      "publishedAt": "2026-12-23T20:25:21.000Z",
+      "firstSeen": "2026-12-23T22:56:01.794Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "37c42e0072e62ae5",
+      "url": "https://www.youtube.com/shorts/HW7Z91FmVYU",
+      "title": "What did you ship in 2026 that you’re most proud of?",
+      "summary": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little. 🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s. 💻 Theorem verified over 100 open-source projects for memory safety. 🌎 Accordance…",
+      "publishedAt": "2026-12-23T19:01:17.000Z",
+      "firstSeen": "2026-12-23T22:56:01.794Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
+    {
+      "id": "5a3e92252edc9626",
+      "url": "https://www.youtube.com/watch?v=k-8TGrhPOWY",
+      "title": "Reinforcement Learning: Deep Policy Gradients | Stanford CS312 Lecture 12 with Suhas Kotha",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN How do you train a model when all you get is a reward instead of the right answer? In this Stanford CS312: Deep Learning Alchemy lecture, PhD student Suhas Kotha covers reinforcement learning with…",
+      "publishedAt": "2026-12-23T18:00:11.000Z",
+      "firstSeen": "2026-12-23T22:56:01.794Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "class": "atom",
+      "topics": [
+        "fundamentals",
+        "video"
+      ]
+    },
+    {
+      "id": "d526054881164ecb",
+      "url": "https://www.youtube.com/shorts/yNFl_FRwcyY",
+      "title": "Why the order of columns in a composite index determines whether it gets used at all",
+      "summary": "A composite index on (city, category, rating) holds the exact same data as one on (rating, city, category). Only one of them can find the top-rated restaurants in Seattle without scanning 50 million rows. It's the order of the composite index that makes all the difference. Here…",
+      "publishedAt": "2026-12-23T17:02:48.000Z",
+      "firstSeen": "2026-12-23T22:56:01.794Z",
+      "source": "yt-hello-interview",
+      "sourceName": "Hello Interview (YouTube)",
+      "class": "atom",
+      "topics": [
+        "interview",
+        "video"
+      ]
+    },
+    {
+      "id": "9160d05c2d995356",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what…",
+      "publishedAt": "2026-12-23T16:21:50.000Z",
+      "firstSeen": "2026-12-23T22:56:01.794Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "bf066db5dfbc711e",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "summary": "General Science",
+      "publishedAt": "2026-12-23T15:21:10.000Z",
+      "firstSeen": "2026-12-23T22:56:01.794Z",
+      "source": "google-research",
+      "sourceName": "Google Research blog",
+      "class": "rss",
+      "topics": [
+        "google",
+        "research"
+      ]
+    },
+    {
+      "id": "0421ea39a5d6d62a",
+      "url": "https://latent.space/p/openai-agentic-modes",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+      "publishedAt": "2026-12-23T15:00:00.000Z",
+      "firstSeen": "2026-12-23T22:56:01.794Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
     {
       "id": "159039f440afe7f6",
       "url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
@@ -75,6 +207,20 @@
       ]
     },
     {
+      "id": "47c8b3394061b9a3",
+      "url": "https://openai.com/index/animating-worlds",
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "firstSeen": "2026-12-23T22:56:01.794Z",
+      "source": "openai-news",
+      "sourceName": "OpenAI news",
+      "class": "rss",
+      "topics": [
+        "openai"
+      ]
+    },
+    {
       "id": "2b54b79156e88d5c",
       "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
       "title": "datasette-export-database 0.3a3",
@@ -123,12 +269,12 @@
       "summary": "",
       "publishedAt": null,
       "firstSeen": "2026-12-22T23:06:10.414Z",
-      "source": "anthropic-research",
-      "sourceName": "Anthropic research",
+      "source": "anthropic-engineering",
+      "sourceName": "Anthropic engineering",
       "class": "html-links",
       "topics": [
         "anthropic",
-        "research"
+        "engineering"
       ]
     },
     {
@@ -2392,36 +2538,6 @@
       ]
     },
     {
-      "id": "a625c6d3164b73bf",
-      "url": "https://www.youtube.com/shorts/dsZYoxcd_zQ",
-      "title": "Lay down your own greatest hits with ChatGPT Voice.",
-      "summary": "",
-      "publishedAt": "2026-12-18T19:52:10.000Z",
-      "firstSeen": "2026-12-18T21:59:03.422Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
-      "id": "c689b40ec2ef1814",
-      "url": "https://www.youtube.com/shorts/5QSvEFeWSXc",
-      "title": "Plan your next group trip with ChatGPT Sites",
-      "summary": "Operators are standing by! Included in ChatGPT Plus and Pro.",
-      "publishedAt": "2026-12-18T19:50:56.000Z",
-      "firstSeen": "2026-12-18T21:59:03.422Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
       "id": "31f53144efefb1cc",
       "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
       "title": "Mathematical proof discovery with Gemini",
@@ -2880,34 +2996,6 @@
       "topics": [
         "anthropic",
         "engineering"
-      ]
-    },
-    {
-      "id": "f9d7feb4f49c7cd4",
-      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2",
-      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
-      "summary": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of…",
-      "publishedAt": "2026-12-17T18:31:34.000Z",
-      "firstSeen": "2026-12-17T22:04:43.715Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
-      "id": "513b8a967fa29782",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence",
-      "title": "How operations teams use AWS Quick to achieve operational excellence",
-      "summary": "Operations teams manage data across disconnected systems, so simple questions from leadership take days to answer. Learn how AWS Quick helps operations teams achieve operational excellence by automating cross-system workflows, delivering scheduled reports, and answering…",
-      "publishedAt": "2026-12-17T18:12:48.000Z",
-      "firstSeen": "2026-12-17T22:04:43.715Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -5036,20 +5124,6 @@
       ]
     },
     {
-      "id": "a4238b8a95e9aab6",
-      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus",
-      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
-      "summary": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
-      "publishedAt": "2026-12-10T04:44:23.000Z",
-      "firstSeen": "2026-12-10T22:43:38.666Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
       "id": "8b15b12db47fb02c",
       "url": "https://alignment.anthropic.com/2026/pretraining-misalignment",
       "title": "Pretraining data can play a large role in misalignment Goldman-Wetzler et al. We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigat",
@@ -5653,21 +5727,6 @@
       "class": "rss",
       "topics": [
         "google"
-      ]
-    },
-    {
-      "id": "1aacca4e296a7238",
-      "url": "https://www.youtube.com/watch?v=k5J1pvMsSdQ",
-      "title": "Architecture Stability Across Depth/Time Predictions | Stanford CS312 Quiz 4 Review with Suhas Kotha",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN About the speaker: Suhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when…",
-      "publishedAt": "2026-12-07T17:00:35.000Z",
-      "firstSeen": "2026-12-08T01:59:36.330Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "class": "atom",
-      "topics": [
-        "fundamentals",
-        "video"
       ]
     },
     {
@@ -6679,21 +6738,6 @@
       "topics": [
         "engineering",
         "inference"
-      ]
-    },
-    {
-      "id": "30cd10beecaa8256",
-      "url": "https://www.youtube.com/watch?v=9lrkGaHZbJk",
-      "title": "Time Mixing: LSTMs, Attention & SSMs | Stanford CS312 Lecture 8 with Tatsunori Hashimoto",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN How do sequence models stay stable over long time horizons? In this Stanford CS312: Deep Learning Alchemy lecture, Tatsunori Hashimoto covers time mixing across LSTMs, attention, and state space…",
-      "publishedAt": "2026-12-06T18:00:30.000Z",
-      "firstSeen": "2026-12-06T20:30:58.021Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "class": "atom",
-      "topics": [
-        "fundamentals",
-        "video"
       ]
     },
     {

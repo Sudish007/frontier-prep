@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-23T13:48:17.532Z",
+  "generatedAt": "2026-12-23T22:56:01.794Z",
   "items": [
+    {
+      "id": "5a3e92252edc9626",
+      "url": "https://www.youtube.com/watch?v=k-8TGrhPOWY",
+      "title": "Reinforcement Learning: Deep Policy Gradients | Stanford CS312 Lecture 12 with Suhas Kotha",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN How do you train a model when all you get is a reward instead of the right answer? In this Stanford CS312: Deep Learning Alchemy lecture, PhD student Suhas Kotha covers reinforcement learning with…",
+      "publishedAt": "2026-12-23T18:00:11.000Z",
+      "firstSeen": "2026-12-23T22:56:01.794Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "kind": "video",
+      "matched": [
+        "course"
+      ]
+    },
     {
       "id": "208739b0e703af19",
       "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
@@ -1749,20 +1763,6 @@
       "kind": "interview",
       "matched": [
         "interview"
-      ]
-    },
-    {
-      "id": "30cd10beecaa8256",
-      "url": "https://www.youtube.com/watch?v=9lrkGaHZbJk",
-      "title": "Time Mixing: LSTMs, Attention & SSMs | Stanford CS312 Lecture 8 with Tatsunori Hashimoto",
-      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN How do sequence models stay stable over long time horizons? In this Stanford CS312: Deep Learning Alchemy lecture, Tatsunori Hashimoto covers time mixing across LSTMs, attention, and state space…",
-      "publishedAt": "2026-12-06T18:00:30.000Z",
-      "firstSeen": "2026-12-06T20:30:58.021Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "kind": "video",
-      "matched": [
-        "course"
       ]
     },
     {
