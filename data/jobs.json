@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:00:05.232Z",
+  "generatedAt": "2026-12-23T13:48:17.532Z",
   "items": [
     {
       "id": "gh-anthropic-5518018008",
@@ -240,18 +240,6 @@
       "remote": true,
       "board": "openai",
       "firstSeen": "2026-12-18T05:22:40.878Z"
-    },
-    {
-      "id": "amzn-10632946",
-      "company": "Amazon",
-      "title": "Data Scientist II, Risk and Compliance Solutions (RCS)",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10632946/data-scientist-ii-risk-and-compliance-solutions-rcs",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "india": true,
-      "remote": false,
-      "board": "amazon-ml-india",
-      "firstSeen": "2026-12-18T12:45:17.996Z"
     },
     {
       "id": "amzn-10632950",
@@ -1668,6 +1656,18 @@
       "remote": true,
       "board": "openai",
       "firstSeen": "2026-11-20T07:15:47.619Z"
+    },
+    {
+      "id": "amzn-10609718",
+      "company": "Amazon",
+      "title": "Applied Scientist II, Detail Page",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10609718/applied-scientist-ii-detail-page",
+      "postedAt": "2026-11-20T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-ml-india",
+      "firstSeen": "2026-12-23T13:48:17.532Z"
     },
     {
       "id": "amzn-10609719",
