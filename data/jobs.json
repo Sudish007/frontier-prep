@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-23T22:56:01.794Z",
+  "generatedAt": "2026-12-24T06:03:44.426Z",
   "items": [
+    {
+      "id": "amzn-10637091",
+      "company": "Amazon",
+      "title": "Sr Data Scientist, AWS Quick",
+      "location": "Chennai, Tamil Nadu, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10637091/sr-data-scientist-aws-quick",
+      "postedAt": "2026-12-24T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-genai-india",
+      "firstSeen": "2026-12-24T06:03:44.426Z"
+    },
     {
       "id": "gh-anthropic-5518018008",
       "company": "Anthropic",
@@ -2472,18 +2484,6 @@
       "remote": false,
       "board": "anthropic",
       "firstSeen": "2026-10-26T04:47:21.786Z"
-    },
-    {
-      "id": "gh-anthropic-5462893008",
-      "company": "Anthropic",
-      "title": "Technical Safeguards Enforcement Analyst, Agentic Alignment",
-      "location": "Boston, MA; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462893008",
-      "postedAt": "2026-10-25T02:29:23.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-10-25T04:41:28.994Z"
     }
   ]
 }
