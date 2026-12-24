@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-24T06:03:44.426Z",
+  "generatedAt": "2026-12-24T13:52:47.897Z",
   "items": [
+    {
+      "id": "228384d8548ed211",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
+      "title": "v0.36.0rc2",
+      "summary": "[Bugfix][MiniMax-M3] Chunk eager vision tower forward to bound peak a…",
+      "publishedAt": "2026-12-24T09:14:36.000Z",
+      "firstSeen": "2026-12-24T13:52:47.897Z",
+      "source": "rel-vllm",
+      "sourceName": "vLLM releases",
+      "class": "atom",
+      "topics": [
+        "engineering",
+        "inference"
+      ]
+    },
+    {
+      "id": "522832fed62c59a1",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+      "title": "v0.30.0",
+      "summary": "0.30.0 (2026-12-24) Features configure the input format for initial guardrails ( #6951 ) ( f16f532 ) Bug Fixes allow input before a pending handoff on resume ( #6957 ) ( c5b16f3 ) allow RunState.add_input before a pending handoff ( #6962 ) ( f8bbbe9 ) avoid repeated output scans…",
+      "publishedAt": "2026-12-24T08:36:13.000Z",
+      "firstSeen": "2026-12-24T13:52:47.897Z",
+      "source": "rel-openai-agents",
+      "sourceName": "openai-agents-python releases",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "engineering"
+      ]
+    },
+    {
+      "id": "28d6296fcf06ccad",
+      "url": "https://latent.space/p/ainews-agent-oversight",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+      "publishedAt": "2026-12-24T08:09:05.000Z",
+      "firstSeen": "2026-12-24T13:52:47.897Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
     {
       "id": "e66e91e636212d0a",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
@@ -5128,20 +5172,6 @@
       ]
     },
     {
-      "id": "6426c15cebffafeb",
-      "url": "https://latent.space/p/decision-models-security",
-      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
-      "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
-      "publishedAt": "2026-12-10T14:00:00.000Z",
-      "firstSeen": "2026-12-10T22:43:38.666Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
       "id": "309d0c9ecfc1484b",
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
@@ -7553,21 +7583,6 @@
       ]
     },
     {
-      "id": "6db54d025fb00082",
-      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1",
-      "title": "v0.26.1",
-      "summary": "0.26.1 (2026-11-30) Bug Fixes deps: update httpx2 requirement from >=2.16.0 to >=2.16.2 in /examples/realtime/twilio ( #6196 ) ( cd68216 ) deps: update httpx2 requirement from >=2.16.0 to >=2.16.2 in /examples/realtime/twilio_sip ( #6198 ) ( 0d10b5d ) deps: update httpx2…",
-      "publishedAt": "2026-11-30T18:58:53.000Z",
-      "firstSeen": "2026-12-01T02:02:52.812Z",
-      "source": "rel-openai-agents",
-      "sourceName": "openai-agents-python releases",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "engineering"
-      ]
-    },
-    {
       "id": "355d53d8dd9f9e60",
       "url": "https://www.youtube.com/shorts/1GPB_Hl_Isw",
       "title": "System Design Interviews: Stop Doing Estimation Math Up Front",
@@ -9129,21 +9144,6 @@
       ]
     },
     {
-      "id": "1c3019c9b4857107",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc4",
-      "title": "v0.34.0rc4",
-      "summary": "[Release][Tests] Give the #67296 warmup-gate test runner num_speculat…",
-      "publishedAt": "2026-11-14T10:15:55.000Z",
-      "firstSeen": "2026-11-14T18:01:24.942Z",
-      "source": "rel-vllm",
-      "sourceName": "vLLM releases",
-      "class": "atom",
-      "topics": [
-        "engineering",
-        "inference"
-      ]
-    },
-    {
       "id": "be81354d8a302a35",
       "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature",
       "title": "Advancing science & engineering with Antigravity’s /teamwork",
@@ -9778,77 +9778,6 @@
       "title": "ChatGPT Enterprise now available in AWS Marketplace",
       "summary": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.",
       "publishedAt": "2026-11-09T19:00:00.000Z",
-      "firstSeen": "2026-11-09T22:21:45.843Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "eed50b97e7877e59",
-      "url": "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
-      "title": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
-      "summary": "When do you think we'll have robots on the moon?",
-      "publishedAt": "2026-11-09T13:31:34.000Z",
-      "firstSeen": "2026-11-14T22:24:27.884Z",
-      "source": "import-ai",
-      "sourceName": "Import AI (Jack Clark)",
-      "class": "rss",
-      "topics": [
-        "research",
-        "policy"
-      ]
-    },
-    {
-      "id": "f37b680abcf7adcb",
-      "url": "https://openai.com/index/control-room",
-      "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-      "summary": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise.",
-      "publishedAt": "2026-11-09T13:00:00.000Z",
-      "firstSeen": "2026-11-09T22:21:45.843Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "7b1451fc786c34f9",
-      "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
-      "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
-      "summary": "",
-      "publishedAt": "2026-11-09T12:34:29.000Z",
-      "firstSeen": "2026-11-09T22:21:45.843Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "23b94c697622500f",
-      "url": "https://openai.com/index/coderabbit-codex-daybreak",
-      "title": "CodeRabbit scales agentic software development and ships 20x more",
-      "summary": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team.",
-      "publishedAt": "2026-11-09T08:00:00.000Z",
-      "firstSeen": "2026-11-09T22:21:45.843Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "932fe34bad728f30",
-      "url": "https://openai.com/index/kuken",
-      "title": "Kuken Industries searches 70 years of drawings in minutes",
-      "summary": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour.",
-      "publishedAt": "2026-11-09T08:00:00.000Z",
       "firstSeen": "2026-11-09T22:21:45.843Z",
       "source": "openai-news",
       "sourceName": "OpenAI news",

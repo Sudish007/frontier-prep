@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-24T06:03:44.426Z",
+  "generatedAt": "2026-12-24T13:52:47.897Z",
   "items": [
+    {
+      "id": "amzn-10636965",
+      "company": "Amazon",
+      "title": "Data Scientist II, AWS - Quick",
+      "location": "Chennai, Tamil Nadu, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10636965/data-scientist-ii-aws-quick",
+      "postedAt": "2026-12-24T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-genai-india",
+      "firstSeen": "2026-12-24T13:52:47.897Z"
+    },
     {
       "id": "amzn-10637091",
       "company": "Amazon",
