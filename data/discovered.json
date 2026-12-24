@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:52:47.897Z",
+  "generatedAt": "2026-12-24T22:54:42.044Z",
   "items": [
     {
       "id": "c23977a8461c2fef",
@@ -1260,20 +1260,6 @@
       "kind": "video",
       "matched": [
         "course"
-      ]
-    },
-    {
-      "id": "8d2fc86b720f6a75",
-      "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
-      "title": "GPT-6.3 Astra explained for beginners",
-      "summary": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video. GPT‑6.3 Astra is also better at designing interactive websites and coding advanced…",
-      "publishedAt": "2026-12-18T23:37:19.000Z",
-      "firstSeen": "2026-12-19T05:12:10.313Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "kind": "video",
-      "matched": [
-        "tutorial"
       ]
     },
     {

@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-24T13:52:47.897Z",
+  "generatedAt": "2026-12-24T22:54:42.044Z",
   "items": [
+    {
+      "id": "75e94c9f0abb3c0b",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "title": "v0.36.0",
+      "summary": "[CI/Build] Mirror release images to the Hugging Face container regist…",
+      "publishedAt": "2026-12-24T22:26:14.000Z",
+      "firstSeen": "2026-12-24T22:54:42.044Z",
+      "source": "rel-vllm",
+      "sourceName": "vLLM releases",
+      "class": "atom",
+      "topics": [
+        "engineering",
+        "inference"
+      ]
+    },
+    {
+      "id": "a32d39abb7d49c7c",
+      "url": "https://latent.space/p/greptile",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
+      "publishedAt": "2026-12-24T19:22:22.000Z",
+      "firstSeen": "2026-12-24T22:54:42.044Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "a411ec08746a366e",
+      "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
+      "title": "Get the most out of GPT-6.3 Astra",
+      "summary": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API. Learn five ways to get more out of GPT‑6.3 Astra in ChatGPT, from talking through…",
+      "publishedAt": "2026-12-24T17:00:02.000Z",
+      "firstSeen": "2026-12-24T22:54:42.044Z",
+      "source": "yt-openai",
+      "sourceName": "OpenAI (YouTube)",
+      "class": "atom",
+      "topics": [
+        "openai",
+        "video"
+      ]
+    },
     {
       "id": "228384d8548ed211",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
@@ -2653,21 +2697,6 @@
       ]
     },
     {
-      "id": "8d2fc86b720f6a75",
-      "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
-      "title": "GPT-6.3 Astra explained for beginners",
-      "summary": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video. GPT‑6.3 Astra is also better at designing interactive websites and coding advanced…",
-      "publishedAt": "2026-12-18T23:37:19.000Z",
-      "firstSeen": "2026-12-19T05:12:10.313Z",
-      "source": "yt-openai",
-      "sourceName": "OpenAI (YouTube)",
-      "class": "atom",
-      "topics": [
-        "openai",
-        "video"
-      ]
-    },
-    {
       "id": "d78bbcf7d262fa9b",
       "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
       "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
@@ -4938,20 +4967,6 @@
       "topics": [
         "anthropic",
         "research"
-      ]
-    },
-    {
-      "id": "86761cf8babbdff4",
-      "url": "https://latent.space/p/lovable",
-      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-      "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
-      "publishedAt": "2026-12-10T21:51:50.000Z",
-      "firstSeen": "2026-12-10T22:43:38.666Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "class": "rss",
-      "topics": [
-        "engineering"
       ]
     },
     {
@@ -8473,21 +8488,6 @@
       ]
     },
     {
-      "id": "6d3739127e37d025",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-      "title": "v0.34.0",
-      "summary": "v0.34.0 1,061 commits from 412 contributors (120 new). Thank you! TL;DR 10 new models (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) Extensible KV cache is on by default: vLLM sizes the KV cache from memory actually free after warmup, so most models…",
-      "publishedAt": "2026-11-18T21:02:33.000Z",
-      "firstSeen": "2026-11-16T06:29:05.762Z",
-      "source": "rel-vllm",
-      "sourceName": "vLLM releases",
-      "class": "atom",
-      "topics": [
-        "engineering",
-        "inference"
-      ]
-    },
-    {
       "id": "122be7cf5dd94362",
       "url": "https://www.anthropic.com/research/claude-black-hole-physics",
       "title": "Claude solves two open problems in the physics of black holes",
@@ -9726,64 +9726,6 @@
       "class": "rss",
       "topics": [
         "engineering"
-      ]
-    },
-    {
-      "id": "ce5ea4c26464151f",
-      "url": "https://www.anthropic.com/research/claude-electronics-design",
-      "title": "Testing Claude on real-world electronics design",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-11-09T22:21:45.843Z",
-      "source": "anthropic-research",
-      "sourceName": "Anthropic research",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "research"
-      ]
-    },
-    {
-      "id": "fead6112027b4623",
-      "url": "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer",
-      "title": "Exploring the world's languages with Language Explorer",
-      "summary": "Natural Language Processing",
-      "publishedAt": "2026-11-09T20:29:39.000Z",
-      "firstSeen": "2026-11-09T22:21:45.843Z",
-      "source": "google-research",
-      "sourceName": "Google Research blog",
-      "class": "rss",
-      "topics": [
-        "google",
-        "research"
-      ]
-    },
-    {
-      "id": "7da1b2b4758f6148",
-      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence",
-      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-      "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-      "publishedAt": "2026-11-09T19:51:47.000Z",
-      "firstSeen": "2026-11-10T19:43:37.225Z",
-      "source": "deepmind-blog",
-      "sourceName": "Google DeepMind blog",
-      "class": "rss",
-      "topics": [
-        "google"
-      ]
-    },
-    {
-      "id": "9c331579e229757a",
-      "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-      "title": "ChatGPT Enterprise now available in AWS Marketplace",
-      "summary": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.",
-      "publishedAt": "2026-11-09T19:00:00.000Z",
-      "firstSeen": "2026-11-09T22:21:45.843Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
       ]
     }
   ]
