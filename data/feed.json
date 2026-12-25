@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-25T13:46:18.140Z",
+  "generatedAt": "2026-12-25T22:54:57.986Z",
   "items": [
+    {
+      "id": "e0030dd62824cdaa",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+      "title": "Pelican brass band Christmas carols",
+      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+      "publishedAt": "2026-12-25T15:45:33.000Z",
+      "firstSeen": "2026-12-25T22:54:57.986Z",
+      "source": "simon-willison",
+      "sourceName": "Simon Willison's weblog",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
     {
       "id": "ed83923066fc78e7",
       "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
@@ -9438,108 +9452,6 @@
       "topics": [
         "research",
         "video"
-      ]
-    },
-    {
-      "id": "71f09bf5cddc2e29",
-      "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents",
-      "title": "Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
-      "summary": "Microsoft researchers have discovered “Lazarus,” a backdoor technique that can reprogram dormant neurons in an AI model, causing an otherwise normal AI agent to execute malicious commands when a hidden trigger appears. The threat is especially serious for AI agents with tool or…",
-      "publishedAt": "2026-11-10T20:52:56.000Z",
-      "firstSeen": "2026-11-11T06:20:16.777Z",
-      "source": "msr-blog",
-      "sourceName": "Microsoft Research blog",
-      "class": "rss",
-      "topics": [
-        "microsoft",
-        "research"
-      ]
-    },
-    {
-      "id": "85a32fe1244f6425",
-      "url": "https://www.anthropic.com/news/roadshow-launch",
-      "title": "Anthropic launches roadshow for proposed initial public offering",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-11-10T19:43:37.225Z",
-      "source": "anthropic-news",
-      "sourceName": "Anthropic news",
-      "class": "html-links",
-      "topics": [
-        "anthropic"
-      ]
-    },
-    {
-      "id": "d8e7492226c70349",
-      "url": "https://www.youtube.com/watch?v=FkLAEAcQXcc",
-      "title": "How to Answer Any System Design Interview (The Delivery Framework)",
-      "summary": "📘 The full Delivery Framework guide: https://www.hellointerview.com/youtube/to/learn/system-design/in-a-hurry/delivery Most system design interviews go wrong on time, not knowledge. In this video, Evan walks through the Hello Interview Delivery Framework, the order we recommend…",
-      "publishedAt": "2026-11-10T17:32:18.000Z",
-      "firstSeen": "2026-11-10T19:43:37.225Z",
-      "source": "yt-hello-interview",
-      "sourceName": "Hello Interview (YouTube)",
-      "class": "atom",
-      "topics": [
-        "interview",
-        "video"
-      ]
-    },
-    {
-      "id": "f7ba51c66bc6232b",
-      "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.289",
-      "title": "v0.3.289",
-      "summary": "0.3.289 (2026-11-10) Features anthropic: support Claude Fable 5.2 ( #6443 ) ( cd2d730 ) sentinel: act on a sentinel sidecar's decisions when model calls go through a proxy ( #6303 ) ( a0ce5ab ) Bug Fixes ACP code no longer imports acp.helpers, which agent-client-protocol 1.0…",
-      "publishedAt": "2026-11-10T16:55:29.000Z",
-      "firstSeen": "2026-11-10T19:43:37.225Z",
-      "source": "rel-inspect",
-      "sourceName": "inspect_ai releases",
-      "class": "atom",
-      "topics": [
-        "engineering",
-        "evals"
-      ]
-    },
-    {
-      "id": "fc6b6a56df7b3650",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available",
-      "title": "Gemini 4 Carbon is now available",
-      "summary": "",
-      "publishedAt": "2026-11-10T16:03:47.000Z",
-      "firstSeen": "2026-11-10T19:43:37.225Z",
-      "source": "deepmind-blog",
-      "sourceName": "Google DeepMind blog",
-      "class": "rss",
-      "topics": [
-        "google"
-      ]
-    },
-    {
-      "id": "fd4a6604dd1fab40",
-      "url": "https://www.amazon.science/blog/mitra-v2-scaling-synthetic-pretraining-for-tabular-foundation-models",
-      "title": "Mitra-v2: Scaling synthetic pretraining for tabular foundation models",
-      "summary": "Expanding the mix of synthetic data used to train a tabular foundation model enables it to adapt to new tables without new models and lead the single-model field on the TabArena benchmark.",
-      "publishedAt": "2026-11-10T15:37:39.000Z",
-      "firstSeen": "2026-11-10T19:43:37.225Z",
-      "source": "amazon-science",
-      "sourceName": "Amazon Science",
-      "class": "rss",
-      "topics": [
-        "amazon",
-        "research"
-      ]
-    },
-    {
-      "id": "583511bb3ad1ffcc",
-      "url": "https://newsletter.pragmaticengineer.com/p/software-correctness",
-      "title": "Software correctness & supply chain security, with Sean Allen",
-      "summary": "A deep conversation on the biggest challenges of developing with AI – while trying not to mention the phrase “AI” once. Why? To dig up the fundamentals that are as important as ever",
-      "publishedAt": "2026-11-10T15:00:21.000Z",
-      "firstSeen": "2026-11-10T19:43:37.225Z",
-      "source": "pragmatic-engineer",
-      "sourceName": "The Pragmatic Engineer",
-      "class": "rss",
-      "topics": [
-        "career"
       ]
     }
   ]

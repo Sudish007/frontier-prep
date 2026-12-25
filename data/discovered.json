@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:46:18.140Z",
+  "generatedAt": "2026-12-25T22:54:57.986Z",
   "items": [
     {
       "id": "b68e38d59dea6d50",
@@ -1863,34 +1863,6 @@
       "kind": "video",
       "matched": [
         "interview"
-      ]
-    },
-    {
-      "id": "d8e7492226c70349",
-      "url": "https://www.youtube.com/watch?v=FkLAEAcQXcc",
-      "title": "How to Answer Any System Design Interview (The Delivery Framework)",
-      "summary": "📘 The full Delivery Framework guide: https://www.hellointerview.com/youtube/to/learn/system-design/in-a-hurry/delivery Most system design interviews go wrong on time, not knowledge. In this video, Evan walks through the Hello Interview Delivery Framework, the order we recommend…",
-      "publishedAt": "2026-11-10T17:32:18.000Z",
-      "firstSeen": "2026-11-10T19:43:37.225Z",
-      "source": "yt-hello-interview",
-      "sourceName": "Hello Interview (YouTube)",
-      "kind": "video",
-      "matched": [
-        "interview"
-      ]
-    },
-    {
-      "id": "fd4a6604dd1fab40",
-      "url": "https://www.amazon.science/blog/mitra-v2-scaling-synthetic-pretraining-for-tabular-foundation-models",
-      "title": "Mitra-v2: Scaling synthetic pretraining for tabular foundation models",
-      "summary": "Expanding the mix of synthetic data used to train a tabular foundation model enables it to adapt to new tables without new models and lead the single-model field on the TabArena benchmark.",
-      "publishedAt": "2026-11-10T15:37:39.000Z",
-      "firstSeen": "2026-11-10T19:43:37.225Z",
-      "source": "amazon-science",
-      "sourceName": "Amazon Science",
-      "kind": "paper",
-      "matched": [
-        "paper"
       ]
     }
   ]
