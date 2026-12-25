@@ -1,6 +1,35 @@
 {
-  "generatedAt": "2026-12-25T05:59:28.639Z",
+  "generatedAt": "2026-12-25T13:46:18.140Z",
   "items": [
+    {
+      "id": "ed83923066fc78e7",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is…",
+      "publishedAt": "2026-12-25T11:31:54.000Z",
+      "firstSeen": "2026-12-25T13:46:18.140Z",
+      "source": "simon-willison",
+      "sourceName": "Simon Willison's weblog",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "75e94c9f0abb3c0b",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "title": "v0.36.0",
+      "summary": "v0.36.0 Highlights This release features 1,055 commits from 427 contributors (107 new)! New models & multimodal support : Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes ( #71659 , #71866 , #60650 , #74366 ); Amazon-FMR Ergo on NVIDIA and…",
+      "publishedAt": "2026-12-25T10:21:27.000Z",
+      "firstSeen": "2026-12-24T22:54:42.044Z",
+      "source": "rel-vllm",
+      "sourceName": "vLLM releases",
+      "class": "atom",
+      "topics": [
+        "engineering",
+        "inference"
+      ]
+    },
     {
       "id": "ce5ea4c26464151f",
       "url": "https://www.anthropic.com/research/claude-electronics-design",
@@ -14,21 +43,6 @@
       "topics": [
         "anthropic",
         "research"
-      ]
-    },
-    {
-      "id": "75e94c9f0abb3c0b",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-      "title": "v0.36.0",
-      "summary": "[CI/Build] Mirror release images to the Hugging Face container regist…",
-      "publishedAt": "2026-12-24T22:26:14.000Z",
-      "firstSeen": "2026-12-24T22:54:42.044Z",
-      "source": "rel-vllm",
-      "sourceName": "vLLM releases",
-      "class": "atom",
-      "topics": [
-        "engineering",
-        "inference"
       ]
     },
     {
@@ -9526,104 +9540,6 @@
       "class": "rss",
       "topics": [
         "career"
-      ]
-    },
-    {
-      "id": "f8c1a7370c130fe5",
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code",
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-      "publishedAt": "2026-11-10T12:02:28.000Z",
-      "firstSeen": "2026-11-10T19:43:37.225Z",
-      "source": "deepmind-blog",
-      "sourceName": "Google DeepMind blog",
-      "class": "rss",
-      "topics": [
-        "google"
-      ]
-    },
-    {
-      "id": "46ecb159c1535b09",
-      "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-      "title": "Helping caregivers use AI in everyday life",
-      "summary": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
-      "publishedAt": "2026-11-10T12:00:00.000Z",
-      "firstSeen": "2026-11-10T19:43:37.225Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "cd88f6cf71e07eac",
-      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models",
-      "title": "Opening the datasets behind our AI weather models",
-      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-      "publishedAt": "2026-11-10T11:13:04.000Z",
-      "firstSeen": "2026-11-13T19:41:52.495Z",
-      "source": "deepmind-blog",
-      "sourceName": "Google DeepMind blog",
-      "class": "rss",
-      "topics": [
-        "google"
-      ]
-    },
-    {
-      "id": "5ca4dc7b6d88cb31",
-      "url": "https://openai.com/index/introducing-businesses-chatgpt",
-      "title": "Introducing Businesses in ChatGPT",
-      "summary": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
-      "publishedAt": "2026-11-10T10:00:00.000Z",
-      "firstSeen": "2026-11-10T19:43:37.225Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "01a8528fa117926a",
-      "url": "https://openai.com/index/closing-ai-guidance-gap-education",
-      "title": "Closing the AI guidance gap in education",
-      "summary": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
-      "publishedAt": "2026-11-10T09:00:00.000Z",
-      "firstSeen": "2026-11-10T19:43:37.225Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "4e3e5904c85ae763",
-      "url": "https://openai.com/index/singapore-airlines-travel-work",
-      "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-      "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-      "publishedAt": "2026-11-10T08:00:00.000Z",
-      "firstSeen": "2026-11-11T19:35:47.983Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "3588ceed41552e46",
-      "url": "https://openai.com/index/ai-effect-on-freelance-work",
-      "title": "Work at the Frontier: AI’s effect on freelance work",
-      "summary": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
-      "publishedAt": "2026-11-10T07:00:00.000Z",
-      "firstSeen": "2026-11-10T19:43:37.225Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
       ]
     }
   ]
