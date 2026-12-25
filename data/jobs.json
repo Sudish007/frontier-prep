@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T22:54:42.044Z",
+  "generatedAt": "2026-12-25T05:59:28.639Z",
   "items": [
     {
       "id": "amzn-10636965",
@@ -2484,18 +2484,6 @@
       "remote": false,
       "board": "openai",
       "firstSeen": "2026-10-26T13:02:42.656Z"
-    },
-    {
-      "id": "gh-anthropic-5461863008",
-      "company": "Anthropic",
-      "title": "Research Scientist, Life Sciences (Computational Chemistry)",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5461863008",
-      "postedAt": "2026-10-26T00:37:52.000Z",
-      "india": false,
-      "remote": false,
-      "board": "anthropic",
-      "firstSeen": "2026-10-26T04:47:21.786Z"
     }
   ]
 }
