@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2026-12-25T22:54:57.986Z",
+  "generatedAt": "2026-12-26T05:52:48.510Z",
   "items": [
+    {
+      "id": "85a32fe1244f6425",
+      "url": "https://www.anthropic.com/news/roadshow-launch",
+      "title": "Anthropic launches roadshow for proposed initial public offering",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2026-12-26T05:52:48.510Z",
+      "source": "anthropic-news",
+      "sourceName": "Anthropic news",
+      "class": "html-links",
+      "topics": [
+        "anthropic"
+      ]
+    },
+    {
+      "id": "dd8a7e0f914109ec",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the…",
+      "publishedAt": "2026-12-26T05:10:47.000Z",
+      "firstSeen": "2026-12-26T05:52:48.510Z",
+      "source": "simon-willison",
+      "sourceName": "Simon Willison's weblog",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
     {
       "id": "e0030dd62824cdaa",
       "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
@@ -9395,63 +9423,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "b22522d14a17f95f",
-      "url": "https://huggingface.co/blog/qvac/botpsy",
-      "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
-      "summary": "",
-      "publishedAt": "2026-11-11T05:01:16.000Z",
-      "firstSeen": "2026-11-11T06:20:16.777Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "8c999d6885d24711",
-      "url": "https://openai.com/index/jiostar-vijay-seshadri",
-      "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-      "summary": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production.",
-      "publishedAt": "2026-11-11T00:00:00.000Z",
-      "firstSeen": "2026-11-11T19:35:47.983Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "d2296a64c0dc3b89",
-      "url": "https://huggingface.co/blog/token-pooling",
-      "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-      "summary": "",
-      "publishedAt": "2026-11-11T00:00:00.000Z",
-      "firstSeen": "2026-11-11T19:35:47.983Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "e4fb185a51690d2d",
-      "url": "https://www.youtube.com/watch?v=583ThJIqQ7k",
-      "title": "Fable 5.2: The Self-Improvement Loop Keeps Loopin’ … (plus Gemini Carbon)",
-      "summary": "I’ve read the full Fable 5.2 report at 264 pages, the 30 page METR RSI report, and tested Gemini Carbon and Fable 5.2 hundreds of times. There’s too much to cover in one video, but let’s explore everything from how fast AI is accelerating AI, five benchmarks few others will talk…",
-      "publishedAt": "2026-11-10T23:11:36.000Z",
-      "firstSeen": "2026-11-11T19:35:47.983Z",
-      "source": "yt-ai-explained",
-      "sourceName": "AI Explained (YouTube)",
-      "class": "atom",
-      "topics": [
-        "research",
-        "video"
       ]
     }
   ]
