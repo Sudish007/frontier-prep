@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:52:48.510Z",
+  "generatedAt": "2026-12-26T13:02:23.634Z",
   "items": [
     {
       "id": "amzn-10636965",
@@ -1668,6 +1668,18 @@
       "remote": true,
       "board": "openai",
       "firstSeen": "2026-11-20T07:15:47.619Z"
+    },
+    {
+      "id": "amzn-10609718",
+      "company": "Amazon",
+      "title": "Applied Scientist II, Detail Page",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10609718/applied-scientist-ii-detail-page",
+      "postedAt": "2026-11-20T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-ml-india",
+      "firstSeen": "2026-12-26T13:02:23.634Z"
     },
     {
       "id": "amzn-10609719",

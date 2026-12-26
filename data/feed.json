@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:52:48.510Z",
+  "generatedAt": "2026-12-26T13:02:23.634Z",
   "items": [
     {
       "id": "85a32fe1244f6425",
@@ -9409,20 +9409,6 @@
       "class": "rss",
       "topics": [
         "google"
-      ]
-    },
-    {
-      "id": "80b38ea7da372c49",
-      "url": "https://openai.com/index/chatgpt-plus-for-veterans",
-      "title": "ChatGPT Plus for veterans and servicemembers",
-      "summary": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers.",
-      "publishedAt": "2026-11-11T08:00:00.000Z",
-      "firstSeen": "2026-11-11T06:20:16.777Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
       ]
     }
   ]
