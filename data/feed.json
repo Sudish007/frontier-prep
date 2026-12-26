@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:02:23.634Z",
+  "generatedAt": "2026-12-26T21:49:41.682Z",
   "items": [
     {
       "id": "85a32fe1244f6425",
@@ -3558,20 +3558,6 @@
       "source": "hf-blog",
       "sourceName": "Hugging Face blog",
       "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "4355db63ce5c03c4",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now…",
-      "publishedAt": "2026-12-16T23:54:15.000Z",
-      "firstSeen": "2026-12-17T05:52:11.889Z",
-      "source": "simon-willison",
-      "sourceName": "Simon Willison's weblog",
-      "class": "atom",
       "topics": [
         "engineering"
       ]
@@ -9365,50 +9351,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "40b3469495104d52",
-      "url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching",
-      "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
-      "summary": "Health & Bioscience",
-      "publishedAt": "2026-11-11T19:54:00.000Z",
-      "firstSeen": "2026-11-12T07:10:12.242Z",
-      "source": "google-research",
-      "sourceName": "Google Research blog",
-      "class": "rss",
-      "topics": [
-        "google",
-        "research"
-      ]
-    },
-    {
-      "id": "c68c8652534d61ca",
-      "url": "https://www.amazon.science/blog/using-mathematics-to-validate-network-configurations",
-      "title": "Using mathematics to validate network configurations",
-      "summary": "Static analysis of deployed networks helps reduce the risk that sensitive data leaks across partitions, supporting the security and reliability of global-scale networking.",
-      "publishedAt": "2026-11-11T17:02:01.000Z",
-      "firstSeen": "2026-11-11T19:35:47.983Z",
-      "source": "amazon-science",
-      "sourceName": "Amazon Science",
-      "class": "rss",
-      "topics": [
-        "amazon",
-        "research"
-      ]
-    },
-    {
-      "id": "e879c6fc35d4933f",
-      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease",
-      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-      "publishedAt": "2026-11-11T15:00:15.000Z",
-      "firstSeen": "2026-11-11T19:35:47.983Z",
-      "source": "deepmind-blog",
-      "sourceName": "Google DeepMind blog",
-      "class": "rss",
-      "topics": [
-        "google"
       ]
     }
   ]
