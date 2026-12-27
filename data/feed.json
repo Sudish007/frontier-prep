@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-26T21:49:41.682Z",
+  "generatedAt": "2026-12-27T05:44:56.337Z",
   "items": [
+    {
+      "id": "a7f60aba24dc3c28",
+      "url": "https://latent.space/p/goodfire-2",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+      "publishedAt": "2026-12-26T23:44:20.000Z",
+      "firstSeen": "2026-12-27T05:44:56.337Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
     {
       "id": "85a32fe1244f6425",
       "url": "https://www.anthropic.com/news/roadshow-launch",
@@ -4691,20 +4705,6 @@
       ]
     },
     {
-      "id": "5355003ce5c8d59d",
-      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
-      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-      "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
-      "publishedAt": "2026-12-12T01:57:00.000Z",
-      "firstSeen": "2026-12-12T09:34:28.313Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
       "id": "a0beaac744c1327e",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "title": "Introducing GPT‑6.3 Astra",
@@ -9290,62 +9290,6 @@
       "summary": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth.",
       "publishedAt": "2026-11-12T09:30:00.000Z",
       "firstSeen": "2026-11-12T19:54:08.692Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "56dac742ff29ffe2",
-      "url": "https://huggingface.co/blog/3d-lora-finetuning",
-      "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-      "summary": "",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "firstSeen": "2026-11-12T19:54:08.692Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "a045ec708b22e25e",
-      "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-      "title": "ChatGPT Ads increases its market presence in 44 countries",
-      "summary": "Aleph selected as ChatGPT Ads’ exclusive reseller in 44 countries to offer local invoicing, in-person support and local market expertise to brands and agencies",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "firstSeen": "2026-11-17T20:55:08.712Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "b06379671ede1f62",
-      "url": "https://openai.com/index/children-first-declaration",
-      "title": "Supporting research on AI and children’s safety",
-      "summary": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "firstSeen": "2026-11-12T19:54:08.692Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "f28f90d2895a812c",
-      "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
-      "title": "Gilbert + Tobin rethinks the business of law with AI",
-      "summary": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin.",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "firstSeen": "2026-11-11T06:20:16.777Z",
       "source": "openai-news",
       "sourceName": "OpenAI news",
       "class": "rss",
