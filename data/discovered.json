@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-27T05:44:56.337Z",
+  "generatedAt": "2026-12-27T13:16:17.161Z",
   "items": [
+    {
+      "id": "577c5aa62caf9f5a",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a…",
+      "publishedAt": "2026-12-27T10:05:56.000Z",
+      "firstSeen": "2026-12-27T13:16:17.161Z",
+      "source": "simon-willison",
+      "sourceName": "Simon Willison's weblog",
+      "kind": "interview",
+      "matched": [
+        "interview"
+      ]
+    },
     {
       "id": "b68e38d59dea6d50",
       "url": "https://arxiv.org/abs/2612.41450",
