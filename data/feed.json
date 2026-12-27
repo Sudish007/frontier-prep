@@ -1,6 +1,50 @@
 {
-  "generatedAt": "2026-12-27T13:16:17.161Z",
+  "generatedAt": "2026-12-27T22:16:06.165Z",
   "items": [
+    {
+      "id": "bd62740633f129fd",
+      "url": "https://www.youtube.com/watch?v=uLFH_G3ATWQ",
+      "title": "9 Core Concepts for System Design Interviews",
+      "summary": "🧠 Learn all 9 core concepts: https://www.hellointerview.com/youtube/to/learn/system-design/in-a-hurry/core-concepts “Let's add a cache.” “Okay, what happens when that entry expires?” It's a simple follow-up question, but if you've never heard of a cache stampede, your system…",
+      "publishedAt": "2026-12-27T17:06:18.000Z",
+      "firstSeen": "2026-12-27T22:16:06.165Z",
+      "source": "yt-hello-interview",
+      "sourceName": "Hello Interview (YouTube)",
+      "class": "atom",
+      "topics": [
+        "interview",
+        "video"
+      ]
+    },
+    {
+      "id": "9e992ae923bcdfae",
+      "url": "https://www.youtube.com/watch?v=lLYHbagSFko",
+      "title": "Traditional X-Mas Stream",
+      "summary": "Letsgooo",
+      "publishedAt": "2026-12-27T16:58:34.000Z",
+      "firstSeen": "2026-12-27T22:16:06.165Z",
+      "source": "yt-yannic",
+      "sourceName": "Yannic Kilcher (YouTube)",
+      "class": "atom",
+      "topics": [
+        "papers",
+        "video"
+      ]
+    },
+    {
+      "id": "0f1ee0be9447fd03",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "firstSeen": "2026-12-27T22:16:06.165Z",
+      "source": "deepmind-blog",
+      "sourceName": "Google DeepMind blog",
+      "class": "rss",
+      "topics": [
+        "google"
+      ]
+    },
     {
       "id": "865e9b7a17067edd",
       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
@@ -9195,92 +9239,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "1a84fda568160878",
-      "url": "https://www.microsoft.com/en-us/research/podcast/microsoft-research-focus-edition-98",
-      "title": "Microsoft Research Focus – Edition #98",
-      "summary": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient. The post Microsoft Research Focus – Edition…",
-      "publishedAt": "2026-11-12T21:31:57.000Z",
-      "firstSeen": "2026-11-13T06:45:07.877Z",
-      "source": "msr-blog",
-      "sourceName": "Microsoft Research blog",
-      "class": "rss",
-      "topics": [
-        "microsoft",
-        "research"
-      ]
-    },
-    {
-      "id": "5b0f73df89a6e310",
-      "url": "https://openai.com/business/customer-stories/amplitude",
-      "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-      "summary": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact.",
-      "publishedAt": "2026-11-12T20:00:00.000Z",
-      "firstSeen": "2026-11-13T06:45:07.877Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "a88bddb17214a029",
-      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-      "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-      "summary": "",
-      "publishedAt": "2026-11-12T19:07:35.000Z",
-      "firstSeen": "2026-11-12T19:54:08.692Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "ee17e3bbdee07f48",
-      "url": "https://www.youtube.com/shorts/0Z3EMcq8ofw",
-      "title": "Why keyword search misses and vector search doesn't",
-      "summary": "Search \"shoes for muddy hikes\" and keyword search comes back empty, because no product uses those words. Vector search embeds the query and the products and returns what's closest in meaning. Full Vector Databases breakdown:…",
-      "publishedAt": "2026-11-12T18:58:29.000Z",
-      "firstSeen": "2026-11-12T19:54:08.692Z",
-      "source": "yt-hello-interview",
-      "sourceName": "Hello Interview (YouTube)",
-      "class": "atom",
-      "topics": [
-        "interview",
-        "video"
-      ]
-    },
-    {
-      "id": "2583bd8fdfdbfc23",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-what-can-we-learn-from-114",
-      "title": "The Pulse: What can we learn from the Railway hack?",
-      "summary": "Also: native mobile and frontend jobs are disappearing, how trust helps an “AI-native” engineering team to succeed, Carta starts selling a coding harness, and more",
-      "publishedAt": "2026-11-12T18:53:19.000Z",
-      "firstSeen": "2026-11-12T19:54:08.692Z",
-      "source": "pragmatic-engineer",
-      "sourceName": "The Pragmatic Engineer",
-      "class": "rss",
-      "topics": [
-        "career"
-      ]
-    },
-    {
-      "id": "a8d5fa7d24b3647f",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen",
-      "title": "Introducing Gemini 4 Hydrogen",
-      "summary": "",
-      "publishedAt": "2026-11-12T18:00:50.000Z",
-      "firstSeen": "2026-11-12T19:54:08.692Z",
-      "source": "deepmind-blog",
-      "sourceName": "Google DeepMind blog",
-      "class": "rss",
-      "topics": [
-        "google"
       ]
     }
   ]
