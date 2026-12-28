@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2026-12-28T06:32:27.431Z",
+  "generatedAt": "2026-12-28T22:27:54.855Z",
   "items": [
+    {
+      "id": "f775a3644901a205",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory,…",
+      "publishedAt": "2026-12-28T16:30:45.000Z",
+      "firstSeen": "2026-12-28T22:27:54.855Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "kind": "tutorial",
+      "matched": [
+        "tutorial"
+      ]
+    },
     {
       "id": "577c5aa62caf9f5a",
       "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
@@ -1473,20 +1487,6 @@
       ]
     },
     {
-      "id": "b4ac807f8d771cff",
-      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
-      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-      "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
-      "publishedAt": "2026-12-12T04:30:34.000Z",
-      "firstSeen": "2026-12-12T09:34:28.313Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "kind": "paper",
-      "matched": [
-        "paper"
-      ]
-    },
-    {
       "id": "b35b31c9f2de38b2",
       "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
       "title": "Advice for new people in ML",
@@ -1563,34 +1563,6 @@
       "summary": "Browse Stanford Online AI courses: https://stanford.io/3WjY2AG How does an AI system learn to make good decisions when no one can label the right answer in advance? In this Stanford CS230: Deep Learning lecture, Adjunct Lecturer Kian Katanforoosh introduces reinforcement…",
       "publishedAt": "2026-12-09T21:00:24.000Z",
       "firstSeen": "2026-12-10T03:00:34.944Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "kind": "video",
-      "matched": [
-        "course"
-      ]
-    },
-    {
-      "id": "37aa3cc168134715",
-      "url": "https://www.youtube.com/watch?v=RMt6D0oxBDg",
-      "title": "Staying Sharp: How to Use AI for Learning | Stanford CS193T Lecture 8 with Cynthia Bailey",
-      "summary": "Explore AI courses and programs from Stanford Online: https://stanford.io/4BYTekh Is your use of AI helping you learn, or quietly replacing the learning? In this Stanford CS193T: Thinking with AI lecture, Cynthia Bailey covers how to use AI for learning in a way that serves your…",
-      "publishedAt": "2026-12-09T18:00:18.000Z",
-      "firstSeen": "2026-12-10T03:00:34.944Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "kind": "video",
-      "matched": [
-        "course"
-      ]
-    },
-    {
-      "id": "dc6bcba769ad4aac",
-      "url": "https://www.youtube.com/watch?v=TyXdoxxVgYU",
-      "title": "Stanford CS153 Frontier Systems | Nano Banana: How Frontier Models Get Built with Robert Riachi",
-      "summary": "For more information about Stanford's online Artificial Intelligence programs, visit: https://stanford.io/ai In a CS153 Frontier Systems lecture, the class follows Google's TPUs from the data center to the people who train on them. Rob Riachi, a research engineer at Google…",
-      "publishedAt": "2026-12-08T17:00:28.000Z",
-      "firstSeen": "2026-12-08T18:25:42.606Z",
       "source": "yt-stanford-online",
       "sourceName": "Stanford Online (YouTube)",
       "kind": "video",

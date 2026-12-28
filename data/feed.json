@@ -1,6 +1,121 @@
 {
-  "generatedAt": "2026-12-28T06:32:27.431Z",
+  "generatedAt": "2026-12-28T22:27:54.855Z",
   "items": [
+    {
+      "id": "1caf3cbee1a01085",
+      "url": "https://www.youtube.com/watch?v=QpSlIvbJbR8",
+      "title": "RL Batch Size & Reward Hacking | Stanford CS312 Quiz 7 Review with Tatsunori Hashimoto & Suhas Kotha",
+      "summary": "Browse Stanford's online courses in deep learning: https://stanford.io/4zhLWFN About the speakers: Suhas Kotha is a Computer Science PhD student at Stanford advised by Percy Liang and Tatsunori Hashimoto, researching language model pre-training, including how to train when…",
+      "publishedAt": "2026-12-28T21:00:20.000Z",
+      "firstSeen": "2026-12-28T22:27:54.855Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "class": "atom",
+      "topics": [
+        "fundamentals",
+        "video"
+      ]
+    },
+    {
+      "id": "27e5dd0797f3d433",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and…",
+      "publishedAt": "2026-12-28T18:05:17.000Z",
+      "firstSeen": "2026-12-28T22:27:54.855Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "a854f3095df90b33",
+      "url": "https://www.youtube.com/watch?v=1ifRzXa_i9A",
+      "title": "Transformers & Diffusion LLMs: Where Language and Vision AI Meet | Afshine & Shervine Amidi",
+      "summary": "Browse Stanford's online computational and mathematical engineering graduate courses: https://stanford.io/grad-cme Why do large language models keep improving, and how are language and vision AI learning from each other? In this video, Stanford Adjunct Professors Afshine and…",
+      "publishedAt": "2026-12-28T18:00:15.000Z",
+      "firstSeen": "2026-12-28T22:27:54.855Z",
+      "source": "yt-stanford-online",
+      "sourceName": "Stanford Online (YouTube)",
+      "class": "atom",
+      "topics": [
+        "fundamentals",
+        "video"
+      ]
+    },
+    {
+      "id": "eb2ba05f71bcec22",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control.…",
+      "publishedAt": "2026-12-28T17:08:11.000Z",
+      "firstSeen": "2026-12-28T22:27:54.855Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "f775a3644901a205",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory,…",
+      "publishedAt": "2026-12-28T16:30:45.000Z",
+      "firstSeen": "2026-12-28T22:27:54.855Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "1710eb37c656ce8d",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "firstSeen": "2026-12-28T22:27:54.855Z",
+      "source": "google-ai-blog",
+      "sourceName": "Google: The Keyword, AI",
+      "class": "rss",
+      "topics": [
+        "google"
+      ]
+    },
+    {
+      "id": "fac814d7de66d67f",
+      "url": "https://latent.space/p/ai-media-2026",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+      "publishedAt": "2026-12-28T15:00:00.000Z",
+      "firstSeen": "2026-12-28T22:27:54.855Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "9e992ae923bcdfae",
+      "url": "https://www.youtube.com/watch?v=lLYHbagSFko",
+      "title": "Traditional X-Mas Stream",
+      "summary": "Letsgooo",
+      "publishedAt": "2026-12-28T07:37:41.000Z",
+      "firstSeen": "2026-12-27T22:16:06.165Z",
+      "source": "yt-yannic",
+      "sourceName": "Yannic Kilcher (YouTube)",
+      "class": "atom",
+      "topics": [
+        "papers",
+        "video"
+      ]
+    },
     {
       "id": "bd62740633f129fd",
       "url": "https://www.youtube.com/watch?v=uLFH_G3ATWQ",
@@ -13,21 +128,6 @@
       "class": "atom",
       "topics": [
         "interview",
-        "video"
-      ]
-    },
-    {
-      "id": "9e992ae923bcdfae",
-      "url": "https://www.youtube.com/watch?v=lLYHbagSFko",
-      "title": "Traditional X-Mas Stream",
-      "summary": "Letsgooo",
-      "publishedAt": "2026-12-27T16:58:34.000Z",
-      "firstSeen": "2026-12-27T22:16:06.165Z",
-      "source": "yt-yannic",
-      "sourceName": "Yannic Kilcher (YouTube)",
-      "class": "atom",
-      "topics": [
-        "papers",
         "video"
       ]
     },
@@ -1406,7 +1506,7 @@
       "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
       "title": "Transforming raw NMR spectra into precise molecular structures",
       "summary": "General Science",
-      "publishedAt": "2026-12-23T15:21:10.000Z",
+      "publishedAt": "2026-12-23T15:21:00.000Z",
       "firstSeen": "2026-12-23T22:56:01.794Z",
       "source": "google-research",
       "sourceName": "Google Research blog",
@@ -2317,20 +2417,6 @@
       ]
     },
     {
-      "id": "4b502bee879edf96",
-      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos",
-      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-      "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory…",
-      "publishedAt": "2026-12-21T18:55:13.000Z",
-      "firstSeen": "2026-12-22T00:35:52.816Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
       "id": "17204ac31386dea1",
       "url": "https://www.amazon.science/research-awards/latest-news/spring-2026-amazon-research-awards-recipients-announced",
       "title": "Amazon Research Awards recipients announced",
@@ -2956,34 +3042,6 @@
       "topics": [
         "google",
         "research"
-      ]
-    },
-    {
-      "id": "e8a3a402c6ac52f2",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
-      "title": "Introducing GLM 5.4 on Amazon Bedrock",
-      "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
-      "publishedAt": "2026-12-18T19:10:24.000Z",
-      "firstSeen": "2026-12-18T21:59:03.422Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
-      "id": "f297deb1ca68aec8",
-      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
-      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
-      "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready…",
-      "publishedAt": "2026-12-18T18:44:55.000Z",
-      "firstSeen": "2026-12-18T21:59:03.422Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -4749,20 +4807,6 @@
       ]
     },
     {
-      "id": "b4ac807f8d771cff",
-      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07",
-      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-      "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
-      "publishedAt": "2026-12-12T04:30:34.000Z",
-      "firstSeen": "2026-12-12T09:34:28.313Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
       "id": "a0beaac744c1327e",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "title": "Introducing GPT‑6.3 Astra",
@@ -5457,21 +5501,6 @@
       ]
     },
     {
-      "id": "37aa3cc168134715",
-      "url": "https://www.youtube.com/watch?v=RMt6D0oxBDg",
-      "title": "Staying Sharp: How to Use AI for Learning | Stanford CS193T Lecture 8 with Cynthia Bailey",
-      "summary": "Explore AI courses and programs from Stanford Online: https://stanford.io/4BYTekh Is your use of AI helping you learn, or quietly replacing the learning? In this Stanford CS193T: Thinking with AI lecture, Cynthia Bailey covers how to use AI for learning in a way that serves your…",
-      "publishedAt": "2026-12-09T18:00:18.000Z",
-      "firstSeen": "2026-12-10T03:00:34.944Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "class": "atom",
-      "topics": [
-        "fundamentals",
-        "video"
-      ]
-    },
-    {
       "id": "550e879ddd76b94f",
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
       "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
@@ -5642,21 +5671,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "dc6bcba769ad4aac",
-      "url": "https://www.youtube.com/watch?v=TyXdoxxVgYU",
-      "title": "Stanford CS153 Frontier Systems | Nano Banana: How Frontier Models Get Built with Robert Riachi",
-      "summary": "For more information about Stanford's online Artificial Intelligence programs, visit: https://stanford.io/ai In a CS153 Frontier Systems lecture, the class follows Google's TPUs from the data center to the people who train on them. Rob Riachi, a research engineer at Google…",
-      "publishedAt": "2026-12-08T17:00:28.000Z",
-      "firstSeen": "2026-12-08T18:25:42.606Z",
-      "source": "yt-stanford-online",
-      "sourceName": "Stanford Online (YouTube)",
-      "class": "atom",
-      "topics": [
-        "fundamentals",
-        "video"
       ]
     },
     {
@@ -7147,20 +7161,6 @@
       "topics": [
         "google",
         "video"
-      ]
-    },
-    {
-      "id": "36c7f1e7a273fa44",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "publishedAt": "2026-12-03T18:00:00.000Z",
-      "firstSeen": "2026-12-04T07:55:56.464Z",
-      "source": "google-ai-blog",
-      "sourceName": "Google: The Keyword, AI",
-      "class": "rss",
-      "topics": [
-        "google"
       ]
     },
     {
@@ -9181,64 +9181,6 @@
       "class": "rss",
       "topics": [
         "research"
-      ]
-    },
-    {
-      "id": "be81354d8a302a35",
-      "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature",
-      "title": "Advancing science & engineering with Antigravity’s /teamwork",
-      "summary": "Education Innovation",
-      "publishedAt": "2026-11-13T20:47:18.000Z",
-      "firstSeen": "2026-11-14T06:22:46.572Z",
-      "source": "google-research",
-      "sourceName": "Google Research blog",
-      "class": "rss",
-      "topics": [
-        "google",
-        "research"
-      ]
-    },
-    {
-      "id": "26498fde06103fe5",
-      "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
-      "title": "Building strong safety evaluations",
-      "summary": "",
-      "publishedAt": null,
-      "firstSeen": "2026-11-13T19:41:52.495Z",
-      "source": "anthropic-research",
-      "sourceName": "Anthropic research",
-      "class": "html-links",
-      "topics": [
-        "anthropic",
-        "research"
-      ]
-    },
-    {
-      "id": "5bf4951adbe9698d",
-      "url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "title": "Introducing ChatGPT Wallet",
-      "summary": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
-      "publishedAt": "2026-11-13T15:00:00.000Z",
-      "firstSeen": "2026-11-13T19:41:52.495Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "d1318183fe172893",
-      "url": "https://openai.com/business/customer-stories/shield",
-      "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-      "summary": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment.",
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "firstSeen": "2026-11-14T06:22:46.572Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
       ]
     }
   ]
