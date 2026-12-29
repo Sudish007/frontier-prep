@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-29T07:06:24.081Z",
+  "generatedAt": "2026-12-29T19:57:32.328Z",
   "items": [
+    {
+      "id": "amzn-10637635",
+      "company": "Amazon",
+      "title": "Data Scientist, International Seller Services",
+      "location": "Bengaluru, Karnataka, IND",
+      "url": "https://www.amazon.jobs/en/jobs/10637635/data-scientist-international-seller-services",
+      "postedAt": "2026-12-29T00:00:00.000Z",
+      "india": true,
+      "remote": false,
+      "board": "amazon-genai-india",
+      "firstSeen": "2026-12-29T19:57:32.328Z"
+    },
     {
       "id": "amzn-10632684",
       "company": "Amazon",
@@ -2364,42 +2376,6 @@
       "remote": false,
       "board": "amazon-genai-india",
       "firstSeen": "2026-11-02T15:52:51.057Z"
-    },
-    {
-      "id": "ashby-openai-18b4427e-b168-475e-a1e2-92a86c73f0f0",
-      "company": "OpenAI",
-      "title": "Applied AI Delivery Lead - Mountain View",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/openai/18b4427e-b168-475e-a1e2-92a86c73f0f0",
-      "postedAt": "2026-10-30T18:58:31.936Z",
-      "india": false,
-      "remote": false,
-      "board": "openai",
-      "firstSeen": "2026-10-30T22:20:28.143Z"
-    },
-    {
-      "id": "ashby-openai-d769a04e-c300-454a-8c68-1c93d04a6bb6",
-      "company": "OpenAI",
-      "title": "Research Program Manager, Safety Systems",
-      "location": "San Francisco; Remote",
-      "url": "https://jobs.ashbyhq.com/openai/d769a04e-c300-454a-8c68-1c93d04a6bb6",
-      "postedAt": "2026-10-30T17:06:26.464Z",
-      "india": false,
-      "remote": true,
-      "board": "openai",
-      "firstSeen": "2026-10-30T22:20:28.143Z"
-    },
-    {
-      "id": "ashby-openai-ec0aa7c7-8995-4e01-9939-594a94549f85",
-      "company": "OpenAI",
-      "title": "Applied AI Delivery Lead - London",
-      "location": "London, UK",
-      "url": "https://jobs.ashbyhq.com/openai/ec0aa7c7-8995-4e01-9939-594a94549f85",
-      "postedAt": "2026-10-30T14:00:43.750Z",
-      "india": false,
-      "remote": false,
-      "board": "openai",
-      "firstSeen": "2026-10-30T22:20:28.143Z"
     }
   ]
 }
