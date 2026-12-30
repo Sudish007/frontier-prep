@@ -1,6 +1,105 @@
 {
-  "generatedAt": "2026-12-30T06:25:56.222Z",
+  "generatedAt": "2026-12-30T19:31:31.905Z",
   "items": [
+    {
+      "id": "58bff79232dc6ae6",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore",
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See…",
+      "publishedAt": "2026-12-30T19:26:23.000Z",
+      "firstSeen": "2026-12-30T19:31:31.905Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "475f05ad56f2ff3d",
+      "url": "https://www.youtube.com/shorts/U7NXIN-wVFo",
+      "title": "CAP Theorem",
+      "summary": "System design interviews often start with a decision about CAP theorem. But the real decision is just one question. Quick refresher: CAP stands for consistency, availability, and partition tolerance. The classic framing is that a distributed system can only guarantee two of the…",
+      "publishedAt": "2026-12-30T17:02:21.000Z",
+      "firstSeen": "2026-12-30T19:31:31.905Z",
+      "source": "yt-hello-interview",
+      "sourceName": "Hello Interview (YouTube)",
+      "class": "atom",
+      "topics": [
+        "interview",
+        "video"
+      ]
+    },
+    {
+      "id": "eaefe5acd51a2eaa",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick",
+      "title": "Dropbox transforms product launch process with AWS Quick",
+      "summary": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS…",
+      "publishedAt": "2026-12-30T16:32:47.000Z",
+      "firstSeen": "2026-12-30T19:31:31.905Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "c950269d3ac0a55b",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru",
+      "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+      "summary": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what…",
+      "publishedAt": "2026-12-30T16:30:52.000Z",
+      "firstSeen": "2026-12-30T19:31:31.905Z",
+      "source": "aws-ml-blog",
+      "sourceName": "AWS Machine Learning blog",
+      "class": "rss",
+      "topics": [
+        "amazon"
+      ]
+    },
+    {
+      "id": "ec69a2bf50504db9",
+      "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+      "title": "Creating your own luck in the tech industry with swyx",
+      "summary": "Shawn “swyx” Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel.",
+      "publishedAt": "2026-12-30T16:11:37.000Z",
+      "firstSeen": "2026-12-30T19:31:31.905Z",
+      "source": "pragmatic-engineer",
+      "sourceName": "The Pragmatic Engineer",
+      "class": "rss",
+      "topics": [
+        "career"
+      ]
+    },
+    {
+      "id": "4a05a257f6c32092",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "title": "Quoting Helen Toner",
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. &mdash; Helen Toner ,…",
+      "publishedAt": "2026-12-30T12:44:22.000Z",
+      "firstSeen": "2026-12-30T19:31:31.905Z",
+      "source": "simon-willison",
+      "sourceName": "Simon Willison's weblog",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
+      "id": "b531e22cc9f2fa3a",
+      "url": "https://latent.space/p/ainews-gemini-4-breach",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "summary": "December 29, 2026 — CFP closes tomorrow!",
+      "publishedAt": "2026-12-30T10:40:07.000Z",
+      "firstSeen": "2026-12-30T19:31:31.905Z",
+      "source": "latent-space",
+      "sourceName": "Latent Space",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
     {
       "id": "c19e9894d10ffb40",
       "url": "https://latent.space/p/dailygram",
@@ -2579,34 +2678,6 @@
       ]
     },
     {
-      "id": "dd8070af335a11f8",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-      "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
-      "publishedAt": "2026-12-21T19:58:28.000Z",
-      "firstSeen": "2026-12-22T00:35:52.816Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
-      "id": "f3f3be545e9648fe",
-      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore",
-      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-      "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from…",
-      "publishedAt": "2026-12-21T19:48:44.000Z",
-      "firstSeen": "2026-12-22T00:35:52.816Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
-      ]
-    },
-    {
       "id": "048c2f4d811995b8",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
       "title": "v2.1.354",
@@ -2649,20 +2720,6 @@
       "topics": [
         "amazon",
         "research"
-      ]
-    },
-    {
-      "id": "fd5314a234c7d942",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making",
-      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
-      "summary": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in…",
-      "publishedAt": "2026-12-21T19:01:49.000Z",
-      "firstSeen": "2026-12-22T00:35:52.816Z",
-      "source": "aws-ml-blog",
-      "sourceName": "AWS Machine Learning blog",
-      "class": "rss",
-      "topics": [
-        "amazon"
       ]
     },
     {
@@ -4232,20 +4289,6 @@
       "class": "atom",
       "topics": [
         "openai",
-        "engineering"
-      ]
-    },
-    {
-      "id": "532c9cd437113018",
-      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
-      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
-      "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
-      "publishedAt": "2026-12-16T05:10:37.000Z",
-      "firstSeen": "2026-12-16T08:33:30.002Z",
-      "source": "latent-space",
-      "sourceName": "Latent Space",
-      "class": "rss",
-      "topics": [
         "engineering"
       ]
     },
