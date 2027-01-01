@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:50:33.876Z",
+  "generatedAt": "2027-01-01T06:54:09.325Z",
   "items": [
     {
       "id": "amzn-10637635",
@@ -2339,30 +2339,6 @@
       "india": false,
       "remote": false,
       "board": "anthropic",
-      "firstSeen": "2026-11-02T15:52:51.057Z"
-    },
-    {
-      "id": "gh-anthropic-5468947008",
-      "company": "Anthropic",
-      "title": "Research Engineer / Scientist, Pretraining",
-      "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468947008",
-      "postedAt": "2026-11-02T04:16:27.000Z",
-      "india": false,
-      "remote": true,
-      "board": "anthropic",
-      "firstSeen": "2026-11-02T06:02:32.988Z"
-    },
-    {
-      "id": "amzn-10593555",
-      "company": "Amazon",
-      "title": "Applied Scientist, Minerva",
-      "location": "Bengaluru, Karnataka, IND",
-      "url": "https://www.amazon.jobs/en/jobs/10593555/applied-scientist-minerva",
-      "postedAt": "2026-11-02T00:00:00.000Z",
-      "india": true,
-      "remote": false,
-      "board": "amazon-genai-india",
       "firstSeen": "2026-11-02T15:52:51.057Z"
     }
   ]
