@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:54:09.325Z",
+  "generatedAt": "2027-01-01T19:52:11.592Z",
   "items": [
     {
       "id": "3d5549298cd03eca",
@@ -1864,20 +1864,6 @@
       "kind": "tutorial",
       "matched": [
         "tutorial"
-      ]
-    },
-    {
-      "id": "0cd30480108e2330",
-      "url": "https://www.youtube.com/watch?v=Rd_2oviGqnA",
-      "title": "8 Patterns to Pass Your System Design Interview",
-      "summary": "🎥 Fixed audio video here! https://www.hellointerview.com/youtube/to/learn/system-design/in-a-hurry/patterns Uber and Yelp both need to find things nearby. Ticketmaster and Airbnb both need to stop two people from booking the same thing. YouTube and Dropbox both need to move…",
-      "publishedAt": "2026-11-17T17:01:41.000Z",
-      "firstSeen": "2026-11-17T20:55:08.712Z",
-      "source": "yt-hello-interview",
-      "sourceName": "Hello Interview (YouTube)",
-      "kind": "video",
-      "matched": [
-        "interview"
       ]
     }
   ]

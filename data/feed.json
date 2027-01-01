@@ -1,6 +1,21 @@
 {
-  "generatedAt": "2027-01-01T06:54:09.325Z",
+  "generatedAt": "2027-01-01T19:52:11.592Z",
   "items": [
+    {
+      "id": "0c2bca83aac92188",
+      "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
+      "title": "Updating our coordinated vulnerability disclosure policy timelines",
+      "summary": "",
+      "publishedAt": null,
+      "firstSeen": "2027-01-01T19:52:11.592Z",
+      "source": "anthropic-research",
+      "sourceName": "Anthropic research",
+      "class": "html-links",
+      "topics": [
+        "anthropic",
+        "research"
+      ]
+    },
     {
       "id": "44ad8013e6c94502",
       "url": "https://latent.space/p/ainews-grok-5",
@@ -1037,6 +1052,20 @@
       ]
     },
     {
+      "id": "5ad9c8e16bd3f669",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "summary": "",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "firstSeen": "2026-12-31T19:50:33.876Z",
+      "source": "hf-blog",
+      "sourceName": "Hugging Face blog",
+      "class": "rss",
+      "topics": [
+        "engineering"
+      ]
+    },
+    {
       "id": "d7759425874d92b5",
       "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
       "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
@@ -1218,20 +1247,6 @@
       "firstSeen": "2026-12-30T19:31:31.905Z",
       "source": "latent-space",
       "sourceName": "Latent Space",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "5ad9c8e16bd3f669",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "summary": "",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "firstSeen": "2026-12-31T19:50:33.876Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
       "class": "rss",
       "topics": [
         "engineering"
@@ -8913,108 +8928,6 @@
       "topics": [
         "engineering",
         "evals"
-      ]
-    },
-    {
-      "id": "549a77347d5e1e5f",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "title": "Introducing GPT-6.2 Astra and Sol",
-      "summary": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
-      "publishedAt": "2026-11-17T17:45:00.000Z",
-      "firstSeen": "2026-11-17T20:55:08.712Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "0cd30480108e2330",
-      "url": "https://www.youtube.com/watch?v=Rd_2oviGqnA",
-      "title": "8 Patterns to Pass Your System Design Interview",
-      "summary": "🎥 Fixed audio video here! https://www.hellointerview.com/youtube/to/learn/system-design/in-a-hurry/patterns Uber and Yelp both need to find things nearby. Ticketmaster and Airbnb both need to stop two people from booking the same thing. YouTube and Dropbox both need to move…",
-      "publishedAt": "2026-11-17T17:01:41.000Z",
-      "firstSeen": "2026-11-17T20:55:08.712Z",
-      "source": "yt-hello-interview",
-      "sourceName": "Hello Interview (YouTube)",
-      "class": "atom",
-      "topics": [
-        "interview",
-        "video"
-      ]
-    },
-    {
-      "id": "745a96bce666dec7",
-      "url": "https://www.microsoft.com/en-us/research/podcast/can-ai-help-build-a-healthier-future",
-      "title": "Can AI help build a healthier future?",
-      "summary": "What can AI enable in medicine, and how do we get there? Microsoft Research lead Doug Burger, Microsoft Principal Research Manager Ava Amini, Microsoft Chief Scientific Officer Eric Horvitz, and physician-scientist Eric Topol of Scripps Research explore these questions and more.…",
-      "publishedAt": "2026-11-17T16:52:17.000Z",
-      "firstSeen": "2026-11-17T20:55:08.712Z",
-      "source": "msr-blog",
-      "sourceName": "Microsoft Research blog",
-      "class": "rss",
-      "topics": [
-        "microsoft",
-        "research"
-      ]
-    },
-    {
-      "id": "5bfa4c0336cda25e",
-      "url": "https://www.youtube.com/watch?v=qbsb9DpdZ6s",
-      "title": "This algorithm changed how I think about compression | Compression is Intelligence, part 3",
-      "summary": "Arithmetic codes and what they reflect about compression & intelligence Channel career fair: https://3b1b.com/talent New store items: https://3b1b.com/store Early views for supporters: https://3b1b.com/support On Arithmetic Codes:…",
-      "publishedAt": "2026-11-17T16:43:16.000Z",
-      "firstSeen": "2026-11-17T20:55:08.712Z",
-      "source": "yt-3b1b",
-      "sourceName": "3Blue1Brown (YouTube)",
-      "class": "atom",
-      "topics": [
-        "fundamentals",
-        "video"
-      ]
-    },
-    {
-      "id": "32bc7f466c7e37b3",
-      "url": "https://www.youtube.com/shorts/0IZcjWtWmDA",
-      "title": "Encoding the encyclopedia on a rod",
-      "summary": "Full video: https://youtu.be/qbsb9DpdZ6s",
-      "publishedAt": "2026-11-17T16:43:03.000Z",
-      "firstSeen": "2026-11-17T20:55:08.712Z",
-      "source": "yt-3b1b",
-      "sourceName": "3Blue1Brown (YouTube)",
-      "class": "atom",
-      "topics": [
-        "fundamentals",
-        "video"
-      ]
-    },
-    {
-      "id": "6c265f6b8d49da68",
-      "url": "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
-      "title": "Inference engineering for software engineers",
-      "summary": "When is the right time to drop APIs provided by the frontier AI labs, and what about choosing models & providers, caching, dedicated GPUs, KV cache concerns, and more? A practical deepdive",
-      "publishedAt": "2026-11-17T16:11:23.000Z",
-      "firstSeen": "2026-11-17T20:55:08.712Z",
-      "source": "pragmatic-engineer",
-      "sourceName": "The Pragmatic Engineer",
-      "class": "rss",
-      "topics": [
-        "career"
-      ]
-    },
-    {
-      "id": "c6c361c53bc4ce2d",
-      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "title": "Introducing ChatGPT for Sales",
-      "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
-      "publishedAt": "2026-11-17T08:00:00.000Z",
-      "firstSeen": "2026-11-18T07:27:58.683Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
       ]
     }
   ]
