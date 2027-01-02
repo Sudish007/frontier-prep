@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:52:11.592Z",
+  "generatedAt": "2027-01-02T06:14:00.556Z",
   "items": [
     {
       "id": "amzn-10637635",
@@ -2304,18 +2304,6 @@
       "remote": true,
       "board": "openai",
       "firstSeen": "2026-11-03T14:14:49.128Z"
-    },
-    {
-      "id": "ashby-openai-b3c1b5a9-a8fe-49df-849b-d4a06a47562c",
-      "company": "OpenAI",
-      "title": "Technical Success - EMEA",
-      "location": "London, UK; Madrid, Spain; Munich, Germany; Dublin, Ireland; Abu Dhabi, UAE; Paris, France; Remote",
-      "url": "https://jobs.ashbyhq.com/openai/b3c1b5a9-a8fe-49df-849b-d4a06a47562c",
-      "postedAt": "2026-11-02T20:04:22.295Z",
-      "india": false,
-      "remote": true,
-      "board": "openai",
-      "firstSeen": "2026-11-03T00:57:55.528Z"
     }
   ]
 }

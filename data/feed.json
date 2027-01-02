@@ -1,6 +1,20 @@
 {
-  "generatedAt": "2027-01-01T19:52:11.592Z",
+  "generatedAt": "2027-01-02T06:14:00.556Z",
   "items": [
+    {
+      "id": "ca07ed9e350d65ff",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your…",
+      "publishedAt": "2027-01-01T23:58:18.000Z",
+      "firstSeen": "2027-01-02T06:14:00.556Z",
+      "source": "simon-willison",
+      "sourceName": "Simon Willison's weblog",
+      "class": "atom",
+      "topics": [
+        "engineering"
+      ]
+    },
     {
       "id": "0c2bca83aac92188",
       "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
@@ -8843,91 +8857,6 @@
       "class": "rss",
       "topics": [
         "openai"
-      ]
-    },
-    {
-      "id": "8b6ac2940fdc0d0e",
-      "url": "https://openai.com/index/managing-frontier-ai-risk",
-      "title": "Managing frontier AI risk: From training to deployment",
-      "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-      "publishedAt": "2026-11-18T06:00:00.000Z",
-      "firstSeen": "2026-11-18T20:30:52.549Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "679cee5ea1466f1f",
-      "url": "https://huggingface.co/blog/rumble-2-flash",
-      "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-      "summary": "",
-      "publishedAt": "2026-11-18T00:00:00.000Z",
-      "firstSeen": "2026-11-18T20:30:52.549Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "6cab9c8cd38347e3",
-      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-      "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-      "publishedAt": "2026-11-18T00:00:00.000Z",
-      "firstSeen": "2026-11-18T20:30:52.549Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "af1852b4c46dc30e",
-      "url": "https://huggingface.co/blog/moe-expert-streaming",
-      "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
-      "summary": "",
-      "publishedAt": "2026-11-18T00:00:00.000Z",
-      "firstSeen": "2026-11-18T20:30:52.549Z",
-      "source": "hf-blog",
-      "sourceName": "Hugging Face blog",
-      "class": "rss",
-      "topics": [
-        "engineering"
-      ]
-    },
-    {
-      "id": "c7d3ecb006439a13",
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "title": "Advancing chip design with OpenAI models",
-      "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-      "publishedAt": "2026-11-18T00:00:00.000Z",
-      "firstSeen": "2026-11-18T20:30:52.549Z",
-      "source": "openai-news",
-      "sourceName": "OpenAI news",
-      "class": "rss",
-      "topics": [
-        "openai"
-      ]
-    },
-    {
-      "id": "e9122ef8570d8134",
-      "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.291",
-      "title": "v0.3.291",
-      "summary": "0.3.291 (2026-11-17) Features count samples of a finished log as failures with an empty-attempt run and inspect log zero ( #6579 ) ( 7e056a2 ) eval-set selection workers can run their tasks with empty_attempt() for zero_samples() ( #6605 ) ( 2dada81 ) exclude samples of a…",
-      "publishedAt": "2026-11-17T22:04:08.000Z",
-      "firstSeen": "2026-11-18T07:27:58.683Z",
-      "source": "rel-inspect",
-      "sourceName": "inspect_ai releases",
-      "class": "atom",
-      "topics": [
-        "engineering",
-        "evals"
       ]
     }
   ]
