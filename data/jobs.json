@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:14:00.556Z",
+  "generatedAt": "2027-01-02T13:47:38.020Z",
   "items": [
     {
       "id": "amzn-10637635",
@@ -2292,18 +2292,6 @@
       "remote": false,
       "board": "anthropic",
       "firstSeen": "2026-11-04T19:45:12.825Z"
-    },
-    {
-      "id": "ashby-openai-7be58f3a-6005-42ed-86fa-77773ebfb294",
-      "company": "OpenAI",
-      "title": "Applied AI Engineer, Digital Natives",
-      "location": "London, UK; Remote",
-      "url": "https://jobs.ashbyhq.com/openai/7be58f3a-6005-42ed-86fa-77773ebfb294",
-      "postedAt": "2026-11-03T09:51:48.656Z",
-      "india": false,
-      "remote": true,
-      "board": "openai",
-      "firstSeen": "2026-11-03T14:14:49.128Z"
     }
   ]
 }
